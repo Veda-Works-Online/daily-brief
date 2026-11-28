@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-28T20:44:09.632176+00:00",
+  "updated": "2026-11-28T20:49:10.727633+00:00",
   "items": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch AI",
+      "published": "2026-11-28T20:45:00+00:00",
+      "retrieved_at": "2026-11-28T20:49:04.132242+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "70d7c47918a74502cd470c97"
+    },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "98475f7f9646f75bdb1f335f"
-    },
-    {
-      "title": "VSCO Is Gunning for Adobe Lightroom With Its New Desktop App",
-      "url": "https://wired.com/story/vsco-is-gunning-for-adobe-lightroom-with-its-new-desktop-app",
-      "source": "Wired",
-      "published": "2026-11-17T17:00:00+00:00",
-      "retrieved_at": "2026-11-17T17:07:50.445030+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The new Studio Pro Desktop app for macOS delivers fast batch editing, RAW support, and more than 200 presets, though a few pro tools are still missing.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "399f37ac3bcebc3a09349b0c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-28T20:44:05.353479+00:00",
+    "checked_at": "2026-11-28T20:49:03.726014+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
