@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-28T16:43:32.593961+00:00",
+  "updated": "2026-11-28T16:48:32.889833+00:00",
   "items": [
+    {
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports",
+      "source": "TechCrunch",
+      "published": "2026-11-28T16:43:39+00:00",
+      "retrieved_at": "2026-11-28T16:48:27.778524+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f1e7b4a15fc5d9854a44dc4c"
+    },
     {
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b1c697355efaa6d5fcb96e3d"
-    },
-    {
-      "title": "Jensen Huang says he would be ‘honored’ if allowed to return as Nvidia CEO",
-      "url": "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo",
-      "source": "TechCrunch AI",
-      "published": "2026-11-17T16:44:15+00:00",
-      "retrieved_at": "2026-11-17T18:02:44.772877+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "In the first public statement since his resignation, Nvidia founder Jensen Huang signaled his willingness to return as CEO.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "98b520869c618d1e601a3bd6"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-28T16:43:27.347120+00:00",
+    "checked_at": "2026-11-28T16:48:26.444197+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
