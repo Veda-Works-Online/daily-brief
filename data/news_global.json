@@ -1,21 +1,37 @@
 {
-  "updated": "2026-11-29T08:17:52.244707+00:00",
+  "updated": "2026-11-29T08:27:56.559620+00:00",
   "items": [
     {
-      "title": "Polls open in Spanish general election",
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
       "url": "https://bbc.co.uk/news/articles/cxvg29m9393do",
       "source": "BBC World",
       "published": "2026-11-29T08:04:28+00:00",
-      "retrieved_at": "2026-11-29T08:17:49.258978+00:00",
+      "retrieved_at": "2026-11-29T08:27:53.688201+00:00",
       "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
+      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
       "category": "global",
       "relevance": "global",
       "verification_status": "SOURCE_CONFIRMED",
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "5c4f19ec1cba1e59de78eb22"
+      "story_fingerprint": "5688e682a17eed9f56f3732a"
+    },
+    {
+      "title": "Spain votes in snap election dominated by housing and immigration issues",
+      "url": "https://aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T08:01:46+00:00",
+      "retrieved_at": "2026-11-29T08:27:53.646482+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Polls open in high-stakes general election that could bring the far right into the national government.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "3644f9099061b6a648edae5e"
     },
     {
       "title": "Is there still hope for democracy in the Middle East?",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0573af41af64c4e76a02cdef"
-    },
-    {
-      "title": "With Qianfan, China Has Its Answer to Starlink",
-      "url": "https://thediplomat.com/2026/11/with-qianfan-china-has-its-answer-to-starlink",
-      "source": "The Diplomat",
-      "published": "2026-11-24T13:57:00+00:00",
-      "retrieved_at": "2026-11-24T21:27:56.917720+00:00",
-      "feed_url": "https://thediplomat.com/feed/",
-      "summary": "The United States’ long-standing satellite advantage is eroding.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://thediplomat.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "0e7d2fd169bda938b2e0bd88"
     }
   ],
   "unverified_history": [
