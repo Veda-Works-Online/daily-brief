@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-29T20:20:24.787873+00:00",
+  "updated": "2026-11-29T20:25:22.575812+00:00",
   "items": [
+    {
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+      "source": "TechCrunch",
+      "published": "2026-11-29T20:20:12+00:00",
+      "retrieved_at": "2026-11-29T20:25:16.572240+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "50c62fd6696ab8dba7619e43"
+    },
     {
       "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
       "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b3d7998420155a64a81004de"
-    },
-    {
-      "title": "The Nvidia Scandal Could Upend Chip Sales to China. Trump Wants to Keep Them Going",
-      "url": "https://wired.com/story/the-nvidia-scandal-is-about-chip-sales-to-china-trump-wants-to-keep-them-going",
-      "source": "Wired",
-      "published": "2026-11-17T18:03:32+00:00",
-      "retrieved_at": "2026-11-17T18:12:43.714110+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Commerce secretary Howard Lutnick has been under attack for not blacklisting a company caught up in the Jensen Huang scandal. But Trump is on board with the policy.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "0a9876b1474e9ab03ccf1086"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-29T20:20:16.330375+00:00",
+    "checked_at": "2026-11-29T20:25:15.185869+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
