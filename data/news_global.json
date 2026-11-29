@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-29T07:27:51.958542+00:00",
+  "updated": "2026-11-29T08:17:52.244707+00:00",
   "items": [
+    {
+      "title": "Polls open in Spanish general election",
+      "url": "https://bbc.co.uk/news/articles/cxvg29m9393do",
+      "source": "BBC World",
+      "published": "2026-11-29T08:04:28+00:00",
+      "retrieved_at": "2026-11-29T08:17:49.258978+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "5c4f19ec1cba1e59de78eb22"
+    },
     {
       "title": "Is there still hope for democracy in the Middle East?",
       "url": "https://aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://thediplomat.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0e7d2fd169bda938b2e0bd88"
-    },
-    {
-      "title": "Israeli air strike kills senior Hamas security official in Gaza",
-      "url": "https://aljazeera.com/news/2026/11/24/israeli-air-strike-kills-senior-hamas-military-official-in-gaza",
-      "source": "Al Jazeera",
-      "published": "2026-11-24T13:55:11+00:00",
-      "retrieved_at": "2026-11-24T15:47:08.022560+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Naim Abu Nahl, 50, was killed in a crowded area while four others, including a Palestinian woman, were wounded.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "679e2dba108ab4b11e815f66"
     }
   ],
   "unverified_history": [
