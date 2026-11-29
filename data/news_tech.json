@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-29T11:58:24.824470+00:00",
+  "updated": "2026-11-29T12:03:32.050220+00:00",
   "items": [
+    {
+      "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+      "url": "https://wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac",
+      "source": "Wired",
+      "published": "2026-11-29T12:00:00+00:00",
+      "retrieved_at": "2026-11-29T12:03:25.411980+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d79eab591d06f66c5b676f16"
+    },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1ab66e7bc81f080bc0f83755"
-    },
-    {
-      "title": "Put Gemini to work for you",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-      "source": "Google AI",
-      "published": "2026-11-17T17:00:00+00:00",
-      "retrieved_at": "2026-11-17T17:07:49.615745+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "98475f7f9646f75bdb1f335f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-29T11:58:18.504702+00:00",
+    "checked_at": "2026-11-29T12:03:24.249134+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
