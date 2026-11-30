@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:23:52.743742+00:00",
+  "updated": "2026-11-30T19:28:59.439982+00:00",
   "items": [
     {
       "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
@@ -19,11 +19,11 @@
       "story_fingerprint": "c877f1b3abff35b84a1699f7"
     },
     {
-      "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
       "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
       "source": "TechCrunch",
       "published": "2026-11-30T17:28:24+00:00",
-      "retrieved_at": "2026-11-30T17:28:57.354622+00:00",
+      "retrieved_at": "2026-11-30T19:28:53.419041+00:00",
       "feed_url": "https://techcrunch.com/feed/",
       "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
       "isAI": true,
@@ -33,7 +33,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "f95f583bff195bc98e1c23be"
+      "story_fingerprint": "6a75fdffa030f2301267d2db"
     },
     {
       "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T19:23:48.220062+00:00",
+    "checked_at": "2026-11-30T19:28:51.454153+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
