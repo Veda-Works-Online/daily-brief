@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:48:52.802488+00:00",
+  "updated": "2026-11-30T15:54:01.866686+00:00",
   "items": [
     {
       "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
@@ -6275,6 +6275,51 @@
         "source_status": "CURRENT"
       },
       {
+        "id": "allenai/olmicro-2.7b-base",
+        "name": "olmicro-2.7b-base",
+        "publisher": "allenai",
+        "licence": "apache-2.0",
+        "published": "2026-11-15T23:18:57+00:00",
+        "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
+        "source_status": "CURRENT"
+      },
+      {
+        "id": "allenai/olmicro-1.4b-base",
+        "name": "olmicro-1.4b-base",
+        "publisher": "allenai",
+        "licence": "apache-2.0",
+        "published": "2026-11-15T23:17:17+00:00",
+        "url": "https://huggingface.co/allenai/olmicro-1.4b-base",
+        "source_status": "CURRENT"
+      },
+      {
+        "id": "allenai/olmicro-810m-base",
+        "name": "olmicro-810m-base",
+        "publisher": "allenai",
+        "licence": "apache-2.0",
+        "published": "2026-11-15T23:17:08+00:00",
+        "url": "https://huggingface.co/allenai/olmicro-810m-base",
+        "source_status": "CURRENT"
+      },
+      {
+        "id": "allenai/olmicro-450m-base",
+        "name": "olmicro-450m-base",
+        "publisher": "allenai",
+        "licence": "apache-2.0",
+        "published": "2026-11-15T23:16:55+00:00",
+        "url": "https://huggingface.co/allenai/olmicro-450m-base",
+        "source_status": "CURRENT"
+      },
+      {
+        "id": "allenai/olmicro-275m-base",
+        "name": "olmicro-275m-base",
+        "publisher": "allenai",
+        "licence": "apache-2.0",
+        "published": "2026-11-15T23:16:37+00:00",
+        "url": "https://huggingface.co/allenai/olmicro-275m-base",
+        "source_status": "CURRENT"
+      },
+      {
         "id": "microsoft/Sentiment-Analysis-7B",
         "name": "Sentiment-Analysis-7B",
         "publisher": "microsoft",
@@ -6390,54 +6435,9 @@
         "published": "2026-08-13T21:05:48+00:00",
         "url": "https://huggingface.co/ibm-granite/granite-4.2-8b-nvfp4",
         "source_status": "CURRENT"
-      },
-      {
-        "id": "ibm-granite/granite-4.2-8b-mxfp4",
-        "name": "granite-4.2-8b-mxfp4",
-        "publisher": "ibm-granite",
-        "licence": "apache-2.0",
-        "published": "2026-08-13T21:05:29+00:00",
-        "url": "https://huggingface.co/ibm-granite/granite-4.2-8b-mxfp4",
-        "source_status": "CURRENT"
-      },
-      {
-        "id": "ibm-granite/granite-4.2-8b-fp8",
-        "name": "granite-4.2-8b-fp8",
-        "publisher": "ibm-granite",
-        "licence": "apache-2.0",
-        "published": "2026-08-13T21:05:07+00:00",
-        "url": "https://huggingface.co/ibm-granite/granite-4.2-8b-fp8",
-        "source_status": "CURRENT"
-      },
-      {
-        "id": "ibm-granite/granite-4.2-3b-nvfp4",
-        "name": "granite-4.2-3b-nvfp4",
-        "publisher": "ibm-granite",
-        "licence": "apache-2.0",
-        "published": "2026-08-13T21:04:44+00:00",
-        "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-nvfp4",
-        "source_status": "CURRENT"
-      },
-      {
-        "id": "ibm-granite/granite-4.2-3b-mxfp4",
-        "name": "granite-4.2-3b-mxfp4",
-        "publisher": "ibm-granite",
-        "licence": "apache-2.0",
-        "published": "2026-08-13T21:04:23+00:00",
-        "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-mxfp4",
-        "source_status": "CURRENT"
-      },
-      {
-        "id": "ibm-granite/granite-4.2-3b-fp8",
-        "name": "granite-4.2-3b-fp8",
-        "publisher": "ibm-granite",
-        "licence": "apache-2.0",
-        "published": "2026-08-13T21:03:50+00:00",
-        "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-fp8",
-        "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T15:48:47.659931+00:00",
+    "checked_at": "2026-11-30T15:53:57.652093+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
