@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:34:01.791336+00:00",
+  "updated": "2026-11-30T19:39:47.186311+00:00",
   "items": [
     {
       "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
@@ -374,6 +374,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "03cb4a4d268a98da041d7ec3"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "published": "2026-11-30T00:00:00+00:00",
+      "retrieved_at": "2026-11-30T19:39:44.120237+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e508a0d2b263696e1294d966"
     },
     {
       "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
@@ -1736,13 +1753,13 @@
       "story_fingerprint": "3c0048291b3e631831156ce8"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1750,7 +1767,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
+      "story_fingerprint": "51cc66f43581801febc1e4ac"
     },
     {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -1770,13 +1787,13 @@
       "story_fingerprint": "1111b8ff58ac72400471ff13"
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "summary": "",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1784,7 +1801,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "51cc66f43581801febc1e4ac"
+      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
     },
     {
       "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
@@ -3436,23 +3453,6 @@
       "story_fingerprint": "90baab2ebce2ae5227eae087"
     },
     {
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "source": "OpenAI",
-      "published": "2026-11-19T00:00:00+00:00",
-      "retrieved_at": "2026-11-19T23:31:36.186113+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "349e696538a9bd744e9bc9ea"
-    },
-    {
       "title": "Deploying Daybreak Red",
       "url": "https://openai.com/business/learn/deploying-daybreak-red",
       "source": "OpenAI",
@@ -3470,13 +3470,13 @@
       "story_fingerprint": "3ddf2039d217ea0f2d9c9e85"
     },
     {
-      "title": "Explore the Codex Security Plugin",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
       "source": "OpenAI",
       "published": "2026-11-19T00:00:00+00:00",
-      "retrieved_at": "2026-11-19T23:31:36.186102+00:00",
+      "retrieved_at": "2026-11-19T23:31:36.186113+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -3484,7 +3484,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "268c6c3a657d9811b9036e66"
+      "story_fingerprint": "349e696538a9bd744e9bc9ea"
     },
     {
       "title": "Get started with Daybreak Blue",
@@ -3502,6 +3502,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "ad40bc77b2d22fba599962af"
+    },
+    {
+      "title": "Explore the Codex Security Plugin",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "source": "OpenAI",
+      "published": "2026-11-19T00:00:00+00:00",
+      "retrieved_at": "2026-11-19T23:31:36.186102+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "268c6c3a657d9811b9036e66"
     },
     {
       "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "69ad5d496d32d1b4e43e1e0f"
-    },
-    {
-      "title": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future deals in doubt",
-      "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt",
-      "source": "TechCrunch AI",
-      "published": "2026-11-18T01:44:21+00:00",
-      "retrieved_at": "2026-11-18T01:48:51.397759+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The value of Nvidia’s private investments has nearly tripled over the past nine months, fueled by Jensen Huang’s aggressive dealmaking and rising valuations of its existing portfolio companies.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8b3e60c3df5de5070eed6a72"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T19:33:56.521792+00:00",
+    "checked_at": "2026-11-30T19:39:43.178004+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
