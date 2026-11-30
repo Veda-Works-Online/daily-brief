@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-30T08:02:01.969787+00:00",
+  "updated": "2026-11-30T08:07:00.577880+00:00",
   "items": [
+    {
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "source": "Wired",
+      "published": "2026-11-30T08:00:00+00:00",
+      "retrieved_at": "2026-11-30T08:06:57.861355+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "648dd79c295d2e80afecce0f"
+    },
     {
       "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
       "url": "https://wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4138cc96b05130029bbd5383"
-    },
-    {
-      "title": "Apple services, including iCloud, App Store, Apple Music, and more, hit by outage",
-      "url": "https://techcrunch.com/2026/11/17/apple-services-including-icloud-app-store-and-apple-music-hit-by-outage",
-      "source": "TechCrunch",
-      "published": "2026-11-17T18:55:40+00:00",
-      "retrieved_at": "2026-11-17T19:43:38.951637+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Apple's status page confirms its services are facing outages, but has not confirmed the cause.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ed559dea7f299970802a5d94"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T08:01:52.229670+00:00",
+    "checked_at": "2026-11-30T08:06:56.777919+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
