@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-30T07:02:05.090324+00:00",
+  "updated": "2026-11-30T07:07:03.030246+00:00",
   "items": [
+    {
+      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "url": "https://wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai",
+      "source": "Wired",
+      "published": "2026-11-30T07:00:00+00:00",
+      "retrieved_at": "2026-11-30T07:07:00.281092+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "03cb4a4d268a98da041d7ec3"
+    },
     {
       "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
       "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ed559dea7f299970802a5d94"
-    },
-    {
-      "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-      "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off",
-      "source": "TechCrunch AI",
-      "published": "2026-11-17T18:48:23+00:00",
-      "retrieved_at": "2026-11-17T19:02:44.083964+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Google's Gemini update extending chat retention will roll out globally over the coming weeks.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "475dff0a72c6d0e341f9588a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T07:01:57.603785+00:00",
+    "checked_at": "2026-11-30T07:06:59.144166+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
