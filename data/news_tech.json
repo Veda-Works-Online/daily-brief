@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-30T22:19:41.842417+00:00",
+  "updated": "2026-11-30T22:24:33.526108+00:00",
   "items": [
+    {
+      "title": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+      "source": "Ars Technica AI",
+      "published": "2026-11-30T22:19:21+00:00",
+      "retrieved_at": "2026-11-30T22:24:29.837129+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "be99953aa99a5115046156c5"
+    },
     {
       "title": "China’s new export rules may block US access to robotics hardware",
       "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "259bd3365a9e8ab9612de5c3"
-    },
-    {
-      "title": "Lovable Wants You to Vibe Code Your Dream Job",
-      "url": "https://wired.com/story/lovable-wants-you-to-vibe-code-a-living",
-      "source": "Wired",
-      "published": "2026-11-18T10:00:00+00:00",
-      "retrieved_at": "2026-11-18T10:05:30.150085+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "This Swedish startup dominated the vibe-coded app boom. Two years after launch, Lovable is shifting gears to help users run vibe-coded businesses.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "440df2fa34cdf0742d3cb68a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T22:19:34.362471+00:00",
+    "checked_at": "2026-11-30T22:24:28.681442+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
