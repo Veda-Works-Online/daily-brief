@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-30T17:19:09.452139+00:00",
+  "updated": "2026-11-30T17:24:02.931998+00:00",
   "items": [
+    {
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+      "source": "Ars Technica",
+      "published": "2026-11-30T17:22:08+00:00",
+      "retrieved_at": "2026-11-30T17:23:58.963919+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "588766b29a329ece5335b119"
+    },
     {
       "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
       "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
@@ -4218,11 +4235,11 @@
       "story_fingerprint": "b9e26f8f6ac1976d0b4e92b2"
     },
     {
-      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "url": "https://huggingface.co/blog/rumble-2-flash",
+      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+      "url": "https://huggingface.co/blog/moe-expert-streaming",
       "source": "Hugging Face",
       "published": "2026-11-18T00:00:00+00:00",
-      "retrieved_at": "2026-11-30T17:19:05.088778+00:00",
+      "retrieved_at": "2026-11-30T17:23:58.540123+00:00",
       "feed_url": "https://huggingface.co/blog/feed.xml",
       "summary": "",
       "isAI": true,
@@ -4232,24 +4249,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "2135f216fe0c1494d2cb2c8b"
-    },
-    {
-      "title": "The Silent Consensus",
-      "url": "https://openai.com/index/the-silent-consensus",
-      "source": "OpenAI",
-      "published": "2026-11-18T00:00:00+00:00",
-      "retrieved_at": "2026-11-18T18:06:51.474925+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "259bd3365a9e8ab9612de5c3"
+      "story_fingerprint": "ede125ce07a48938f61ea2f8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T17:19:04.078610+00:00",
+    "checked_at": "2026-11-30T17:23:57.540448+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
