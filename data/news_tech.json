@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-30T18:04:04.337384+00:00",
+  "updated": "2026-11-30T18:09:00.239929+00:00",
   "items": [
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "url": "https://wired.com/story/anthropic-lattice-post-quantum-encryption-research",
+      "source": "Wired",
+      "published": "2026-11-30T18:02:03+00:00",
+      "retrieved_at": "2026-11-30T18:08:57.470891+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c877f1b3abff35b84a1699f7"
+    },
     {
       "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
       "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "68dd146ca41fc8ca8e504360"
-    },
-    {
-      "title": "Nvidia promises that revenue will keep soaring — for now",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now",
-      "source": "TechCrunch AI",
-      "published": "2026-11-18T00:16:50+00:00",
-      "retrieved_at": "2026-11-18T00:18:57.569020+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Despite the turmoil Nvidia is in after the departure of its disgraced founder and CEO Jensen Huang, the company projected that its streak of record-breaking revenue isn't about to stop.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "19cc4fdb19758cdd972ea28b"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T18:04:00.001866+00:00",
+    "checked_at": "2026-11-30T18:08:56.229527+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
