@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:19:49.270739+00:00",
+  "updated": "2026-11-30T20:24:45.431684+00:00",
   "items": [
     {
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
@@ -85,6 +85,23 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "588766b29a329ece5335b119"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "source": "Google AI",
+      "published": "2026-11-30T17:00:00+00:00",
+      "retrieved_at": "2026-11-30T20:24:40.209857+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "94ae4c6d5a139e54c1ebad39"
     },
     {
       "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "1d7ad71c53b8eafb8d722814"
-    },
-    {
-      "title": "Inside the Codex sandbox",
-      "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "source": "OpenAI",
-      "published": "2026-11-18T08:00:00+00:00",
-      "retrieved_at": "2026-11-18T18:06:51.474893+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "1cf6500fb5e47411b8cf0d12"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T20:19:44.403525+00:00",
+    "checked_at": "2026-11-30T20:24:39.468412+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
