@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-30T14:08:31.720160+00:00",
+  "updated": "2026-11-30T14:59:01.791691+00:00",
   "items": [
+    {
+      "title": "Ukraine curbing news reports on Russian strikes criticised by press freedom group",
+      "url": "https://bbc.co.uk/news/articles/cmdx1rn4yypro",
+      "source": "BBC World",
+      "published": "2026-11-30T14:28:39+00:00",
+      "retrieved_at": "2026-11-30T14:58:58.373356+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "32792537cf8a0a6f94299765"
+    },
     {
       "title": "Why North Korea expelled Switzerland's diplomats",
       "url": "https://dw.com/en/why-north-korea-expelled-switzerland-s-diplomats/a-80097522",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2b735c7dd920ff3da79c8cf4"
-    },
-    {
-      "title": "Russian strikes on Ukraine kill five, cause power outages in five regions",
-      "url": "https://aljazeera.com/news/2026/11/25/russian-strikes-on-ukraine-cause-power-outages-in-five-regions",
-      "source": "Al Jazeera",
-      "published": "2026-11-25T12:19:17+00:00",
-      "retrieved_at": "2026-11-25T14:31:26.676615+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "A Ukrainian official says attacks on Zaporizhia and Dnipropetrovsk regions damaged a number of energy sites.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "faa601fff092af50fe528fab"
     }
   ],
   "unverified_history": [
