@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-30T13:53:21.597745+00:00",
+  "updated": "2026-11-30T13:58:22.368373+00:00",
   "items": [
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face",
+      "published": "2026-11-30T13:56:10+00:00",
+      "retrieved_at": "2026-11-30T13:58:18.020836+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "bf472c717a9ed93106b9ea53"
+    },
     {
       "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "938544a006a2c5db83014b80"
-    },
-    {
-      "title": "How to Tell If It’s a Cyberattack or Just an Outage",
-      "url": "https://wired.com/story/how-to-tell-if-its-a-cyberattack-or-just-an-outage",
-      "source": "Wired",
-      "published": "2026-11-17T19:40:57+00:00",
-      "retrieved_at": "2026-11-17T19:48:40.907498+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Email, flights, banks; network failures are piling up. Here’s how WIRED investigates if they’re the result of hacker mayhem. (Hint: usually not.)",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "0c4db0612e1f370739a62262"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T13:53:15.826314+00:00",
+    "checked_at": "2026-11-30T13:58:17.532770+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
