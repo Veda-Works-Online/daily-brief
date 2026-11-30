@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-30T23:24:31.354043+00:00",
+  "updated": "2026-11-30T23:29:35.515904+00:00",
   "items": [
+    {
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online",
+      "source": "TechCrunch",
+      "published": "2026-11-30T23:27:25+00:00",
+      "retrieved_at": "2026-11-30T23:29:31.879403+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "526eb5824b7205eda3b1aceb"
+    },
     {
       "title": "Nine European gadgets worth gifting this holiday season",
       "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a2b1d7c9e122c7c8a306041f"
-    },
-    {
-      "title": "China dominates battery graphite, but this startup could break the monopoly",
-      "url": "https://techcrunch.com/2026/11/18/china-dominates-battery-graphite-but-this-startup-could-break-the-monopoly",
-      "source": "TechCrunch",
-      "published": "2026-11-18T11:00:00+00:00",
-      "retrieved_at": "2026-11-18T11:00:39.869477+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Chinese companies maintain near total dominance of the graphite industry, but Molten Industries says its new factory in Oakland could spell the end of the monopoly.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9bc1a4bc9e90cbed15e1f228"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-11-30T23:24:26.534320+00:00",
+    "checked_at": "2026-11-30T23:29:30.672640+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
