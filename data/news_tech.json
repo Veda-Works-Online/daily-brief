@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-01T17:13:25.641621+00:00",
+  "updated": "2026-12-01T17:18:21.475760+00:00",
   "items": [
+    {
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T17:15:52+00:00",
+      "retrieved_at": "2026-12-01T17:18:17.280750+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "78a6dab5022281416c72ad8d"
+    },
+    {
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline",
+      "source": "TechCrunch",
+      "published": "2026-12-01T17:15:28+00:00",
+      "retrieved_at": "2026-12-01T17:18:17.985822+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "2dbda3a46ab6973ed54276a2"
+    },
     {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "52e5e6c103eafcc9c801214f"
-    },
-    {
-      "title": "Spend management platform Payhawk announces $280M raise, 2B valuation",
-      "url": "https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation",
-      "source": "TechCrunch",
-      "published": "2026-11-18T19:29:41+00:00",
-      "retrieved_at": "2026-11-18T19:57:35.460141+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Founded in 2018, Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "6df9ad0a3091e239c45f6f1f"
-    },
-    {
-      "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-      "url": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show",
-      "source": "Ars Technica AI",
-      "published": "2026-11-18T19:19:33+00:00",
-      "retrieved_at": "2026-11-18T19:42:27.620639+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Erratic Muse outputs sharing random bank, bitcoin balances aren’t real, Meta says.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8b590b6dcfcd348adf2e97ea"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T17:13:20.422602+00:00",
+    "checked_at": "2026-12-01T17:18:16.873818+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
