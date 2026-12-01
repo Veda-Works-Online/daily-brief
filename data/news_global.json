@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-01T17:13:34.110026+00:00",
+  "updated": "2026-12-01T17:43:33.226129+00:00",
   "items": [
+    {
+      "title": "Al Jazeera visits Tehran market as currency hits record low",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T17:30:11+00:00",
+      "retrieved_at": "2026-12-01T17:43:28.471189+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Iran's currency has hit a record low of 3 million against the US dollar.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "39f3082205bff4f0ed29ccf6"
+    },
     {
       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "url": "https://bbc.co.uk/news/articles/cj5y12ge4rd3o",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9d3e1887ec75edd21119ff17"
-    },
-    {
-      "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-      "url": "https://bbc.co.uk/news/articles/c39w9y5dx4k5o",
-      "source": "BBC World",
-      "published": "2026-11-26T17:54:22+00:00",
-      "retrieved_at": "2026-11-26T17:55:55.843760+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "2a172399320c7fefadcc7cd3"
     }
   ],
   "unverified_history": [

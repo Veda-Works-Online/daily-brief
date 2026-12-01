@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T17:38:19.176782+00:00",
+  "updated": "2026-12-01T17:43:24.602828+00:00",
   "items": [
+    {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date",
+      "source": "Wired",
+      "published": "2026-12-01T17:35:16+00:00",
+      "retrieved_at": "2026-12-01T17:43:19.139845+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "770ab6ac0e936636063fe6c3"
+    },
     {
       "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
       "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "272889d13166f120397d0bfd"
-    },
-    {
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "source": "Hugging Face",
-      "published": "2026-11-18T19:54:56+00:00",
-      "retrieved_at": "2026-11-18T19:57:34.972374+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "52e5e6c103eafcc9c801214f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T17:38:13.664532+00:00",
+    "checked_at": "2026-12-01T17:43:17.973820+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
