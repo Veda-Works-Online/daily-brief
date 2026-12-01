@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T19:38:19.839014+00:00",
+  "updated": "2026-12-01T19:43:17.771094+00:00",
   "items": [
+    {
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
+      "source": "TechCrunch",
+      "published": "2026-12-01T19:38:52+00:00",
+      "retrieved_at": "2026-12-01T19:43:14.229621+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "febb5412a6b1d4e24aa1cd15"
+    },
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4882f0b5eb582cadb0968d56"
-    },
-    {
-      "title": "Palmer Luckey thinks China is ‘thrilled to have Jensen out,’ so he wants the ousted Nvidia CEO reinstated",
-      "url": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated",
-      "source": "TechCrunch AI",
-      "published": "2026-11-18T21:31:21+00:00",
-      "retrieved_at": "2026-11-18T21:57:16.075302+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "\"It makes America weaker to knock him out,\" the Anduril CEO said about ousted Nvidia leader Jensen Huang.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "5aa68dafd8eae37a0f7f7b40"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T19:38:11.359196+00:00",
+    "checked_at": "2026-12-01T19:43:13.161810+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
