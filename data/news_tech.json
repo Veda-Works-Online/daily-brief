@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-01T22:58:54.949880+00:00",
+  "updated": "2026-12-01T23:03:54.676428+00:00",
   "items": [
+    {
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long",
+      "source": "TechCrunch",
+      "published": "2026-12-01T23:00:00+00:00",
+      "retrieved_at": "2026-12-01T23:03:51.399545+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "cfdf430b70cfcfba21c61b77"
+    },
+    {
+      "title": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
+      "url": "https://wired.com/gallery/best-samsung-phones",
+      "source": "Wired",
+      "published": "2026-12-01T23:00:00+00:00",
+      "retrieved_at": "2026-12-01T23:03:51.362274+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "From flagship and budget to flipping and folding, Samsung’s Galaxy range spans the breadth of the smartphone cosmos. WIRED’s here to help you choose.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "044053a5fbaea2c2a70158d7"
+    },
     {
       "title": "US plan to fix root cause of air traffic ground stop misses need for oversight",
       "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "36a7a337d2aa088988f78863"
-    },
-    {
-      "title": "Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit",
-      "source": "TechCrunch AI",
-      "published": "2026-11-18T23:17:28+00:00",
-      "retrieved_at": "2026-11-18T23:22:17.526129+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Microsoft CEO Satya Nadella expressed confidence in Jensen Huang's successor Colette Kress, who is serving as Nvidia's interim CEO.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8d86910e1f3cdf4a6f143850"
-    },
-    {
-      "title": "Ukraine blew up Putin’s bridge using relay drones to bypass Starlink limits",
-      "url": "https://arstechnica.com/gadgets/2026/11/ukraine-blew-up-putins-bridge-using-relay-drones-to-bypass-starlink-limits",
-      "source": "Ars Technica",
-      "published": "2026-11-18T23:10:39+00:00",
-      "retrieved_at": "2026-11-18T23:17:14.227244+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Ukraine's strike used homegrown tech while adapting battlefield lessons from its adversary.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d0d1fdf2f68b504d16b7c8f9"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T22:58:50.162002+00:00",
+    "checked_at": "2026-12-01T23:03:49.997487+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
