@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T15:17:36.120355+00:00",
+  "updated": "2026-12-01T15:22:31.474398+00:00",
   "items": [
+    {
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments",
+      "source": "TechCrunch",
+      "published": "2026-12-01T15:18:24+00:00",
+      "retrieved_at": "2026-12-01T15:22:28.335767+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "45ab87d4433cb619948d10ef"
+    },
     {
       "title": "Huang defends China chip strategy, denies national security violations",
       "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0d18237bee95041cab4a01a5"
-    },
-    {
-      "title": "Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool",
-      "url": "https://wired.com/story/artex-ai-hacking-tools",
-      "source": "Wired",
-      "published": "2026-11-18T16:35:24+00:00",
-      "retrieved_at": "2026-11-18T17:51:54.770395+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Artex and similar penetration testing tools allow newbie hackers to scan targeted systems for vulnerabilities and successfully wage attacks using prompts fed to chatbots.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "39e8fd5d3128785d0225b519"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T15:17:29.182396+00:00",
+    "checked_at": "2026-12-01T15:22:27.438025+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
