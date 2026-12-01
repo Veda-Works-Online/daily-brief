@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-01T15:58:23.848672+00:00",
+  "updated": "2026-12-01T16:03:22.706340+00:00",
   "items": [
+    {
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T16:01:24+00:00",
+      "retrieved_at": "2026-12-01T16:03:17.388129+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8cf96bff1a57e8cdfa7c82fd"
+    },
+    {
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app",
+      "source": "TechCrunch",
+      "published": "2026-12-01T16:00:00+00:00",
+      "retrieved_at": "2026-12-01T16:03:18.223597+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Disney+ and Hulu have officially come together in one app.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "a14c10210fbb596ff26f0d9d"
+    },
     {
       "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
       "url": "https://huggingface.co/blog/allenai/dr-tulu2",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "74ab3c0ae1cd278b6bc3fd4e"
-    },
-    {
-      "title": "More banks say customers using AI agents are on their own — even if they get hacked",
-      "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked",
-      "source": "TechCrunch AI",
-      "published": "2026-11-18T17:32:10+00:00",
-      "retrieved_at": "2026-11-18T18:06:50.759432+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Citi is the latest major financial institution to put the breaks on personal finance AI agents.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "73da9e3d728ca31d5c5277e2"
-    },
-    {
-      "title": "A Muslim Author Is Suing xAI After People Used Grok to Strip Her Hijab",
-      "url": "https://wired.com/story/a-muslim-author-is-suing-xai-after-people-used-grok-to-strip-her-hijab",
-      "source": "Wired",
-      "published": "2026-11-18T17:30:54+00:00",
-      "retrieved_at": "2026-11-18T17:36:43.959370+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "“The only way you get some change against Big Tech is to sue them,” says lawyer Hillary Nappi, who is representing Amani Al-Khatahtbeh in the lawsuit.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c7544e0bf271c368150124fb"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T15:58:19.167074+00:00",
+    "checked_at": "2026-12-01T16:03:17.077137+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
