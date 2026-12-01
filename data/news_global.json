@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:02:21.902411+00:00",
+  "updated": "2026-12-01T13:07:17.071439+00:00",
   "items": [
     {
       "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
@@ -16,6 +16,22 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "830459f3523684904fc9a158"
+    },
+    {
+      "title": "Kim Jong Un arrives in China for state visit",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T12:54:20+00:00",
+      "retrieved_at": "2026-12-01T13:07:13.138836+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "North Korea’s Kim Jong Un is in Beijing for the first official state visit since 1982.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "519389ccd0136753865b092c"
     },
     {
       "title": "Great Sea Interconnector (GSI) project: Electricity cable linking Greece, Cyprus and Israel faces political and financial hurdles",
@@ -38,9 +54,9 @@
       "url": "https://aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
       "source": "Al Jazeera",
       "published": "2026-12-01T12:25:28+00:00",
-      "retrieved_at": "2026-12-01T12:42:18.129725+00:00",
+      "retrieved_at": "2026-12-01T13:07:13.138853+00:00",
       "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "This is a breaking news story.",
+      "summary": "The former military chief says he is nearly ready to form a government, after sealing coalition deals with key partners",
       "category": "global",
       "relevance": "global",
       "verification_status": "SOURCE_CONFIRMED",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6940bcea160958b0a3e7b887"
-    },
-    {
-      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-      "url": "https://bbc.co.uk/news/articles/cqvg2n4mzl1jo",
-      "source": "BBC World",
-      "published": "2026-11-26T10:14:08+00:00",
-      "retrieved_at": "2026-11-26T12:04:42.275861+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9197cbc7b8f0d7ca9d1ac7e3"
     }
   ],
   "unverified_history": [
