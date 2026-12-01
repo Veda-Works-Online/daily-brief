@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T16:08:24.138483+00:00",
+  "updated": "2026-12-01T16:13:24.383581+00:00",
   "items": [
+    {
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "url": "https://wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai",
+      "source": "Wired",
+      "published": "2026-12-01T16:08:37+00:00",
+      "retrieved_at": "2026-12-01T16:13:17.082482+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "00efc0ed60da7da6e275562d"
+    },
     {
       "title": "Google expands its tools for publishers as search traffic dries up",
       "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a8f40d0bd1ad8dadf9ec1823"
-    },
-    {
-      "title": "Google’s AI feature in Search gets its own incognito mode",
-      "url": "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode",
-      "source": "TechCrunch AI",
-      "published": "2026-11-18T18:04:05+00:00",
-      "retrieved_at": "2026-11-18T18:06:50.759401+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Google's new temporary threads let users have conversations in AI Mode without adding them to their search history or influencing future recommendations.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "74ab3c0ae1cd278b6bc3fd4e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T16:08:19.542714+00:00",
+    "checked_at": "2026-12-01T16:13:15.937100+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
