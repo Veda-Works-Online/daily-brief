@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T20:49:10.544308+00:00",
+  "updated": "2026-12-01T20:54:03.467634+00:00",
   "items": [
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T20:50:04+00:00",
+      "retrieved_at": "2026-12-01T20:53:57.078757+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c7d09c4436f26d63a28b09ff"
+    },
     {
       "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
       "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f98effa708ed76d03b0b40c6"
-    },
-    {
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-      "source": "Google DeepMind",
-      "published": "2026-11-18T21:35:43+00:00",
-      "retrieved_at": "2026-11-18T21:37:19.561238+00:00",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://deepmind.google/blog/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "9ff50b55842f1a5a32e5cd9a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T20:49:04.795687+00:00",
+    "checked_at": "2026-12-01T20:53:56.487924+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
