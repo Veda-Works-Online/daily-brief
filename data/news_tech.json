@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T19:18:22.096571+00:00",
+  "updated": "2026-12-01T19:23:16.182970+00:00",
   "items": [
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "source": "Ars Technica AI",
+      "published": "2026-12-01T19:17:08+00:00",
+      "retrieved_at": "2026-12-01T19:23:10.336111+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6dbf69e1ad3f68189cc93a4a"
+    },
     {
       "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
       "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5aa68dafd8eae37a0f7f7b40"
-    },
-    {
-      "title": "America’s AI Chip War Is Heating Up in the Dumbest Possible Ways",
-      "url": "https://wired.com/story/the-ai-chip-war-meets-the-jensen-huang-affair",
-      "source": "Wired",
-      "published": "2026-11-18T21:15:00+00:00",
-      "retrieved_at": "2026-11-18T21:22:15.553042+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The Trump administration announced plans to clamp down on China’s access to AI chips. Apparently, the cheating scandal of the century was the motivation they were missing.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "dd56321e4ebaf18ffa596060"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T19:18:17.277315+00:00",
+    "checked_at": "2026-12-01T19:23:09.566709+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
