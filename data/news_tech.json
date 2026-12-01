@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T22:48:57.179292+00:00",
+  "updated": "2026-12-01T22:53:55.936549+00:00",
   "items": [
+    {
+      "title": "US plan to fix root cause of air traffic ground stop misses need for oversight",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight",
+      "source": "Ars Technica",
+      "published": "2026-12-01T22:51:08+00:00",
+      "retrieved_at": "2026-12-01T22:53:50.542753+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "62aa674ffa838ac7e52b5dd4"
+    },
     {
       "title": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
       "url": "https://wired.com/story/best-google-pixel-phone",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d0d1fdf2f68b504d16b7c8f9"
-    },
-    {
-      "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-      "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web",
-      "source": "TechCrunch AI",
-      "published": "2026-11-18T22:58:11+00:00",
-      "retrieved_at": "2026-11-18T23:02:15.447827+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Microsoft's CEO says AI agents could disrupt advertising-driven business models, forcing companies like Amazon to rethink how they compete for customers.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "65ef233737217ef773685807"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T22:48:50.474555+00:00",
+    "checked_at": "2026-12-01T22:53:49.198034+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
