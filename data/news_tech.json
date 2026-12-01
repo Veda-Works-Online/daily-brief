@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T23:23:57.557091+00:00",
+  "updated": "2026-12-01T23:28:54.020051+00:00",
   "items": [
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T23:25:16+00:00",
+      "retrieved_at": "2026-12-01T23:28:49.510235+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b4f0713388862dffa22b8571"
+    },
     {
       "title": "Tariffs and taxes push battery prices up, but maybe not for long",
       "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "32083c0c34dfaf6343fb132f"
-    },
-    {
-      "title": "Elon Musk says ousting Jensen Huang is like ‘kicking Michael Jordan off your team’",
-      "url": "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team",
-      "source": "TechCrunch AI",
-      "published": "2026-11-18T23:25:17+00:00",
-      "retrieved_at": "2026-11-18T23:27:13.835598+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "“I don’t think [Huang is] disloyal to the United States,\" Musk said.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "36a7a337d2aa088988f78863"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T23:23:52.562006+00:00",
+    "checked_at": "2026-12-01T23:28:48.953123+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
