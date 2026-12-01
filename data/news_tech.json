@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-01T16:58:16.917639+00:00",
+  "updated": "2026-12-01T17:03:31.140063+00:00",
   "items": [
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "source": "Google DeepMind",
+      "published": "2026-12-01T17:01:46+00:00",
+      "retrieved_at": "2026-12-01T17:03:23.750368+00:00",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://deepmind.google/blog/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "163b5d353f4f931613d2aa7a"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "source": "Google DeepMind",
+      "published": "2026-12-01T16:58:29+00:00",
+      "retrieved_at": "2026-12-01T17:03:23.750387+00:00",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://deepmind.google/blog/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "5f1ae3aa79acfab238ab7969"
+    },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8b590b6dcfcd348adf2e97ea"
-    },
-    {
-      "title": "An AI Debt Collection Service Exposed 6.6 Million Accounts and 315,000 Call Recordings",
-      "url": "https://wired.com/story/ai-debt-collection-service-exposed-66-million-accounts-and-315000-call-recordings",
-      "source": "Wired",
-      "published": "2026-11-18T19:00:00+00:00",
-      "retrieved_at": "2026-11-18T19:06:48.837674+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "A pair of serious vulnerabilities in the CreditNirvana platform would have allowed attackers to access troves of detailed sensitive information, including emails, texts, and credit reports.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d2e1dacd642b76aea18156a6"
-    },
-    {
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "source": "Hugging Face",
-      "published": "2026-11-18T18:53:43+00:00",
-      "retrieved_at": "2026-11-18T18:56:41.918250+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "d1899b0831ec008f2498889a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T16:58:12.357882+00:00",
+    "checked_at": "2026-12-01T17:03:22.665420+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
