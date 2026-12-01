@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01T08:26:13.338004+00:00",
+  "updated": "2026-12-01T08:31:18.983385+00:00",
   "items": [
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      "source": "TechCrunch",
+      "published": "2026-12-01T08:30:00+00:00",
+      "retrieved_at": "2026-12-01T08:31:13.166122+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e8f59282d7783bf1651a4d0b"
+    },
     {
       "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
       "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "62efc6aeb35ed4b6d8af9290"
-    },
-    {
-      "title": "Nubia Redmagic 12 Pro Review: Furiously Fast but Flawed",
-      "url": "https://wired.com/review/nubia-redmagic-12-pro",
-      "source": "Wired",
-      "published": "2026-11-18T11:45:00+00:00",
-      "retrieved_at": "2026-11-18T11:50:33.986276+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The Nubia Redmagic 12 Pro offers a slick, big-screen experience and long battery life, but there are caveats",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "854a3c193b88dc5801ebbf6c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-01T08:26:09.486692+00:00",
+    "checked_at": "2026-12-01T08:31:12.122777+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
