@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T13:56:31.104502+00:00",
+  "updated": "2026-12-02T14:01:34.251287+00:00",
   "items": [
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "source": "TechCrunch",
+      "published": "2026-12-02T14:00:00+00:00",
+      "retrieved_at": "2026-12-02T14:01:30.767878+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "25f3c8ef65a2c9e40a8b5240"
+    },
     {
       "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
       "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
@@ -612,23 +629,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "dcddecc50c071b754b712662"
-    },
-    {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T14:00:00+00:00",
-      "retrieved_at": "2026-12-01T14:02:35.528583+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "25f3c8ef65a2c9e40a8b5240"
     },
     {
       "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T13:56:27.882689+00:00",
+    "checked_at": "2026-12-02T14:01:30.037373+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
