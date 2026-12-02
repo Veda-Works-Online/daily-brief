@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T21:37:15.305712+00:00",
+  "updated": "2026-12-02T21:42:17.950550+00:00",
   "items": [
+    {
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
+      "source": "TechCrunch",
+      "published": "2026-12-02T21:42:03+00:00",
+      "retrieved_at": "2026-12-02T21:42:12.157218+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f645ba6e7c1338908b25a771"
+    },
     {
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "db4e7292fce060cb5990a1a1"
-    },
-    {
-      "title": "What’s With All These Outages?",
-      "url": "https://wired.com/story/uncanny-valley-podcast-whats-with-all-these-outages",
-      "source": "Wired",
-      "published": "2026-11-19T21:57:01+00:00",
-      "retrieved_at": "2026-11-19T22:01:35.204426+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "This week on “Uncanny Valley,” we discuss the outages that have swept digital life over the past week, where new money from Anthropic’s IPO is going, and the AI chip world post-Jensen Huang.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7447d51ee9526f791132db8c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T21:37:11.585871+00:00",
+    "checked_at": "2026-12-02T21:42:11.022174+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
