@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:45:41.114247+00:00",
+  "updated": "2026-12-02T08:50:44.351846+00:00",
   "items": [
     {
       "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
@@ -32,6 +32,22 @@
       "evidence_url": "https://warontherocks.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b5eb72a9b045b2b6da93a5f7"
+    },
+    {
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "url": "https://bbc.co.uk/news/articles/cqd01k4znkpko",
+      "source": "BBC World",
+      "published": "2026-12-02T08:23:26+00:00",
+      "retrieved_at": "2026-12-02T08:50:39.350818+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns are part of China's submission.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "14b90e11fa557a421d41aaa8"
     },
     {
       "title": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "308cce35094819366c945562"
-    },
-    {
-      "title": "In Iran, child marriage risks complicated by war",
-      "url": "https://dw.com/en/in-iran-child-marriage-risks-complicated-by-war/a-80075473",
-      "source": "DW",
-      "published": "2026-11-27T13:06:00+00:00",
-      "retrieved_at": "2026-11-27T15:49:29.044962+00:00",
-      "feed_url": "https://rss.dw.com/rdf/rss-en-world",
-      "summary": "War, poverty and disrupted schooling could put more girls in Iran at risk of child marriage, rights advocates have warned.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "5a3d36a1804e0459af51ec49"
     }
   ],
   "unverified_history": [
