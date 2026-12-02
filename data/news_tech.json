@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:53:14.055236+00:00",
+  "updated": "2026-12-02T21:58:11.912356+00:00",
   "items": [
     {
       "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
@@ -442,6 +442,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "4be54a05ca64c2044035568c"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face",
+      "published": "2026-12-02T00:00:00+00:00",
+      "retrieved_at": "2026-12-02T21:58:08.114576+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e4829471af390c5acdaf85ac"
     },
     {
       "title": "Bringing dots to more people in ChatGPT",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c73a591bae2141769c4fa51c"
-    },
-    {
-      "title": "Amazon fights the Delivery Protection Act with homepage banner, in-app pop-up",
-      "url": "https://arstechnica.com/tech-policy/2026/11/amazon-takes-its-fight-against-nyc-delivery-bill-to-shoppers-with-in-app-pop-up",
-      "source": "Ars Technica",
-      "published": "2026-11-19T22:16:37+00:00",
-      "retrieved_at": "2026-11-20T19:29:59.205860+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Amazon now uses its shopping platform for political purposes.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "2709bca8d5d1325d646686a9"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T21:53:05.653687+00:00",
+    "checked_at": "2026-12-02T21:58:07.584607+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
