@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T17:02:22.700236+00:00",
+  "updated": "2026-12-02T17:07:30.036496+00:00",
   "items": [
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
+      "source": "TechCrunch",
+      "published": "2026-12-02T17:02:00+00:00",
+      "retrieved_at": "2026-12-02T17:07:25.788388+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "530010c18ad7911381a734a8"
+    },
     {
       "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
       "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "e34d29aca05742c61f8e3f68"
-    },
-    {
-      "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
-      "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories",
-      "source": "TechCrunch AI",
-      "published": "2026-11-19T17:00:00+00:00",
-      "retrieved_at": "2026-11-19T17:01:06.891508+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Everful has raised $48.5 million to expand its factory-direct sourcing platform, helping retailers source products from overseas manufacturers.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a52869c3fd351b8824a4f826"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T17:02:18.409587+00:00",
+    "checked_at": "2026-12-02T17:07:24.580490+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
