@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T19:42:29.083565+00:00",
+  "updated": "2026-12-02T19:47:24.146845+00:00",
   "items": [
+    {
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "url": "https://wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
+      "source": "Wired",
+      "published": "2026-12-02T19:38:13+00:00",
+      "retrieved_at": "2026-12-02T19:47:21.430281+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "929a94a3528ba16db823db09"
+    },
     {
       "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
       "url": "https://wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6634335288ddb862599c17f7"
-    },
-    {
-      "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-      "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert",
-      "source": "Ars Technica AI",
-      "published": "2026-11-19T20:19:28+00:00",
-      "retrieved_at": "2026-11-19T20:26:01.714381+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Lawsuit: Over 99% of school system’s AI gun alerts were false positives.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "0ec9587eca594a2593f80912"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T19:42:25.193595+00:00",
+    "checked_at": "2026-12-02T19:47:20.320828+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
