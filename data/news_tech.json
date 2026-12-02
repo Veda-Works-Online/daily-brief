@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:56:24.101213+00:00",
+  "updated": "2026-12-02T15:01:30.941711+00:00",
   "items": [
     {
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
@@ -136,6 +136,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "7bd4cf81b6999dd2657c972e"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-02T00:00:00+00:00",
+      "retrieved_at": "2026-12-02T15:01:28.235232+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
     },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -2603,13 +2620,13 @@
       "story_fingerprint": "3c0048291b3e631831156ce8"
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "summary": "",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -2617,7 +2634,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "51cc66f43581801febc1e4ac"
+      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
     },
     {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -2637,13 +2654,13 @@
       "story_fingerprint": "1111b8ff58ac72400471ff13"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -2651,7 +2668,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
+      "story_fingerprint": "51cc66f43581801febc1e4ac"
     },
     {
       "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2e5416914ef5b5e60ac0b00b"
-    },
-    {
-      "title": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself",
-      "url": "https://wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself",
-      "source": "Wired",
-      "published": "2026-11-19T12:00:00+00:00",
-      "retrieved_at": "2026-11-19T20:06:03.497026+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Investors betting a barnstorming $107 billion will weigh whether the company’s AI safety strategy and growing public anger toward data centers could impact its growth.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "2c2187da5965e3805337480c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T14:56:20.861824+00:00",
+    "checked_at": "2026-12-02T15:01:27.543970+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
