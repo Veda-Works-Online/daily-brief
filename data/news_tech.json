@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:57:20.252002+00:00",
+  "updated": "2026-12-02T17:02:22.700236+00:00",
   "items": [
     {
       "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
@@ -17,6 +17,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cf7d219e7f486745fa35a439"
+    },
+    {
+      "title": "Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban",
+      "url": "https://wired.com/story/deepfake-nude-ban-in-europe-not-working",
+      "source": "Wired",
+      "published": "2026-12-02T16:53:30+00:00",
+      "retrieved_at": "2026-12-02T17:02:19.542279+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "7c03f754a241723125f15eda"
     },
     {
       "title": "Instagram cracks down on undisclosed realistic AI-generated content",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a52869c3fd351b8824a4f826"
-    },
-    {
-      "title": "Google Built a Giant ‘Mirror Dimension’ Internet to Test Its Chrome AI Agents",
-      "url": "https://wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents",
-      "source": "Wired",
-      "published": "2026-11-19T17:00:00+00:00",
-      "retrieved_at": "2026-11-19T17:16:03.202311+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The company’s alternate-universe internet serves as a massive sandbox that allows the Chrome team to properly train AI browsing agents—without the risk of them going rogue.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "60691a7d7537fb6e15eba6e3"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T16:57:15.352040+00:00",
+    "checked_at": "2026-12-02T17:02:18.409587+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
