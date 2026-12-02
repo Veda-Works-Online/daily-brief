@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T19:22:21.706458+00:00",
+  "updated": "2026-12-02T19:27:21.569814+00:00",
   "items": [
+    {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+      "source": "Ars Technica AI",
+      "published": "2026-12-02T19:21:36+00:00",
+      "retrieved_at": "2026-12-02T19:27:18.840814+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "05aab55e211e7560ef32c584"
+    },
     {
       "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
       "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ecc2a5d9cde9e8e9dbcef4cc"
-    },
-    {
-      "title": "Google gives Gemini the ability to use your Mac for you",
-      "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you",
-      "source": "TechCrunch AI",
-      "published": "2026-11-19T18:09:11+00:00",
-      "retrieved_at": "2026-11-19T18:11:02.711470+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d9c88c73aa074a8113aa7df8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T19:22:17.047591+00:00",
+    "checked_at": "2026-12-02T19:27:17.945054+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
