@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T14:31:13.766399+00:00",
+  "updated": "2026-12-02T14:36:26.130810+00:00",
   "items": [
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T14:35:00+00:00",
+      "retrieved_at": "2026-12-02T14:36:19.862724+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ff04a1668dfbb971f0e987bf"
+    },
     {
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2c2187da5965e3805337480c"
-    },
-    {
-      "title": "Leaked: How Silicon Valley Elites Bankrolled an Anti-Migrant, Pro-Israel Propaganda Machine",
-      "url": "https://wired.com/story/leaked-how-silicon-valley-elites-bankrolled-anti-migrant-pro-israel-propaganda-machine",
-      "source": "Wired",
-      "published": "2026-11-19T11:00:00+00:00",
-      "retrieved_at": "2026-11-19T11:09:55.115516+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Documents reveal the sordid inner workings of Visegrad24, an obscure Polish influence operation that became one of Elon Musk’s favorite sources of fake news.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "eded08613873a52f36bd4478"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-02T14:31:07.201795+00:00",
+    "checked_at": "2026-12-02T14:36:19.560522+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
