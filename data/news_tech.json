@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T15:16:30.432558+00:00",
+  "updated": "2026-12-03T15:21:28.879983+00:00",
   "items": [
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T15:17:42+00:00",
+      "retrieved_at": "2026-12-03T15:21:24.046735+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9c6691766740a9b950189fd8"
+    },
     {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9c7f4bd4fb5359e144e11ad9"
-    },
-    {
-      "title": "Regular Tech Bros Are Worried About Honeypots",
-      "url": "https://wired.com/story/regular-tech-bros-are-worried-about-honeypots",
-      "source": "Wired",
-      "published": "2026-11-20T11:00:00+00:00",
-      "retrieved_at": "2026-11-20T11:08:21.609359+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The Jensen Huang scandal is the latest fuel for dating anxieties among newly rich and powerful tech workers.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "faaa0eec39ec75d0d5da728d"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T15:16:25.527007+00:00",
+    "checked_at": "2026-12-03T15:21:23.823210+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
