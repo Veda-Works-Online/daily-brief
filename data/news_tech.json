@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:18:07.088740+00:00",
+  "updated": "2026-12-03T00:23:08.106289+00:00",
   "items": [
     {
       "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
@@ -34,6 +34,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5176878ecd2d8e782b08d830"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "published": "2026-12-02T20:00:00+00:00",
+      "retrieved_at": "2026-12-03T00:23:01.666366+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "08f4d4c1c61380f8d2ee1a44"
     },
     {
       "title": "The demand for frontier intelligence",
@@ -2943,23 +2960,6 @@
       "story_fingerprint": "3c0048291b3e631831156ce8"
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "51cc66f43581801febc1e4ac"
-    },
-    {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "source": "OpenAI",
@@ -2992,6 +2992,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
+    },
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "published": "2026-11-24T00:00:00+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "51cc66f43581801febc1e4ac"
     },
     {
       "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f30b82364d352b529bb175e4"
-    },
-    {
-      "title": "Want to see your live AI usage on your Mac’s icons? This clever new app lets you",
-      "url": "https://techcrunch.com/2026/11/19/want-to-see-your-live-ai-usage-on-your-macs-icons-this-clever-new-app-lets-you",
-      "source": "TechCrunch",
-      "published": "2026-11-19T22:33:26+00:00",
-      "retrieved_at": "2026-11-19T23:01:31.354574+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "IconSwapper brings your Mac's app icons to life with real-time data, animations, and playful customizations that make your desktop more fun.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c73a591bae2141769c4fa51c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T00:18:02.825187+00:00",
+    "checked_at": "2026-12-03T00:23:00.707379+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
