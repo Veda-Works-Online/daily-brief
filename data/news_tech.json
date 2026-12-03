@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T21:36:55.966625+00:00",
+  "updated": "2026-12-03T21:41:55.443918+00:00",
   "items": [
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
+      "source": "Ars Technica AI",
+      "published": "2026-12-03T21:38:30+00:00",
+      "retrieved_at": "2026-12-03T21:41:52.397004+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "316ada6de65b9d47ecbe0bf5"
+    },
     {
       "title": "Google gives Googlebook OS some much-needed attention in big December update",
       "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d09820ef9e18411bc0d1000d"
-    },
-    {
-      "title": "The Outages Are Just Getting Started",
-      "url": "https://wired.com/story/brace-yourself-for-years-of-outage-chaos",
-      "source": "Wired",
-      "published": "2026-11-21T13:00:00+00:00",
-      "retrieved_at": "2026-11-21T13:07:22.928198+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "AI is forcing companies to patch their systems faster as attackers race to exploit newly discovered vulnerabilities. Welcome to internet outage hell.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7d1e2f391e47afec4cc76de6"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T21:36:51.489474+00:00",
+    "checked_at": "2026-12-03T21:41:51.325718+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
