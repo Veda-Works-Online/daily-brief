@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:07:01.427486+00:00",
+  "updated": "2026-12-03T18:12:10.342646+00:00",
   "items": [
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -102,6 +102,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2b96721a47363570ab766b37"
+    },
+    {
+      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai",
+      "source": "TechCrunch",
+      "published": "2026-12-03T15:44:54+00:00",
+      "retrieved_at": "2026-12-03T18:12:06.425016+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f70471e380b4ff23d408b188"
     },
     {
       "title": "Dew’s new web browser is an Arc alternative with AI agents",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0d0ae79fadd78a7b60173cd7"
-    },
-    {
-      "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
-      "url": "https://techcrunch.com/2026/11/20/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online",
-      "source": "TechCrunch",
-      "published": "2026-11-20T15:46:07+00:00",
-      "retrieved_at": "2026-11-20T17:20:04.103550+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Exclusive: A simple security lapse exposed transcriptions of police interviews and bodycam footage on a cloud server without a password.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1479feadfc812e8a9bc49ed7"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T18:06:56.623942+00:00",
+    "checked_at": "2026-12-03T18:12:04.978719+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
