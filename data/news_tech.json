@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T19:57:05.080776+00:00",
+  "updated": "2026-12-03T20:02:07.702315+00:00",
   "items": [
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T19:59:55+00:00",
+      "retrieved_at": "2026-12-03T20:02:01.861339+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "74f71310772130ca964c3620"
+    },
     {
       "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "10d1eaaa82a3b2fea6f8cdad"
-    },
-    {
-      "title": "Mint Mobile Discounts for November 2026",
-      "url": "https://wired.com/story/mint-mobile-promo-code",
-      "source": "Wired",
-      "published": "2026-11-21T06:00:00+00:00",
-      "retrieved_at": "2026-11-21T06:01:14.585792+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Reduce your monthly cell phone bill with these active Mint Mobile coupons and promos, limited-time promotions, and 5G plan savings.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b1456c7586a877c40bc360cf"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T19:57:00.717904+00:00",
+    "checked_at": "2026-12-03T20:02:01.280430+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
