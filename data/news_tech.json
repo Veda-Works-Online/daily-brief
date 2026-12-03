@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T15:51:22.565302+00:00",
+  "updated": "2026-12-03T15:56:26.588967+00:00",
   "items": [
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "published": "2026-12-03T15:55:32+00:00",
+      "retrieved_at": "2026-12-03T15:56:21.315923+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "0979af21934e1cc71de95b71"
+    },
     {
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
       "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "060d65d59576db69a9ab6c7b"
-    },
-    {
-      "title": "Which MacBook to Buy (2026): Here’s Which Laptop Is Right for You",
-      "url": "https://wired.com/story/which-macbook-should-you-buy",
-      "source": "Wired",
-      "published": "2026-11-20T12:00:00+00:00",
-      "retrieved_at": "2026-11-20T12:04:01.143957+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "With the introduction of the OLED MacBook Pro and MacBook Neo, there are now more Apple laptops than ever to choose from.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8ec27d9f4988a75e410ebe83"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T15:51:17.730926+00:00",
+    "checked_at": "2026-12-03T15:56:20.866990+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
