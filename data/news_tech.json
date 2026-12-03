@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T23:48:00.075609+00:00",
+  "updated": "2026-12-03T23:52:57.396801+00:00",
   "items": [
+    {
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+      "source": "TechCrunch",
+      "published": "2026-12-03T23:49:46+00:00",
+      "retrieved_at": "2026-12-03T23:52:53.759101+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "403036ac1402e3bef933dddf"
+    },
     {
       "title": "The NSA's six steps to prepare for post-quantum cryptography",
       "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1ebff944954dd9dc2f99698c"
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI",
-      "published": "2026-11-22T00:00:00+00:00",
-      "retrieved_at": "2026-11-22T17:51:54.418175+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "675ee88dadafdb10b5e08a96"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T23:47:51.615777+00:00",
+    "checked_at": "2026-12-03T23:52:52.709584+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
