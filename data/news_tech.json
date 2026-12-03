@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T18:02:12.230382+00:00",
+  "updated": "2026-12-03T18:07:01.427486+00:00",
   "items": [
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+      "source": "Google AI",
+      "published": "2026-12-03T18:00:00+00:00",
+      "retrieved_at": "2026-12-03T18:06:57.488176+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "4e6bd678f6f8c04790731e52"
+    },
     {
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
       "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1479feadfc812e8a9bc49ed7"
-    },
-    {
-      "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-      "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues",
-      "source": "TechCrunch AI",
-      "published": "2026-11-20T14:55:44+00:00",
-      "retrieved_at": "2026-11-20T14:59:17.733599+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue. At the same time, the chipmaker said it will stop selling its H200 chips in China, and it dismissed calls to […]",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8f9752582d2ff72206fe903e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T18:02:04.145378+00:00",
+    "checked_at": "2026-12-03T18:06:56.623942+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
