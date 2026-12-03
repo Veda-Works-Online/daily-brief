@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:56:26.272318+00:00",
+  "updated": "2026-12-03T15:01:42.154340+00:00",
   "items": [
     {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
@@ -17,6 +17,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "df65daff62d98207f24b67ab"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "published": "2026-12-03T14:00:00+00:00",
+      "retrieved_at": "2026-12-03T15:01:29.057992+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "eabcb2c78500161fff4100ca"
     },
     {
       "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
@@ -631,23 +648,6 @@
       "story_fingerprint": "fcaacf93eb4af7145435bb25"
     },
     {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "retrieved_at": "2026-12-03T01:32:56.192323+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "a5bd47e50e65d8e77aa6adbd"
-    },
-    {
       "title": "Bringing dots to more people in ChatGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI",
@@ -663,6 +663,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "published": "2026-12-02T00:00:00+00:00",
+      "retrieved_at": "2026-12-03T01:32:56.192323+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "a5bd47e50e65d8e77aa6adbd"
     },
     {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -3164,13 +3181,13 @@
       "story_fingerprint": "3c0048291b3e631831156ce8"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -3178,7 +3195,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
+      "story_fingerprint": "51cc66f43581801febc1e4ac"
     },
     {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -3198,13 +3215,13 @@
       "story_fingerprint": "1111b8ff58ac72400471ff13"
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "summary": "",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -3212,7 +3229,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "51cc66f43581801febc1e4ac"
+      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
     },
     {
       "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "faaa0eec39ec75d0d5da728d"
-    },
-    {
-      "title": "The Best Gifts for the Techie in Your Life (2026)",
-      "url": "https://wired.com/story/best-tech-gifts-2026",
-      "source": "Wired",
-      "published": "2026-11-20T11:00:00+00:00",
-      "retrieved_at": "2026-11-20T11:08:21.609379+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1d6e5ba936bff9889dd6fb6d"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T14:56:18.766027+00:00",
+    "checked_at": "2026-12-03T15:01:28.074919+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
