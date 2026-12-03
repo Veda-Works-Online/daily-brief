@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T18:37:08.320745+00:00",
+  "updated": "2026-12-03T18:42:09.080287+00:00",
   "items": [
+    {
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
+      "source": "Ars Technica AI",
+      "published": "2026-12-03T18:39:06+00:00",
+      "retrieved_at": "2026-12-03T18:42:05.079308+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "671f1e64b87c7bcab9942d64"
+    },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8de59d4acdd507f6f9ff4b03"
-    },
-    {
-      "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too",
-      "source": "TechCrunch AI",
-      "published": "2026-11-20T19:32:08+00:00",
-      "retrieved_at": "2026-11-20T22:55:06.319847+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b7645981d89304295e6f879f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T18:37:04.077501+00:00",
+    "checked_at": "2026-12-03T18:42:03.777164+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
