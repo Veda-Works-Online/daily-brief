@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T17:36:27.594126+00:00",
+  "updated": "2026-12-03T17:41:35.812446+00:00",
   "items": [
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T17:36:34+00:00",
+      "retrieved_at": "2026-12-03T17:41:28.154260+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "3d963b96a9e98564286c17f1"
+    },
     {
       "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
       "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8f9752582d2ff72206fe903e"
-    },
-    {
-      "title": "US will soon announce root cause behind FAA nationwide ground stop",
-      "url": "https://arstechnica.com/gadgets/2026/11/how-faa-can-modernize-us-national-airspace-system-without-emergency-ground-stops",
-      "source": "Ars Technica",
-      "published": "2026-11-20T14:52:51+00:00",
-      "retrieved_at": "2026-11-20T15:14:19.804427+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Former FAA insider on reducing the risks of upgrading a decades-old network.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "45cee9b37110759b7baa61d4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T17:36:19.649238+00:00",
+    "checked_at": "2026-12-03T17:41:27.787148+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
