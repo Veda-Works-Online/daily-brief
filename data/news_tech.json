@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T02:08:10.323443+00:00",
+  "updated": "2026-12-03T02:13:07.757739+00:00",
   "items": [
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T02:10:36+00:00",
+      "retrieved_at": "2026-12-03T02:13:02.649619+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b97a5180eeee97bd5aa36d6a"
+    },
     {
       "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
       "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "c9e0ab0a27af9bd685d34f7a"
-    },
-    {
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "source": "Hugging Face",
-      "published": "2026-11-20T00:00:00+00:00",
-      "retrieved_at": "2026-11-20T13:39:13.615312+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "373f53f6ea6ca04630fc6e78"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T02:08:03.014197+00:00",
+    "checked_at": "2026-12-03T02:13:02.337947+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
