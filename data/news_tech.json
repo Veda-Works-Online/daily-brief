@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T12:00:16.343493+00:00",
+  "updated": "2026-12-03T12:05:11.418092+00:00",
   "items": [
+    {
+      "title": "OpenAI and Anthropic Among Those To Sound Big Alarm Over Global Cyber-Security",
+      "url": "https://wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security",
+      "source": "Wired",
+      "published": "2026-12-03T12:00:00+00:00",
+      "retrieved_at": "2026-12-03T12:05:06.894921+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Amid fresh AI security jitters, Microsoft, Cloudflare and Google are also among the companies urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b4e62a042a755157564e6875"
+    },
     {
       "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
       "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "bedbfcc7ad3e967fba25a452"
-    },
-    {
-      "title": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’",
-      "url": "https://wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare",
-      "source": "Wired",
-      "published": "2026-11-20T07:00:00+00:00",
-      "retrieved_at": "2026-11-20T07:03:07.907928+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Henrijs Dandzbergs dropped out of high school to join startup accelerator Y Combinator. With a new breed of missile, he wants to make killing as efficient as possible for the US and its military allies.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cdbc049ac9d686c18e7c1604"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T12:00:05.532247+00:00",
+    "checked_at": "2026-12-03T12:05:05.712223+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
