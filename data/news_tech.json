@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T18:27:07.626515+00:00",
+  "updated": "2026-12-03T18:32:27.664344+00:00",
   "items": [
+    {
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
+      "source": "TechCrunch",
+      "published": "2026-12-03T18:00:00+00:00",
+      "retrieved_at": "2026-12-03T18:32:21.028411+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Pillowfort will be available users aged 18 and above at launch",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "00c5b78ea1904765e7cf7335"
+    },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b7645981d89304295e6f879f"
-    },
-    {
-      "title": "Chips can survive the space environment — can their financing?",
-      "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing",
-      "source": "TechCrunch AI",
-      "published": "2026-11-20T17:40:01+00:00",
-      "retrieved_at": "2026-11-20T18:55:03.895675+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "22df92f0a469c0e4e2ac7160"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T18:27:03.501741+00:00",
+    "checked_at": "2026-12-03T18:32:19.634137+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
