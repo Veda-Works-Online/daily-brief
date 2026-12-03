@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T19:07:05.877578+00:00",
+  "updated": "2026-12-03T19:12:11.866899+00:00",
   "items": [
+    {
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "url": "https://wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings",
+      "source": "Wired",
+      "published": "2026-12-03T19:07:46+00:00",
+      "retrieved_at": "2026-12-03T19:12:09.033156+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "382b2a4ed561f0b18e85fb03"
+    },
     {
       "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
       "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "fa42d3799130dbac893abda8"
-    },
-    {
-      "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-      "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now",
-      "source": "TechCrunch",
-      "published": "2026-11-20T20:58:29+00:00",
-      "retrieved_at": "2026-11-20T21:40:15.075889+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Techies are building technology that can advance all aspects of the world — but can they protect their hearts? That's the vulnerability that honey pots exploit.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "18c33d44f48528a0d22aa029"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T19:06:58.432094+00:00",
+    "checked_at": "2026-12-03T19:12:07.614693+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
