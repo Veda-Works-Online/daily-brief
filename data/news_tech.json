@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:12:10.342646+00:00",
+  "updated": "2026-12-03T18:17:12.215496+00:00",
   "items": [
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -187,6 +187,23 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "615f2dbbb16f55de9328c5aa"
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "published": "2026-12-03T12:00:00+00:00",
+      "retrieved_at": "2026-12-03T18:17:05.912905+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "ea05d2dfbc7e439c858161cc"
     },
     {
       "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
@@ -784,23 +801,6 @@
       "story_fingerprint": "fcaacf93eb4af7145435bb25"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "retrieved_at": "2026-12-02T15:01:28.235232+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
-    },
-    {
       "title": "Momentic builds software tests that adapt as products change",
       "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI",
@@ -816,6 +816,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "a5bd47e50e65d8e77aa6adbd"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-02T00:00:00+00:00",
+      "retrieved_at": "2026-12-02T15:01:28.235232+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
     },
     {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "22df92f0a469c0e4e2ac7160"
-    },
-    {
-      "title": "Don’t Bring Jensen Back",
-      "url": "https://wired.com/story/dont-bring-jensen-back",
-      "source": "Wired",
-      "published": "2026-11-20T16:00:00+00:00",
-      "retrieved_at": "2026-11-20T19:05:07.415331+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "A mob of tech bros is clamoring for Nvidia to reinstate Jensen Huang as CEO. It’s a bad idea.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "0d0ae79fadd78a7b60173cd7"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T18:12:04.978719+00:00",
+    "checked_at": "2026-12-03T18:17:04.986606+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
