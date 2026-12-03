@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:57:12.917933+00:00",
+  "updated": "2026-12-03T19:02:06.855711+00:00",
   "items": [
     {
       "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
@@ -187,6 +187,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "df65daff62d98207f24b67ab"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "source": "Google AI",
+      "published": "2026-12-03T14:00:00+00:00",
+      "retrieved_at": "2026-12-03T19:02:03.458786+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "2eb0fdc2a08070fba2223832"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "18c33d44f48528a0d22aa029"
-    },
-    {
-      "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-      "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building",
-      "source": "TechCrunch AI",
-      "published": "2026-11-20T19:53:41+00:00",
-      "retrieved_at": "2026-11-20T19:54:56.865165+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8de59d4acdd507f6f9ff4b03"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T18:57:07.585604+00:00",
+    "checked_at": "2026-12-03T19:02:02.553575+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
