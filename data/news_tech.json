@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T22:06:58.436773+00:00",
+  "updated": "2026-12-03T22:11:59.887905+00:00",
   "items": [
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+      "source": "TechCrunch",
+      "published": "2026-12-03T22:10:01+00:00",
+      "retrieved_at": "2026-12-03T22:11:56.725084+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9e11f1c79588d4d8d8f69490"
+    },
     {
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f36d8414b15832f94e14271f"
-    },
-    {
-      "title": "Trump says reported FBI database hack is ‘not good’",
-      "url": "https://techcrunch.com/2026/11/21/trump-says-reported-fbi-database-hack-is-not-good",
-      "source": "TechCrunch",
-      "published": "2026-11-21T18:44:53+00:00",
-      "retrieved_at": "2026-11-21T18:48:35.288340+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The FBI is reportedly investigating a hack of the National Crime Information Center.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "41df3f4a99924dd9cbbec804"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T22:06:52.969034+00:00",
+    "checked_at": "2026-12-03T22:11:55.385333+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
