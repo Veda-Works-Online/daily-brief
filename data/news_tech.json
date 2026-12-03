@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T19:27:10.050657+00:00",
+  "updated": "2026-12-03T19:32:01.767256+00:00",
   "items": [
+    {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know",
+      "source": "Ars Technica",
+      "published": "2026-12-03T19:28:02+00:00",
+      "retrieved_at": "2026-12-03T19:31:56.760060+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "2d4f6f284e0d7aa154eeaf6d"
+    },
     {
       "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
       "url": "https://wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c7006ba8b22af28a834a9f0e"
-    },
-    {
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers",
-      "source": "Ars Technica AI",
-      "published": "2026-11-20T21:47:10+00:00",
-      "retrieved_at": "2026-11-20T21:50:19.227351+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "18f804ec2e48f38cdfe4088a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T19:27:05.589983+00:00",
+    "checked_at": "2026-12-03T19:31:55.456278+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
