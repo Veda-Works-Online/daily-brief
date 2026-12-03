@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T14:16:31.533449+00:00",
+  "updated": "2026-12-03T14:21:28.241038+00:00",
   "items": [
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T14:20:33+00:00",
+      "retrieved_at": "2026-12-03T14:21:22.622392+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "df65daff62d98207f24b67ab"
+    },
     {
       "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
       "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1d6e5ba936bff9889dd6fb6d"
-    },
-    {
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI",
-      "published": "2026-11-20T10:00:00+00:00",
-      "retrieved_at": "2026-11-20T19:39:59.131343+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e8891ba574b6652b85266141"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T14:16:25.241125+00:00",
+    "checked_at": "2026-12-03T14:21:22.258636+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
