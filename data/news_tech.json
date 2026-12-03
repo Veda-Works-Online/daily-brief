@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T19:47:03.309569+00:00",
+  "updated": "2026-12-03T19:52:02.627006+00:00",
   "items": [
+    {
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs",
+      "source": "Ars Technica",
+      "published": "2026-12-03T19:50:34+00:00",
+      "retrieved_at": "2026-12-03T19:51:57.651881+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "462c93fe76affbf2ef115acf"
+    },
     {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4e40287485adf663ba782413"
-    },
-    {
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar",
-      "source": "Ars Technica AI",
-      "published": "2026-11-20T21:58:29+00:00",
-      "retrieved_at": "2026-11-20T22:15:15.317033+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Google search is making it even easier to access AI tools on the search page.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c7006ba8b22af28a834a9f0e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T19:46:58.973600+00:00",
+    "checked_at": "2026-12-03T19:51:56.263541+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
