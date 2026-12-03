@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T19:52:02.627006+00:00",
+  "updated": "2026-12-03T19:57:05.080776+00:00",
   "items": [
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T19:52:11+00:00",
+      "retrieved_at": "2026-12-03T19:57:01.340477+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "99e68eb5cd02633723f0a4dc"
+    },
     {
       "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
       "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b1456c7586a877c40bc360cf"
-    },
-    {
-      "title": "Startup sues Apple in India over tap-to-share contacts feature",
-      "url": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature",
-      "source": "TechCrunch",
-      "published": "2026-11-21T04:00:00+00:00",
-      "retrieved_at": "2026-11-21T04:01:38.468418+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "A U.S. startup is seeking $162 million in damages and an injunction to impact iPhone and Apple Watch imports to India.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4e40287485adf663ba782413"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T19:51:56.263541+00:00",
+    "checked_at": "2026-12-03T19:57:00.717904+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
