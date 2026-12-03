@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T01:43:18.065267+00:00",
+  "updated": "2026-12-03T01:48:05.678124+00:00",
   "items": [
+    {
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
+      "source": "TechCrunch",
+      "published": "2026-12-03T01:44:59+00:00",
+      "retrieved_at": "2026-12-03T01:47:59.259873+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8820b2cc7603f5b656b5fd62"
+    },
     {
       "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
       "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "373f53f6ea6ca04630fc6e78"
-    },
-    {
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI",
-      "published": "2026-11-20T00:00:00+00:00",
-      "retrieved_at": "2026-11-20T20:45:01.038347+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "c4ed2a1d9d0562cce0b96f27"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T01:43:09.764323+00:00",
+    "checked_at": "2026-12-03T01:47:58.311909+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
