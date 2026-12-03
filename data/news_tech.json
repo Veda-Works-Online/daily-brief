@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T04:58:57.008836+00:00",
+  "updated": "2026-12-03T05:03:56.727856+00:00",
   "items": [
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face",
+      "published": "2026-12-03T05:01:31+00:00",
+      "retrieved_at": "2026-12-03T05:03:49.865723+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "8ab1058277e372ef2ea2a2be"
+    },
     {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9166f36e013087fca5478f05"
-    },
-    {
-      "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-      "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models",
-      "source": "TechCrunch",
-      "published": "2026-11-20T00:26:03+00:00",
-      "retrieved_at": "2026-11-20T01:11:25.960479+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "On the day Anthropic went public, Fireworks AI’s co-founder made the case for open source models as a cheaper alternative, and addressed the breaches that have cost the company some customers’ trust.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4381b4a62036d939ed1a32d7"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T04:58:49.696918+00:00",
+    "checked_at": "2026-12-03T05:03:48.871064+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
