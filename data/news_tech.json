@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:01:31.827239+00:00",
+  "updated": "2026-12-03T14:06:36.534126+00:00",
   "items": [
     {
       "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
@@ -2006,6 +2006,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1d46119a033c3b9226ded01f"
+    },
+    {
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face",
+      "published": "2026-11-28T00:00:00+00:00",
+      "retrieved_at": "2026-12-03T14:06:28.122606+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "844b6fe68575d5fbea343d3d"
     },
     {
       "title": "‘It’s broken people's normalcy bias’: The UK Goes Fully Prep Mode",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "e8891ba574b6652b85266141"
-    },
-    {
-      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
-      "url": "https://wired.com/gallery/gifts-for-gym-bros",
-      "source": "Wired",
-      "published": "2026-11-20T10:00:00+00:00",
-      "retrieved_at": "2026-11-20T10:08:06.447203+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Because “as many reps as possible” is their love language.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c2ca9b90dc42a9f82f1e2e38"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T14:01:26.894200+00:00",
+    "checked_at": "2026-12-03T14:06:27.640998+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
