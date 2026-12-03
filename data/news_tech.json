@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:01:55.993207+00:00",
+  "updated": "2026-12-03T22:06:58.436773+00:00",
   "items": [
     {
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
@@ -138,23 +138,6 @@
       "story_fingerprint": "671f1e64b87c7bcab9942d64"
     },
     {
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
-      "source": "TechCrunch",
-      "published": "2026-12-03T18:00:00+00:00",
-      "retrieved_at": "2026-12-03T22:01:49.348063+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "00c5b78ea1904765e7cf7335"
-    },
-    {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
       "source": "Google AI",
@@ -170,6 +153,23 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "4e6bd678f6f8c04790731e52"
+    },
+    {
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
+      "source": "TechCrunch",
+      "published": "2026-12-03T18:00:00+00:00",
+      "retrieved_at": "2026-12-03T22:01:49.348063+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "00c5b78ea1904765e7cf7335"
     },
     {
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
@@ -261,9 +261,9 @@
       "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
       "source": "TechCrunch AI",
       "published": "2026-12-03T15:48:02+00:00",
-      "retrieved_at": "2026-12-03T15:51:18.037791+00:00",
+      "retrieved_at": "2026-12-03T22:06:54.071986+00:00",
       "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-03T22:01:48.124530+00:00",
+    "checked_at": "2026-12-03T22:06:52.969034+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
