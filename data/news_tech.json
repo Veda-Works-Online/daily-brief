@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T20:11:37.200607+00:00",
+  "updated": "2026-12-04T20:16:32.691745+00:00",
   "items": [
+    {
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march",
+      "source": "Ars Technica",
+      "published": "2026-12-04T20:09:20+00:00",
+      "retrieved_at": "2026-12-04T20:16:25.088832+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "732c39789da13212c5483da3"
+    },
     {
       "title": "Ars Live: How to make sure AI benefits society",
       "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3452061a37e69a0b510969bb"
-    },
-    {
-      "title": "Uber now lets you book rides that record the drive by default",
-      "url": "https://techcrunch.com/2026/11/23/uber-now-lets-you-book-rides-that-record-the-drive-by-default",
-      "source": "TechCrunch",
-      "published": "2026-11-23T14:00:00+00:00",
-      "retrieved_at": "2026-11-23T17:13:42.698554+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The option, which uses the front camera of the Uber driver's phone to record the entire drive, will show up as \"Recorded Rides\" in the app.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b2458d90dd38d4aefdc4ddbe"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T20:11:32.583830+00:00",
+    "checked_at": "2026-12-04T20:16:24.029846+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
