@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T15:25:57.485740+00:00",
+  "updated": "2026-12-04T15:30:51.956346+00:00",
   "items": [
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "published": "2026-12-04T15:30:06+00:00",
+      "retrieved_at": "2026-12-04T15:30:43.905490+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "d74c0e153699d5facc02da2c"
+    },
     {
       "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
       "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "7205aabb57ce52ea3f265511"
-    },
-    {
-      "title": "Inside Google’s Failure to Make Google Maps Work for Palestinians",
-      "url": "https://wired.com/story/inside-googles-failure-to-make-google-maps-work-for-palestinians",
-      "source": "Wired",
-      "published": "2026-11-23T10:30:00+00:00",
-      "retrieved_at": "2026-11-23T10:35:20.930231+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "One product manager made it his mission to accurately map Israeli checkpoints in the West Bank on the world’s most popular navigation app. Then the company undid his work.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "046864988aeef06964f29fcf"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T15:25:51.710751+00:00",
+    "checked_at": "2026-12-04T15:30:42.820305+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
