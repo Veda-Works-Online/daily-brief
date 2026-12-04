@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T12:59:36.993194+00:00",
+  "updated": "2026-12-04T13:04:33.386594+00:00",
   "items": [
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "source": "TechCrunch",
+      "published": "2026-12-04T13:00:00+00:00",
+      "retrieved_at": "2026-12-04T13:04:27.943612+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "13574de396616f900bcb6472"
+    },
     {
       "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
       "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5d5126bfd11307c791ddd2bb"
-    },
-    {
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "source": "OpenAI",
-      "published": "2026-11-23T08:00:00+00:00",
-      "retrieved_at": "2026-11-23T19:38:37.917264+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "c6c833fc58cd814c7bdc07b1"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T12:59:30.480904+00:00",
+    "checked_at": "2026-12-04T13:04:26.939047+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
