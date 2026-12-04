@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T10:29:34.463108+00:00",
+  "updated": "2026-12-04T10:34:36.589813+00:00",
   "items": [
+    {
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://wired.com/story/ai-generated-math-problems-humans-fix-it",
+      "source": "Wired",
+      "published": "2026-12-04T10:30:00+00:00",
+      "retrieved_at": "2026-12-04T10:34:32.396494+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "20e748393a127eaeb08aa72b"
+    },
     {
       "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
       "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b7efa9b24c3991fff602dc31"
-    },
-    {
-      "title": "How to build and maintain an agentic evaluation",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "source": "Hugging Face",
-      "published": "2026-11-23T00:00:00+00:00",
-      "retrieved_at": "2026-11-23T14:00:36.840919+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "51a773148bdcb283a79ff295"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T10:29:27.603088+00:00",
+    "checked_at": "2026-12-04T10:34:31.167694+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
