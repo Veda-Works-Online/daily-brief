@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T19:46:33.115946+00:00",
+  "updated": "2026-12-04T19:51:34.769151+00:00",
   "items": [
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
+      "source": "Ars Technica",
+      "published": "2026-12-04T19:48:39+00:00",
+      "retrieved_at": "2026-12-04T19:51:31.181574+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "5f8a9b8efc131eb1927167ee"
+    },
     {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
@@ -210,9 +227,9 @@
       "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
       "source": "TechCrunch",
       "published": "2026-12-03T23:49:46+00:00",
-      "retrieved_at": "2026-12-03T23:52:53.759101+00:00",
+      "retrieved_at": "2026-12-04T19:51:31.084532+00:00",
       "feed_url": "https://techcrunch.com/feed/",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1277,23 +1294,6 @@
       "story_fingerprint": "fcaacf93eb4af7145435bb25"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "retrieved_at": "2026-12-02T15:01:28.235232+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
-    },
-    {
       "title": "Momentic builds software tests that adapt as products change",
       "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI",
@@ -1309,6 +1309,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "a5bd47e50e65d8e77aa6adbd"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-02T00:00:00+00:00",
+      "retrieved_at": "2026-12-02T15:01:28.235232+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
     },
     {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b2458d90dd38d4aefdc4ddbe"
-    },
-    {
-      "title": "Nvidia Is Powering Brain-Computer Interfaces Now",
-      "url": "https://wired.com/story/nvidia-is-powering-brain-computer-interfaces-now",
-      "source": "Wired",
-      "published": "2026-11-23T13:11:48+00:00",
-      "retrieved_at": "2026-11-23T13:20:17.998777+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Brain-computer interface company Paradromics is using Nvidia’s computing hardware and software to process brain data.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "2e478a00e678159ed96243cc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T19:46:28.540512+00:00",
+    "checked_at": "2026-12-04T19:51:30.054802+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
