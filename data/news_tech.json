@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T08:48:28.257889+00:00",
+  "updated": "2026-12-04T08:54:14.516700+00:00",
   "items": [
+    {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus",
+      "source": "TechCrunch",
+      "published": "2026-12-04T08:50:43+00:00",
+      "retrieved_at": "2026-12-04T08:54:11.288612+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "39e01d6bd88109084632d28d"
+    },
     {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "51a773148bdcb283a79ff295"
-    },
-    {
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development",
-      "source": "TechCrunch AI",
-      "published": "2026-11-22T21:14:07+00:00",
-      "retrieved_at": "2026-11-22T21:17:23.365864+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "28869086d07a907eaceb6afe"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T08:48:24.456023+00:00",
+    "checked_at": "2026-12-04T08:54:09.936726+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
