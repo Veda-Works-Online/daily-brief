@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:16:17.768383+00:00",
+  "updated": "2026-12-04T23:21:17.980248+00:00",
   "items": [
     {
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -289,6 +289,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "dc335c1cfc563702c20286b3"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "published": "2026-12-04T00:00:00+00:00",
+      "retrieved_at": "2026-12-04T23:21:12.154261+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "b2d3231d0a28e6cb81af388f"
     },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -3912,13 +3929,13 @@
       "story_fingerprint": "3c0048291b3e631831156ce8"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -3926,7 +3943,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
+      "story_fingerprint": "51cc66f43581801febc1e4ac"
     },
     {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -3946,13 +3963,13 @@
       "story_fingerprint": "1111b8ff58ac72400471ff13"
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "summary": "",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -3960,7 +3977,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "51cc66f43581801febc1e4ac"
+      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
     },
     {
       "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e187110d6f785b02e80f2acf"
-    },
-    {
-      "title": "CrowdStrike to acquire Zscaler for $44 billion",
-      "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion",
-      "source": "TechCrunch",
-      "published": "2026-11-23T16:20:11+00:00",
-      "retrieved_at": "2026-11-23T16:23:44.286021+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The cybersecurity giant said that the deal to buy Zscaler, which provides zero-trust products to large enterprises, will better equip their customers to use AI agents.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "257d6381cb35ec51793a2465"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T23:16:12.030578+00:00",
+    "checked_at": "2026-12-04T23:21:11.221882+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
