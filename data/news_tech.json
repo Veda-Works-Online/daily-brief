@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T17:35:44.034144+00:00",
+  "updated": "2026-12-04T17:40:56.167868+00:00",
   "items": [
+    {
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge",
+      "source": "Ars Technica",
+      "published": "2026-12-04T17:37:42+00:00",
+      "retrieved_at": "2026-12-04T17:40:52.003498+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0f7ea19a8f8310b992709aa8"
+    },
     {
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "855a53ce6f5d1427e1719126"
-    },
-    {
-      "title": "Submit Your Questions: Will Anyone Keep You Safe From AI?",
-      "url": "https://wired.com/story/livestream-will-anyone-keep-us-safe-from-ai",
-      "source": "Wired",
-      "published": "2026-11-23T12:00:00+00:00",
-      "retrieved_at": "2026-11-23T12:05:19.443150+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Experts agree that AI, in one way or another, poses real danger. Will the industry do anything about it? Join our livestream on December 2 to hear your questions answered.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7205aabb57ce52ea3f265511"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T17:35:37.432631+00:00",
+    "checked_at": "2026-12-04T17:40:49.773181+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
