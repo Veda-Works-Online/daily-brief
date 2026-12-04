@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T18:50:48.673144+00:00",
+  "updated": "2026-12-04T18:56:28.300990+00:00",
   "items": [
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T18:52:15+00:00",
+      "retrieved_at": "2026-12-04T18:56:20.782871+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "67b0cdd421f3ddd43d2625be"
+    },
     {
       "title": "Robot dogs and drones win DARPA's disaster triage challenge",
       "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2e478a00e678159ed96243cc"
-    },
-    {
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai",
-      "source": "Ars Technica AI",
-      "published": "2026-11-23T12:00:00+00:00",
-      "retrieved_at": "2026-11-23T12:05:19.137322+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "855a53ce6f5d1427e1719126"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T18:50:42.103627+00:00",
+    "checked_at": "2026-12-04T18:56:20.404357+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
