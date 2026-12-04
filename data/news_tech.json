@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T22:06:33.747354+00:00",
+  "updated": "2026-12-04T22:11:23.722492+00:00",
   "items": [
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T22:07:35+00:00",
+      "retrieved_at": "2026-12-04T22:11:19.491911+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "96936fb26a84adc3b927bfe4"
+    },
     {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "257d6381cb35ec51793a2465"
-    },
-    {
-      "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair",
-      "source": "Ars Technica AI",
-      "published": "2026-11-23T15:46:18+00:00",
-      "retrieved_at": "2026-11-23T15:58:38.929968+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "aa1d82e737ac7e5b56631fae"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T22:06:28.123660+00:00",
+    "checked_at": "2026-12-04T22:11:19.096723+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
