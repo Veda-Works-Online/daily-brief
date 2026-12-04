@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:07:57.617669+00:00",
+  "updated": "2026-12-04T02:12:53.895958+00:00",
   "items": [
     {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -34,6 +34,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "dc335c1cfc563702c20286b3"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "published": "2026-12-04T00:00:00+00:00",
+      "retrieved_at": "2026-12-04T02:12:49.753714+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "af0b78662cf2fe3e264c804f"
     },
     {
       "title": "Inference startup Baseten raises $3B at $30B valuation",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "28869086d07a907eaceb6afe"
-    },
-    {
-      "title": "Why data centers are at the center of the Big Tech backlash",
-      "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash",
-      "source": "TechCrunch AI",
-      "published": "2026-11-22T18:08:43+00:00",
-      "retrieved_at": "2026-11-22T18:11:44.620926+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "5bbe8ea9bdb6ef4abfa2d609"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T02:07:51.982985+00:00",
+    "checked_at": "2026-12-04T02:12:49.262629+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
