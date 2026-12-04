@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T12:04:26.985067+00:00",
+  "updated": "2026-12-04T12:09:35.317636+00:00",
   "items": [
+    {
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive",
+      "source": "Ars Technica",
+      "published": "2026-12-04T12:00:10+00:00",
+      "retrieved_at": "2026-12-04T12:09:31.093161+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Help yourself to prizes by helping us raise money for good causes.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "30cc1be64b7afb50fd90bd81"
+    },
     {
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
       "url": "https://wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "c6c833fc58cd814c7bdc07b1"
-    },
-    {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "source": "OpenAI",
-      "published": "2026-11-23T08:00:00+00:00",
-      "retrieved_at": "2026-11-23T21:19:42.815354+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "bfd2db086be4247e3fc46ecc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T12:04:22.194503+00:00",
+    "checked_at": "2026-12-04T12:09:25.390035+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
