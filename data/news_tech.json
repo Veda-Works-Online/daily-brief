@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T00:12:54.850897+00:00",
+  "updated": "2026-12-04T00:17:50.595319+00:00",
   "items": [
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T00:14:12+00:00",
+      "retrieved_at": "2026-12-04T00:17:45.466956+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "dc335c1cfc563702c20286b3"
+    },
     {
       "title": "Inference startup Baseten raises $3B at $30B valuation",
       "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0603a36dee47f1990771a053"
-    },
-    {
-      "title": "Banks Have Had It Up to Here With Your AI Agent",
-      "url": "https://wired.com/story/banks-are-cracking-down-on-ai-agents",
-      "source": "Wired",
-      "published": "2026-11-22T11:00:00+00:00",
-      "retrieved_at": "2026-11-22T11:05:57.797225+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1ebff944954dd9dc2f99698c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-04T00:12:50.267664+00:00",
+    "checked_at": "2026-12-04T00:17:45.024354+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
