@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-05T11:33:39.224004+00:00",
+  "updated": "2026-12-05T11:38:40.437574+00:00",
   "items": [
+    {
+      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "url": "https://wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed",
+      "source": "Wired",
+      "published": "2026-12-05T11:30:00+00:00",
+      "retrieved_at": "2026-12-05T11:38:37.756657+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "949f6f5548ab45a0ee2f7158"
+    },
     {
       "title": "Somebody Made a Better Desktop App for Spotify",
       "url": "https://wired.com/story/somebody-made-a-better-desktop-app-for-spotify",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "bc28d7bb08e77a90bc62626b"
-    },
-    {
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-      "source": "Google AI",
-      "published": "2026-11-23T17:00:00+00:00",
-      "retrieved_at": "2026-11-23T17:03:40.610964+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "fb56a751f222dbea79ac7a17"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-05T11:33:35.481274+00:00",
+    "checked_at": "2026-12-05T11:38:36.554382+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
