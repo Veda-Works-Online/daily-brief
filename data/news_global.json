@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:53:01.805075+00:00",
+  "updated": "2026-12-05T07:08:09.396155+00:00",
   "items": [
     {
       "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
@@ -32,6 +32,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9845dfe66003f3e6830038c4"
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://bbc.co.uk/news/articles/cmg46g5657e6o",
+      "source": "BBC World",
+      "published": "2026-12-05T06:05:38+00:00",
+      "retrieved_at": "2026-12-05T07:08:04.038694+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "881918a97365ef6d883d1bb7"
     },
     {
       "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1e3f7612766524df4010f7b7"
-    },
-    {
-      "title": "Is Russia Seeking to Contain Kazakhstan’s Pragmatic Geopolitics?",
-      "url": "https://thediplomat.com/2026/12/is-russia-seeking-to-contain-kazakhstans-pragmatic-geopolitics",
-      "source": "The Diplomat",
-      "published": "2026-12-01T13:40:00+00:00",
-      "retrieved_at": "2026-12-01T18:18:21.116957+00:00",
-      "feed_url": "https://thediplomat.com/feed/",
-      "summary": "On November 26, Tokayev returned home after his second trip to Moscow in a month, as Putin seeks to keep Kazakhstan within his sphere of influence.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://thediplomat.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "bc3381866ed4e00e68df7088"
     }
   ],
   "unverified_history": [
