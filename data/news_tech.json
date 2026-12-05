@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:34:34.321953+00:00",
+  "updated": "2026-12-05T19:39:33.894547+00:00",
   "items": [
     {
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
@@ -1485,9 +1485,9 @@
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI",
       "published": "2026-12-02T08:00:00+00:00",
-      "retrieved_at": "2026-12-03T04:28:51.167598+00:00",
+      "retrieved_at": "2026-12-05T19:39:30.427707+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -4082,6 +4082,23 @@
       "story_fingerprint": "3c0048291b3e631831156ce8"
     },
     {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI",
+      "published": "2026-11-24T00:00:00+00:00",
+      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
+    },
+    {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "source": "OpenAI",
@@ -4114,23 +4131,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "51cc66f43581801febc1e4ac"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
     },
     {
       "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-05T19:34:29.970261+00:00",
+    "checked_at": "2026-12-05T19:39:29.478466+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
