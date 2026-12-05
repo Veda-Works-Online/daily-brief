@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:23:05.268900+00:00",
+  "updated": "2026-12-05T06:28:11.762259+00:00",
   "items": [
     {
       "title": "Why Europe is struggling to contain the rise of the far right",
@@ -32,6 +32,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "070e63fa59b2ba8b79be07a7"
+    },
+    {
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://bbc.co.uk/news/articles/c6894k714nelo",
+      "source": "BBC World",
+      "published": "2026-12-05T05:25:10+00:00",
+      "retrieved_at": "2026-12-05T06:28:06.452311+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "bf693baca73c17accfaa76ab"
     },
     {
       "title": "Trump mocks California county, renames forest after John Wayne",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://thediplomat.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ff41a6ddfcaf50379788334c"
-    },
-    {
-      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-      "url": "https://bbc.co.uk/news/articles/c6zjrp3lk84zo",
-      "source": "BBC World",
-      "published": "2026-12-01T12:57:05+00:00",
-      "retrieved_at": "2026-12-01T13:02:17.869718+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "830459f3523684904fc9a158"
     }
   ],
   "unverified_history": [
