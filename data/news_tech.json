@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-05T13:03:48.606206+00:00",
+  "updated": "2026-12-05T13:08:42.067350+00:00",
   "items": [
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+      "source": "Wired",
+      "published": "2026-12-05T13:00:00+00:00",
+      "retrieved_at": "2026-12-05T13:08:39.142920+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "7e1d980a90e3f28e88e2d11e"
+    },
     {
       "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
       "url": "https://wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "64238b983fb1ffd0b1d44403"
-    },
-    {
-      "title": "Meta throws out its net-zero goal — its competitors should be furious",
-      "url": "https://techcrunch.com/2026/11/23/meta-throws-out-its-net-zero-goal-its-competitors-should-be-furious",
-      "source": "TechCrunch",
-      "published": "2026-11-23T17:13:45+00:00",
-      "retrieved_at": "2026-11-23T20:03:47.719093+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Meta walked back its 2030 net-zero goal in its 2026 sustainability report, a decision that could send ripples throughout the tech industry.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "bc28d7bb08e77a90bc62626b"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-05T13:03:40.911171+00:00",
+    "checked_at": "2026-12-05T13:08:38.161881+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
