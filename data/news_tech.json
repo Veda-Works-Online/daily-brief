@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-05T10:03:43.111676+00:00",
+  "updated": "2026-12-05T10:08:41.628883+00:00",
   "items": [
+    {
+      "title": "Somebody Made a Better Desktop App for Spotify",
+      "url": "https://wired.com/story/somebody-made-a-better-desktop-app-for-spotify",
+      "source": "Wired",
+      "published": "2026-12-05T10:00:00+00:00",
+      "retrieved_at": "2026-12-05T10:08:38.745290+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c7da0e14f66fc0d7be33a9d6"
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "fb56a751f222dbea79ac7a17"
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "source": "Google DeepMind",
-      "published": "2026-11-23T16:59:40+00:00",
-      "retrieved_at": "2026-11-23T17:03:41.560512+00:00",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://deepmind.google/blog/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "7d0f71154fe4e1a7be6c2935"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-05T10:03:39.242012+00:00",
+    "checked_at": "2026-12-05T10:08:37.790676+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
