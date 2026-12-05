@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-05T16:44:32.814100+00:00",
+  "updated": "2026-12-05T16:49:38.062298+00:00",
   "items": [
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T16:45:11+00:00",
+      "retrieved_at": "2026-12-05T16:49:31.234318+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d9caca9050cce1dfb921d4c6"
+    },
     {
       "title": "Pebble’s $75 ring puts AI agents at your fingertips",
       "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "805844a5cabce8b9c4024961"
-    },
-    {
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "source": "Hugging Face",
-      "published": "2026-11-23T17:20:37+00:00",
-      "retrieved_at": "2026-11-23T17:23:49.671213+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "788a0333a2f365ea9c8b51c4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-05T16:44:24.735856+00:00",
+    "checked_at": "2026-12-05T16:49:30.573475+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
