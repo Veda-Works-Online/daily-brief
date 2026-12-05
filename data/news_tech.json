@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-05T16:14:30.183991+00:00",
+  "updated": "2026-12-05T16:19:40.117177+00:00",
   "items": [
+    {
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
+      "source": "TechCrunch",
+      "published": "2026-12-05T16:15:00+00:00",
+      "retrieved_at": "2026-12-05T16:19:33.386192+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4f2732043f432cc8c44ecc3d"
+    },
     {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "url": "https://wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "788a0333a2f365ea9c8b51c4"
-    },
-    {
-      "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips",
-      "source": "TechCrunch AI",
-      "published": "2026-11-23T17:14:23+00:00",
-      "retrieved_at": "2026-11-23T17:18:40.657731+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "64238b983fb1ffd0b1d44403"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-05T16:14:25.818250+00:00",
+    "checked_at": "2026-12-05T16:19:32.046710+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
