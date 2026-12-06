@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-06T11:02:44.629040+00:00",
+  "updated": "2026-12-06T11:07:42.215335+00:00",
   "items": [
+    {
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "url": "https://wired.com/review/akai-mpc-sample",
+      "source": "Wired",
+      "published": "2026-12-06T11:05:00+00:00",
+      "retrieved_at": "2026-12-06T11:07:39.684700+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "233997c3542912085dc6460b"
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c1481fbe6ab76e5be2b6c7da"
-    },
-    {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "source": "OpenAI",
-      "published": "2026-11-23T21:20:00+00:00",
-      "retrieved_at": "2026-11-23T22:19:36.115337+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "8049ec2fc14d2f58b489d044"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-06T11:02:41.392509+00:00",
+    "checked_at": "2026-12-06T11:07:39.022318+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
