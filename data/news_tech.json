@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-06T11:57:43.273375+00:00",
+  "updated": "2026-12-06T12:02:54.275806+00:00",
   "items": [
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+      "source": "Wired",
+      "published": "2026-12-06T12:00:00+00:00",
+      "retrieved_at": "2026-12-06T12:02:51.764032+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f9ab7629cd1537da9415e4ab"
+    },
     {
       "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
       "url": "https://wired.com/review/akai-mpc-sample",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "acf51eac9ef62ec25dffdefc"
-    },
-    {
-      "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-      "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist",
-      "source": "TechCrunch AI",
-      "published": "2026-11-23T21:25:42+00:00",
-      "retrieved_at": "2026-11-23T21:59:46.174887+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal government.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c1481fbe6ab76e5be2b6c7da"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-06T11:57:38.044590+00:00",
+    "checked_at": "2026-12-06T12:02:51.060453+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
