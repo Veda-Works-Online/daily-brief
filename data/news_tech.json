@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-06T16:28:40.652880+00:00",
+  "updated": "2026-12-06T16:33:42.072832+00:00",
   "items": [
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T16:32:36+00:00",
+      "retrieved_at": "2026-12-06T16:33:39.003708+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e555d3ebb164271f33af8ee0"
+    },
     {
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "url": "https://wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4490923b2a51448675d51e26"
-    },
-    {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn",
-      "source": "Ars Technica AI",
-      "published": "2026-11-23T21:30:44+00:00",
-      "retrieved_at": "2026-11-23T21:39:48.481333+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "X says every Grok output is screened, but state AGs say Grok is still making CSAM.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "acf51eac9ef62ec25dffdefc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-06T16:28:37.485444+00:00",
+    "checked_at": "2026-12-06T16:33:38.829949+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
