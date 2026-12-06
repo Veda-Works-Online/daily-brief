@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-06T21:39:39.165924+00:00",
+  "updated": "2026-12-06T21:44:37.779598+00:00",
   "items": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T21:42:49+00:00",
+      "retrieved_at": "2026-12-06T21:44:34.221474+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "39db5b433d28693ab5a41116"
+    },
     {
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "1111b8ff58ac72400471ff13"
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304266+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "51cc66f43581801febc1e4ac"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-06T21:39:35.027560+00:00",
+    "checked_at": "2026-12-06T21:44:33.796268+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
