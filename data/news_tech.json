@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T19:58:01.604783+00:00",
+  "updated": "2026-12-07T20:03:01.307332+00:00",
   "items": [
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "source": "TechCrunch",
+      "published": "2026-12-07T20:00:00+00:00",
+      "retrieved_at": "2026-12-07T20:02:55.480014+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0f7862b1c05c36b263418365"
+    },
     {
       "title": "Meet the quantum diamond microscope. It could soon peer inside your brain.",
       "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "867c4de3adb8f9b750e842d5"
-    },
-    {
-      "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-      "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers",
-      "source": "TechCrunch AI",
-      "published": "2026-11-24T16:10:00+00:00",
-      "retrieved_at": "2026-11-24T16:12:01.026136+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "0aea23cbfec6b6f8c2cd0fbc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T19:57:54.643416+00:00",
+    "checked_at": "2026-12-07T20:02:54.545456+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
