@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T19:52:56.633833+00:00",
+  "updated": "2026-12-07T19:58:01.604783+00:00",
   "items": [
+    {
+      "title": "Meet the quantum diamond microscope. It could soon peer inside your brain.",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain",
+      "source": "TechCrunch",
+      "published": "2026-12-07T19:56:22+00:00",
+      "retrieved_at": "2026-12-07T19:57:55.593070+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "719c472bed692eb63478e12d"
+    },
     {
       "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
       "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0aea23cbfec6b6f8c2cd0fbc"
-    },
-    {
-      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see",
-      "source": "TechCrunch AI",
-      "published": "2026-11-24T16:02:37+00:00",
-      "retrieved_at": "2026-11-24T16:06:54.802549+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "e05ce6ec0be890033c5356f0"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T19:52:49.809868+00:00",
+    "checked_at": "2026-12-07T19:57:54.643416+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
