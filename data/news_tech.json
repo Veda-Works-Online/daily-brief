@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:37:30.234737+00:00",
+  "updated": "2026-12-07T15:42:28.972952+00:00",
   "items": [
     {
       "title": "The New York Times is acquiring Letterboxd for $330M",
@@ -102,6 +102,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6d4ebd0de07f8b4b37b09d09"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "published": "2026-12-07T00:00:00+00:00",
+      "retrieved_at": "2026-12-07T15:42:21.749933+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "f9d429b995431525af3f3632"
     },
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "811950f127795cca2cd53530"
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI",
-      "published": "2026-11-24T11:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304230+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "a703d13085eef86240bc09c3"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T15:37:24.563720+00:00",
+    "checked_at": "2026-12-07T15:42:21.263697+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
