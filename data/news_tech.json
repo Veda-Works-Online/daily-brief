@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T14:07:28.708963+00:00",
+  "updated": "2026-12-07T14:12:29.011780+00:00",
   "items": [
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T14:09:15+00:00",
+      "retrieved_at": "2026-12-07T14:12:21.290162+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8395edaa4a2f9cc9bb59716a"
+    },
     {
       "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
       "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3c0048291b3e631831156ce8"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "retrieved_at": "2026-11-24T19:32:57.304286+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "0ddcf16ba0dc73d7e27175a5"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T14:07:22.136289+00:00",
+    "checked_at": "2026-12-07T14:12:21.025283+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
