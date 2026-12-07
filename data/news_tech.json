@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:48:04.583731+00:00",
+  "updated": "2026-12-07T18:52:58.961325+00:00",
   "items": [
     {
       "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
@@ -172,21 +172,21 @@
       "story_fingerprint": "9ca5c2490df2d705129e231b"
     },
     {
-      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
       "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "published": "2026-12-07T13:00:00+00:00",
-      "retrieved_at": "2026-12-07T13:02:09.374088+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
+      "retrieved_at": "2026-12-07T18:52:56.295893+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "isAI": false,
+      "isAI": true,
       "category": "tech",
-      "relevance": "tech",
+      "relevance": "AI",
       "verification_status": "SOURCE_CONFIRMED",
       "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "6d4ebd0de07f8b4b37b09d09"
+      "story_fingerprint": "fd11a934c93cdbc6c6e99d46"
     },
     {
       "title": "Harness Adapters for All, Now!",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T18:47:57.707537+00:00",
+    "checked_at": "2026-12-07T18:52:55.863590+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
