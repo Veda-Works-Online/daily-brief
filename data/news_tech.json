@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T18:37:56.253168+00:00",
+  "updated": "2026-12-07T18:42:50.148596+00:00",
   "items": [
+    {
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street",
+      "source": "TechCrunch",
+      "published": "2026-12-07T18:37:57+00:00",
+      "retrieved_at": "2026-12-07T18:42:47.976659+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4816cf47de042ea8295388b5"
+    },
     {
       "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
       "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "760450805b69bdc6290275a2"
-    },
-    {
-      "title": "Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
-      "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race",
-      "source": "TechCrunch AI",
-      "published": "2026-11-24T15:51:07+00:00",
-      "retrieved_at": "2026-11-24T17:32:56.893211+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Amazon’s decision to acquire Decart for a reported $7.5 billion is part of its efforts to improve the efficiency of its Trainium chips.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c9479b0bafaa7ed4edbec382"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T18:37:52.885074+00:00",
+    "checked_at": "2026-12-07T18:42:47.078850+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
