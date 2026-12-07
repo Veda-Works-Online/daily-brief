@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T21:42:58.100255+00:00",
+  "updated": "2026-12-07T21:47:51.895068+00:00",
   "items": [
+    {
+      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps",
+      "source": "Ars Technica",
+      "published": "2026-12-07T21:41:12+00:00",
+      "retrieved_at": "2026-12-07T21:47:47.878856+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4457947f4b1f83bc59086297"
+    },
     {
       "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
       "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e16d02df25d10eda72d62152"
-    },
-    {
-      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming",
-      "source": "TechCrunch AI",
-      "published": "2026-11-24T16:46:00+00:00",
-      "retrieved_at": "2026-11-24T16:46:56.883433+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f4b799e7be129316caade8ce"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T21:42:51.195299+00:00",
+    "checked_at": "2026-12-07T21:47:46.722688+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
