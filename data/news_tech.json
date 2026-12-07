@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:43:02.032434+00:00",
+  "updated": "2026-12-07T19:47:50.011556+00:00",
   "items": [
     {
       "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
@@ -34,6 +34,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4816cf47de042ea8295388b5"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "source": "Google AI",
+      "published": "2026-12-07T18:00:00+00:00",
+      "retrieved_at": "2026-12-07T19:47:47.128684+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Abstract intersecting boxes",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "a349fa6b7e113aa84314951c"
     },
     {
       "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e05ce6ec0be890033c5356f0"
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
-      "source": "Google AI",
-      "published": "2026-11-24T16:00:00+00:00",
-      "retrieved_at": "2026-11-24T16:06:54.916083+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "a433e23f00f66d6ba4f01cd1"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T19:42:55.984507+00:00",
+    "checked_at": "2026-12-07T19:47:46.459071+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
