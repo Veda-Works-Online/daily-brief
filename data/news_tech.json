@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T15:47:24.688074+00:00",
+  "updated": "2026-12-07T15:52:26.297636+00:00",
   "items": [
+    {
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T15:47:33+00:00",
+      "retrieved_at": "2026-12-07T15:52:20.056023+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "bc63e196e200e50690570604"
+    },
     {
       "title": "The New York Times is acquiring Letterboxd for $330M",
       "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "9dec5fcb0425b4dc98496a15"
-    },
-    {
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input",
-      "source": "Ars Technica AI",
-      "published": "2026-11-24T12:30:05+00:00",
-      "retrieved_at": "2026-11-24T12:36:57.945021+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "811950f127795cca2cd53530"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T15:47:18.845984+00:00",
+    "checked_at": "2026-12-07T15:52:19.837465+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
