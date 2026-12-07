@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T14:17:28.568873+00:00",
+  "updated": "2026-12-07T14:22:27.625623+00:00",
   "items": [
+    {
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack",
+      "source": "TechCrunch",
+      "published": "2026-12-07T14:18:44+00:00",
+      "retrieved_at": "2026-12-07T14:22:21.007978+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f7c4bab84af13e9af9f16f35"
+    },
     {
       "title": "Tesla, SpaceX call off merger over disagreements on valuation",
       "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1a795d201fe15f195b92e2cf"
-    },
-    {
-      "title": "Inside Nvidia, Not Everyone Is Celebrating Jensen Huang’s Return",
-      "url": "https://wired.com/story/inside-nvidia-not-everyone-is-celebrating-jensen-huangs-return",
-      "source": "Wired",
-      "published": "2026-11-24T01:35:38+00:00",
-      "retrieved_at": "2026-11-24T01:39:46.072829+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Some saw Huang’s resignation as an opportunity for culture change at the chip giant. “If Jensen comes back, I’m not doing any HR trainings ever again,” one employee said.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "3c0048291b3e631831156ce8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-07T14:17:19.838368+00:00",
+    "checked_at": "2026-12-07T14:22:19.928516+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
