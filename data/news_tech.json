@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T20:02:53.702751+00:00",
+  "updated": "2026-12-08T20:07:47.868826+00:00",
   "items": [
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "published": "2026-12-08T20:06:21+00:00",
+      "retrieved_at": "2026-12-08T20:07:44.653852+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "578672c71109aa424313b70e"
+    },
     {
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3b46012ac33adfc0f6a8cf37"
-    },
-    {
-      "title": "Google search alternative Kagi launches Gmail rival",
-      "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival",
-      "source": "Ars Technica",
-      "published": "2026-11-25T20:57:09+00:00",
-      "retrieved_at": "2026-11-25T21:02:03.911531+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "The pitch is an unusual combination of privacy promises and AI features.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c453d8fd4cae4431578a176a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T20:02:46.947711+00:00",
+    "checked_at": "2026-12-08T20:07:44.064541+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
