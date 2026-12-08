@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T21:22:51.730778+00:00",
+  "updated": "2026-12-08T21:27:51.390620+00:00",
   "items": [
+    {
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption",
+      "source": "TechCrunch",
+      "published": "2026-12-08T21:20:00+00:00",
+      "retrieved_at": "2026-12-08T21:27:45.378033+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ab1aaf300cf51b9df7b150a1"
+    },
     {
       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
       "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "f608cd87b970270aceb04d2a"
-    },
-    {
-      "title": "Best Robot Vacuum of 2026: Shark, Eufy, Roborock",
-      "url": "https://wired.com/story/best-robot-vacuum",
-      "source": "Wired",
-      "published": "2026-11-26T10:44:00+00:00",
-      "retrieved_at": "2026-11-26T10:49:44.494453+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "My hands-on tests reveal which models can scrub stains, reach difficult corners, and navigate a chaotic home.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a500e50c031d6abbd7c76a2f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T21:22:48.023988+00:00",
+    "checked_at": "2026-12-08T21:27:44.451693+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
