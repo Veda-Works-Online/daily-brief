@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:07:51.805384+00:00",
+  "updated": "2026-12-08T21:12:48.585000+00:00",
   "items": [
     {
       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
@@ -136,6 +136,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6c10103d5421db108865e756"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "published": "2026-12-08T18:00:00+00:00",
+      "retrieved_at": "2026-12-08T21:12:42.447954+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "9f42ab7deca88c6267ecb4fb"
     },
     {
       "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a500e50c031d6abbd7c76a2f"
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face",
-      "published": "2026-11-26T05:05:36+00:00",
-      "retrieved_at": "2026-11-26T05:08:29.910564+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "4c9e2bff8da2b30cd9351b91"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T21:07:48.091509+00:00",
+    "checked_at": "2026-12-08T21:12:41.633939+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
