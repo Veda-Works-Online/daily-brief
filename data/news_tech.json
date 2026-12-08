@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T14:31:24.579343+00:00",
+  "updated": "2026-12-08T14:36:45.678096+00:00",
   "items": [
+    {
+      "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
+      "url": "https://wired.com/story/best-college-laptops",
+      "source": "Wired",
+      "published": "2026-12-08T14:30:00+00:00",
+      "retrieved_at": "2026-12-08T14:36:42.592313+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "cf5bf0b5318abae1a00a3c93"
+    },
     {
       "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
       "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "33d1507af42e2fa76a7f637f"
-    },
-    {
-      "title": "Microsoft's historic cloud outage exposed an engineering “fog of war”",
-      "url": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war",
-      "source": "Ars Technica",
-      "published": "2026-11-24T22:36:28+00:00",
-      "retrieved_at": "2026-11-24T22:43:39.043708+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Internal memos reveal a “Code Red” overhaul and ambitious one-hour recovery goals.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a6ea7e83e2f8af89dda6d785"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T14:31:20.343619+00:00",
+    "checked_at": "2026-12-08T14:36:41.114574+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
