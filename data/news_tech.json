@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T13:00:40.607939+00:00",
+  "updated": "2026-12-08T13:05:42.337862+00:00",
   "items": [
+    {
+      "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
+      "url": "https://wired.com/review/commodore-callback-8020",
+      "source": "Wired",
+      "published": "2026-12-08T13:00:00+00:00",
+      "retrieved_at": "2026-12-08T13:05:38.571316+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "cbd81f1153e4196d4f54f012"
+    },
     {
       "title": "The Best Laptop Backpacks for Work, Travel, and More (2026)",
       "url": "https://wired.com/story/best-laptop-backpacks",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cfc4c9122b4aac36239e2bbf"
-    },
-    {
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself",
-      "source": "TechCrunch AI",
-      "published": "2026-11-24T21:19:52+00:00",
-      "retrieved_at": "2026-11-24T21:22:43.985784+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c9028c9fd06db5ae8dd6f554"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T13:00:35.715555+00:00",
+    "checked_at": "2026-12-08T13:05:37.485995+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
