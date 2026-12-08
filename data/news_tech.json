@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T08:55:28.606895+00:00",
+  "updated": "2026-12-08T09:00:28.892784+00:00",
   "items": [
+    {
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "source": "Wired",
+      "published": "2026-12-08T08:53:06+00:00",
+      "retrieved_at": "2026-12-08T09:00:22.537347+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8f58464ef8477af627bec4ab"
+    },
     {
       "title": "Post-quantum SSH on the Hub",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "472117199616ee07702c1d0f"
-    },
-    {
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security",
-      "source": "TechCrunch AI",
-      "published": "2026-11-24T18:02:59+00:00",
-      "retrieved_at": "2026-11-24T18:07:57.370008+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1e6b07b1460bd3a1ffacf920"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T08:55:21.080905+00:00",
+    "checked_at": "2026-12-08T09:00:21.460772+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
