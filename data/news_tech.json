@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:26:39.508132+00:00",
+  "updated": "2026-12-08T13:31:40.177546+00:00",
   "items": [
     {
       "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
@@ -102,6 +102,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8f58464ef8477af627bec4ab"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "published": "2026-12-08T05:00:00+00:00",
+      "retrieved_at": "2026-12-08T13:31:36.777033+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "031373f3da13bd3389a87a9a"
     },
     {
       "title": "Post-quantum SSH on the Hub",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0c29ccdf263f5493c9d37de9"
-    },
-    {
-      "title": "Even the best AI agents struggle with everyday life",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life",
-      "source": "TechCrunch AI",
-      "published": "2026-11-24T21:33:29+00:00",
-      "retrieved_at": "2026-11-24T21:37:47.823431+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cfc4c9122b4aac36239e2bbf"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T13:26:35.331735+00:00",
+    "checked_at": "2026-12-08T13:31:35.941654+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
