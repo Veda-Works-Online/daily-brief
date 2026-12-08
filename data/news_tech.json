@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T23:02:34.224891+00:00",
+  "updated": "2026-12-08T23:07:45.841587+00:00",
   "items": [
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T23:06:51+00:00",
+      "retrieved_at": "2026-12-08T23:07:42.564809+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0e0858427b80bab6dc56c7f9"
+    },
     {
       "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
       "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9f0b46f3bf0245d8bb8a8f8b"
-    },
-    {
-      "title": "Here’s Everything You Can Do With With the New Gemini AI on Android Auto",
-      "url": "https://wired.com/story/heres-everything-you-can-do-with-with-the-new-gemini-ai-on-android-auto",
-      "source": "Wired",
-      "published": "2026-11-26T12:00:00+00:00",
-      "retrieved_at": "2026-11-26T12:09:34.758236+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Android Auto is now smarter than before, thanks to the addition of Gemini. You can navigate more easily and even bounce ideas off of it along the way.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8c4a9f634279d419e319c81b"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T23:02:29.597553+00:00",
+    "checked_at": "2026-12-08T23:07:42.108225+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
