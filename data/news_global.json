@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T11:25:41.202137+00:00",
+  "updated": "2026-12-08T11:45:42.403545+00:00",
   "items": [
+    {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "url": "https://bbc.co.uk/news/articles/cj5y177legd0o",
+      "source": "BBC World",
+      "published": "2026-12-08T11:42:25+00:00",
+      "retrieved_at": "2026-12-08T11:45:38.884260+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Opponent had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "feed140d56fa77bda0b611f9"
+    },
     {
       "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
       "url": "https://aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a2a937ede1842e6dad23ee0a"
-    },
-    {
-      "title": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
-      "url": "https://aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting",
-      "source": "Al Jazeera",
-      "published": "2026-12-03T16:14:19+00:00",
-      "retrieved_at": "2026-12-03T16:31:31.804444+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "63711e2adf53e62bf950fded"
     }
   ],
   "unverified_history": [
