@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:17:42.906470+00:00",
+  "updated": "2026-12-08T19:22:58.297646+00:00",
   "items": [
     {
       "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
@@ -2552,23 +2552,6 @@
       "story_fingerprint": "fcaacf93eb4af7145435bb25"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "retrieved_at": "2026-12-02T15:01:28.235232+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
-    },
-    {
       "title": "Momentic builds software tests that adapt as products change",
       "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI",
@@ -2584,6 +2567,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "a5bd47e50e65d8e77aa6adbd"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-02T00:00:00+00:00",
+      "retrieved_at": "2026-12-02T15:01:28.235232+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
     },
     {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T19:17:39.424361+00:00",
+    "checked_at": "2026-12-08T19:22:51.556181+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
