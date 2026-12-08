@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T19:32:57.780218+00:00",
+  "updated": "2026-12-08T19:37:51.687638+00:00",
   "items": [
     {
-      "title": "NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
       "source": "Ars Technica AI",
       "published": "2026-12-08T19:22:29+00:00",
-      "retrieved_at": "2026-12-08T19:27:46.232917+00:00",
+      "retrieved_at": "2026-12-08T19:37:45.669455+00:00",
       "feed_url": "https://arstechnica.com/ai/feed/",
       "summary": "NYT wants all Grok models trained on its articles destroyed.",
       "isAI": true,
@@ -16,7 +16,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "f03b3f7ec4a41ff9a71c7733"
+      "story_fingerprint": "7484084f9618224732ccd947"
     },
     {
       "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T19:32:54.198316+00:00",
+    "checked_at": "2026-12-08T19:37:44.754693+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
