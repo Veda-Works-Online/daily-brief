@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T14:51:55.883044+00:00",
+  "updated": "2026-12-08T14:56:48.447192+00:00",
   "items": [
+    {
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices",
+      "source": "TechCrunch",
+      "published": "2026-12-08T14:56:14+00:00",
+      "retrieved_at": "2026-12-08T14:56:45.224825+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "36cce0331886e2b7e3afc0e6"
+    },
     {
       "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
       "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "af4f461d33329b07d09a5044"
-    },
-    {
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "source": "Hugging Face",
-      "published": "2026-11-25T00:00:00+00:00",
-      "retrieved_at": "2026-11-25T17:11:09.371331+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "33d1507af42e2fa76a7f637f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T14:51:48.206408+00:00",
+    "checked_at": "2026-12-08T14:56:43.961564+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
