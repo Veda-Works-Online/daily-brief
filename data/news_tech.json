@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T11:45:36.140854+00:00",
+  "updated": "2026-12-08T11:50:35.723380+00:00",
   "items": [
+    {
+      "title": "The Best Laptop Backpacks for Work, Travel, and More (2026)",
+      "url": "https://wired.com/story/best-laptop-backpacks",
+      "source": "Wired",
+      "published": "2026-12-08T11:45:00+00:00",
+      "retrieved_at": "2026-12-08T11:50:32.020851+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The wrong bag can aggravate you every single day. These WIRED-tested picks get comfort, capacity, and organization just right.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d9bee488de8bc52dd4d0c320"
+    },
     {
       "title": "Hinge’s CEO Wants You to Get Offline",
       "url": "https://wired.com/story/the-big-interview-podcast-jackie-jantos-hinge",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c9028c9fd06db5ae8dd6f554"
-    },
-    {
-      "title": "What's going on with the Riemann hypothesis?",
-      "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis",
-      "source": "Ars Technica AI",
-      "published": "2026-11-24T20:34:53+00:00",
-      "retrieved_at": "2026-11-24T20:37:52.981520+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "bab17fddd740119581faf2c5"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T11:45:29.168324+00:00",
+    "checked_at": "2026-12-08T11:50:30.978883+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
