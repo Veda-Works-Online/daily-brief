@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:50:41.838013+00:00",
+  "updated": "2026-12-08T12:10:46.565399+00:00",
   "items": [
     {
       "title": "Far right takes power in German state for first time since World War Two",
@@ -16,6 +16,22 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "feed140d56fa77bda0b611f9"
+    },
+    {
+      "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+      "url": "https://aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T11:38:49+00:00",
+      "retrieved_at": "2026-12-08T12:10:43.197604+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Trump says a shutdown would force troop withdrawals from Asia, Europe and Africa. Analysts question whether he can.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d896291c745ae38f12823c9f"
     },
     {
       "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f4ff0d339aa46ee096afc970"
-    },
-    {
-      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-      "url": "https://aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza",
-      "source": "Al Jazeera",
-      "published": "2026-12-03T16:18:50+00:00",
-      "retrieved_at": "2026-12-03T16:31:31.804400+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a2a937ede1842e6dad23ee0a"
     }
   ],
   "unverified_history": [
