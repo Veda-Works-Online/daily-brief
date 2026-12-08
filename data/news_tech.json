@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T18:01:45.027666+00:00",
+  "updated": "2026-12-08T18:06:49.772533+00:00",
   "items": [
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T18:04:02+00:00",
+      "retrieved_at": "2026-12-08T18:06:42.386354+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6c10103d5421db108865e756"
+    },
     {
       "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
       "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "6dd30373185a6e6bc6e68785"
-    },
-    {
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york",
-      "source": "TechCrunch AI",
-      "published": "2026-11-25T18:11:46+00:00",
-      "retrieved_at": "2026-11-25T18:22:07.902354+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "93b3479216708257a982099f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T18:01:37.119165+00:00",
+    "checked_at": "2026-12-08T18:06:41.762125+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
