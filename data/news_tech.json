@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T15:46:50.684451+00:00",
+  "updated": "2026-12-08T15:51:59.949296+00:00",
   "items": [
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T15:47:40+00:00",
+      "retrieved_at": "2026-12-08T15:51:54.157484+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d33951b000e480adf17a45d8"
+    },
     {
       "title": "Roblox brings its AI game creation tool Build to the US",
       "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "430b6e389b90bf55186db9d5"
-    },
-    {
-      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-      "url": "https://wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid",
-      "source": "Wired",
-      "published": "2026-11-25T11:30:00+00:00",
-      "retrieved_at": "2026-11-25T11:34:58.904018+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b78f29d1f769f67e4ff2bc9b"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T15:46:45.344963+00:00",
+    "checked_at": "2026-12-08T15:51:53.564735+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
