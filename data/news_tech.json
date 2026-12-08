@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T19:52:48.311706+00:00",
+  "updated": "2026-12-08T19:57:47.204674+00:00",
   "items": [
+    {
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
+      "source": "Ars Technica AI",
+      "published": "2026-12-08T19:53:50+00:00",
+      "retrieved_at": "2026-12-08T19:57:43.538929+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "7edb89a52e0c0362f993f485"
+    },
     {
       "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c453d8fd4cae4431578a176a"
-    },
-    {
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space",
-      "source": "TechCrunch",
-      "published": "2026-11-25T20:56:44+00:00",
-      "retrieved_at": "2026-11-25T20:57:17.344359+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "3b5ef462d572726066317a82"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T19:52:42.535660+00:00",
+    "checked_at": "2026-12-08T19:57:42.606379+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
