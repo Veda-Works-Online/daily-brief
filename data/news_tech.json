@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T16:36:40.661730+00:00",
+  "updated": "2026-12-08T16:41:46.852193+00:00",
   "items": [
+    {
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
+      "source": "TechCrunch",
+      "published": "2026-12-08T16:41:00+00:00",
+      "retrieved_at": "2026-12-08T16:41:40.249811+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f909c552c8ec280247406232"
+    },
     {
       "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
       "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "13b197f4a0149c2f63176ec0"
-    },
-    {
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
-      "source": "TechCrunch AI",
-      "published": "2026-11-25T13:00:00+00:00",
-      "retrieved_at": "2026-11-25T17:16:03.644454+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a594739bceafca04896f1375"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T16:36:36.259832+00:00",
+    "checked_at": "2026-12-08T16:41:38.828272+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
