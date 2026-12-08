@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T18:18:04.470448+00:00",
+  "updated": "2026-12-08T18:37:53.789989+00:00",
   "items": [
+    {
+      "title": "US government accuses executive of diverting Nvidia AI chips to China",
+      "url": "https://aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T18:20:45+00:00",
+      "retrieved_at": "2026-12-08T18:37:51.184037+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f67d7b0135327a7f92be1925"
+    },
     {
       "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
       "url": "https://bbc.co.uk/news/articles/ckvg2zlnn99po",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e727c84a7e1a48eea6cdb2b7"
-    },
-    {
-      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-      "url": "https://aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T05:22:45+00:00",
-      "retrieved_at": "2026-12-04T05:33:29.787303+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "80f41295056f5e6af9b70712"
     }
   ],
   "unverified_history": [
