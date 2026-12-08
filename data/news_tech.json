@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:01:47.974479+00:00",
+  "updated": "2026-12-08T15:06:47.474765+00:00",
   "items": [
     {
       "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -17,6 +17,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f54c995ab8a7d3feb8a39a0c"
+    },
+    {
+      "title": "Automakers say EV demand is weak. But are they making enough to find out?",
+      "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out",
+      "source": "Ars Technica",
+      "published": "2026-12-08T15:00:12+00:00",
+      "retrieved_at": "2026-12-08T15:06:41.029965+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b5ef8db8cc2d5be53ec53ead"
     },
     {
       "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3acd1b9ce63a5e839b774fc8"
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "Hugging Face",
-      "published": "2026-11-25T10:22:09+00:00",
-      "retrieved_at": "2026-11-25T10:24:55.315387+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "cadbe2fc7c64f0ecb40f6093"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T15:01:40.018232+00:00",
+    "checked_at": "2026-12-08T15:06:39.793108+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
