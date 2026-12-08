@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T22:52:49.157722+00:00",
+  "updated": "2026-12-08T22:57:47.149190+00:00",
   "items": [
+    {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+      "source": "TechCrunch",
+      "published": "2026-12-08T22:54:27+00:00",
+      "retrieved_at": "2026-12-08T22:57:42.189769+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e355cc73d72f2ef770de6f20"
+    },
     {
       "title": "Making sense of Silicon Valley’s fears of broken web encryption",
       "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8c4a9f634279d419e319c81b"
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face",
-      "published": "2026-11-26T11:37:17+00:00",
-      "retrieved_at": "2026-11-26T11:39:37.118599+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "f608cd87b970270aceb04d2a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T22:52:44.355425+00:00",
+    "checked_at": "2026-12-08T22:57:41.251073+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
