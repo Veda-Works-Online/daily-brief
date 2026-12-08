@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T14:36:45.678096+00:00",
+  "updated": "2026-12-08T14:41:57.362068+00:00",
   "items": [
+    {
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
+      "source": "Ars Technica AI",
+      "published": "2026-12-08T14:30:39+00:00",
+      "retrieved_at": "2026-12-08T14:41:52.319114+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "62e93394a17d12f9a568ecb4"
+    },
     {
       "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
       "url": "https://wired.com/story/best-college-laptops",
@@ -901,23 +918,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "732c39789da13212c5483da3"
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
-      "source": "Ars Technica",
-      "published": "2026-12-04T19:48:39+00:00",
-      "retrieved_at": "2026-12-04T19:51:31.181574+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "5f8a9b8efc131eb1927167ee"
     },
     {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T14:36:41.114574+00:00",
+    "checked_at": "2026-12-08T14:41:51.048737+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
