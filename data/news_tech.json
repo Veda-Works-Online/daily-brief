@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T19:22:58.297646+00:00",
+  "updated": "2026-12-08T19:27:48.874461+00:00",
   "items": [
+    {
+      "title": "NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
+      "source": "Ars Technica AI",
+      "published": "2026-12-08T19:22:29+00:00",
+      "retrieved_at": "2026-12-08T19:27:46.232917+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f03b3f7ec4a41ff9a71c7733"
+    },
     {
       "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
       "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "268a5f19a09ca22d5d10fb0d"
-    },
-    {
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
-      "source": "TechCrunch AI",
-      "published": "2026-11-25T19:44:24+00:00",
-      "retrieved_at": "2026-11-25T19:47:04.486221+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1a84d2e674d437fa09a6d33e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T19:22:51.556181+00:00",
+    "checked_at": "2026-12-08T19:27:45.360589+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
