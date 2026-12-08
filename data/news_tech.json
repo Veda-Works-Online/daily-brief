@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:01:51.006521+00:00",
+  "updated": "2026-12-08T17:06:48.621326+00:00",
   "items": [
     {
       "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
@@ -17,6 +17,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "de3309c53b10a259ee5eb097"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "source": "Google AI",
+      "published": "2026-12-08T17:00:00+00:00",
+      "retrieved_at": "2026-12-08T17:06:44.941593+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "582a94f5f4bef1f357b7af52"
     },
     {
       "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d9935b6c1881fce781a452fc"
-    },
-    {
-      "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
-      "url": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions",
-      "source": "Ars Technica",
-      "published": "2026-11-25T16:33:45+00:00",
-      "retrieved_at": "2026-11-25T16:51:12.557408+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Huawei didn’t try very hard to hide thefts of US trade secrets, DOJ says.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "001400d97a4d77397dcf5436"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T17:01:42.892376+00:00",
+    "checked_at": "2026-12-08T17:06:43.930415+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
