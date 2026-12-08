@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-08T15:56:45.877236+00:00",
+  "updated": "2026-12-08T16:01:58.251205+00:00",
   "items": [
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity",
+      "source": "TechCrunch",
+      "published": "2026-12-08T16:00:00+00:00",
+      "retrieved_at": "2026-12-08T16:01:53.156355+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "64d9c30f89aa0bdff8767bed"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+      "source": "TechCrunch",
+      "published": "2026-12-08T16:00:00+00:00",
+      "retrieved_at": "2026-12-08T16:01:53.156372+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
+    },
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
       "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a594739bceafca04896f1375"
-    },
-    {
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "source": "Ars Technica AI",
-      "published": "2026-11-25T12:00:28+00:00",
-      "retrieved_at": "2026-11-25T12:15:00.647854+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7cec471354fe77966b47f5e4"
-    },
-    {
-      "title": "How Jump-Roping Toy Soldiers Accidentally Took Over Your FYP",
-      "url": "https://wired.com/story/hot-jump-roping-toy-soldiers-accidentally-made-their-own-psyop",
-      "source": "Wired",
-      "published": "2026-11-25T12:00:00+00:00",
-      "retrieved_at": "2026-11-25T12:05:01.710797+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The holiday theme park performers started posting their own AI fan videos as an inside joke. They didn’t expect it to actually catch on.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "430b6e389b90bf55186db9d5"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T15:56:41.389106+00:00",
+    "checked_at": "2026-12-08T16:01:46.797656+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
