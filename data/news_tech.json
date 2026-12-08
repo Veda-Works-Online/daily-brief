@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T17:11:34.550270+00:00",
+  "updated": "2026-12-08T17:16:50.628991+00:00",
   "items": [
     {
-      "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
       "source": "TechCrunch AI",
       "published": "2026-12-08T17:00:38+00:00",
-      "retrieved_at": "2026-12-08T17:01:43.480997+00:00",
+      "retrieved_at": "2026-12-08T17:16:44.336897+00:00",
       "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "summary": "The men are charged with violating the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States.",
       "isAI": true,
@@ -16,24 +16,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "de3309c53b10a259ee5eb097"
-    },
-    {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
-      "source": "Google AI",
-      "published": "2026-12-08T17:00:00+00:00",
-      "retrieved_at": "2026-12-08T17:11:31.119672+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "97c64570fd10128be5167d4b"
+      "story_fingerprint": "c905fe06df57fc31f8faa060"
     },
     {
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -51,6 +34,23 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "582a94f5f4bef1f357b7af52"
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "source": "Google AI",
+      "published": "2026-12-08T17:00:00+00:00",
+      "retrieved_at": "2026-12-08T17:11:31.119672+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "97c64570fd10128be5167d4b"
     },
     {
       "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T17:11:30.333305+00:00",
+    "checked_at": "2026-12-08T17:16:43.129855+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
