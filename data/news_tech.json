@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T15:36:44.866965+00:00",
+  "updated": "2026-12-08T15:41:48.706862+00:00",
   "items": [
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T15:41:08+00:00",
+      "retrieved_at": "2026-12-08T15:41:43.966771+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "943f702488c1744badf64a2f"
+    },
     {
       "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
       "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b78f29d1f769f67e4ff2bc9b"
-    },
-    {
-      "title": "The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok",
-      "url": "https://wired.com/story/the-true-crime-community-is-inspiring-violent-attacks-through-tiktok",
-      "source": "Wired",
-      "published": "2026-11-25T11:00:00+00:00",
-      "retrieved_at": "2026-11-25T11:05:01.276096+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Attacks linked to a network of young people obsessed with mass shooters are greatly increasing, research shared with WIRED shows, as the nihilistic group uses TikTok and AI to spread its message.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "3acd1b9ce63a5e839b774fc8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T15:36:40.529524+00:00",
+    "checked_at": "2026-12-08T15:41:43.409924+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
