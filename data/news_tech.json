@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T10:55:36.169140+00:00",
+  "updated": "2026-12-08T11:00:40.075108+00:00",
   "items": [
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "source": "TechCrunch",
+      "published": "2026-12-08T11:00:00+00:00",
+      "retrieved_at": "2026-12-08T11:00:34.139515+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "75d07ce1dff2a612c95279da"
+    },
     {
       "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
       "url": "https://wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2bdc9047fcb8c6c80314b6bf"
-    },
-    {
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
-      "source": "TechCrunch AI",
-      "published": "2026-11-24T18:30:42+00:00",
-      "retrieved_at": "2026-11-24T18:32:52.722226+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "472117199616ee07702c1d0f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-08T10:55:31.357159+00:00",
+    "checked_at": "2026-12-08T11:00:33.110076+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
