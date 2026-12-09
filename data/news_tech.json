@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:32:11.079933+00:00",
+  "updated": "2026-12-09T19:37:09.782871+00:00",
   "items": [
     {
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -74,9 +74,9 @@
       "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
       "source": "TechCrunch AI",
       "published": "2026-12-09T17:50:19+00:00",
-      "retrieved_at": "2026-12-09T17:51:12.649629+00:00",
+      "retrieved_at": "2026-12-09T19:37:03.280935+00:00",
       "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -767,23 +767,6 @@
       "story_fingerprint": "f909c552c8ec280247406232"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
-      "source": "TechCrunch",
-      "published": "2026-12-08T16:00:00+00:00",
-      "retrieved_at": "2026-12-08T16:01:53.156372+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
-    },
-    {
       "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
       "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
       "source": "TechCrunch AI",
@@ -799,6 +782,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8183c665817dbefc39f29f48"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+      "source": "TechCrunch",
+      "published": "2026-12-08T16:00:00+00:00",
+      "retrieved_at": "2026-12-08T16:01:53.156372+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
     },
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T19:32:04.138986+00:00",
+    "checked_at": "2026-12-09T19:37:02.835734+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
