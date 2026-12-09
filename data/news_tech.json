@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:31:57.565508+00:00",
+  "updated": "2026-12-09T20:37:01.318968+00:00",
   "items": [
     {
       "title": "AI’s Jevons paradox may be losing steam",
@@ -85,6 +85,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c8676905f81485c8fe0c3f74"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-09T18:00:00+00:00",
+      "retrieved_at": "2026-12-09T20:36:58.316341+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "148e3f9007d85f732ee4e011"
     },
     {
       "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d7d921015000c5e7196bc4cf"
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face",
-      "published": "2026-11-30T11:16:32+00:00",
-      "retrieved_at": "2026-11-30T11:17:56.799194+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "d11a86e2417564ffe8087518"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T20:31:52.964615+00:00",
+    "checked_at": "2026-12-09T20:36:57.413652+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
