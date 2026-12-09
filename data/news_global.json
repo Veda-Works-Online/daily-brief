@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:00:24.627971+00:00",
+  "updated": "2026-12-09T10:15:22.278481+00:00",
   "items": [
     {
       "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
@@ -102,9 +102,9 @@
       "url": "https://bbc.co.uk/news/articles/cm04w2vdw7d0o",
       "source": "BBC World",
       "published": "2026-12-09T07:55:55+00:00",
-      "retrieved_at": "2026-12-09T07:59:26.071374+00:00",
+      "retrieved_at": "2026-12-09T10:15:18.966518+00:00",
       "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
       "category": "global",
       "relevance": "global",
       "verification_status": "SOURCE_CONFIRMED",
@@ -544,6 +544,22 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b3258f07322f21cac312f61d"
+    },
+    {
+      "title": "What Does the Jensen Huang Affair Mean for China-US Relations?",
+      "url": "https://thediplomat.com/2026/12/what-does-the-jensen-huang-affair-mean-for-china-us-relations",
+      "source": "The Diplomat",
+      "published": "2026-12-08T17:16:00+00:00",
+      "retrieved_at": "2026-12-09T10:15:18.999273+00:00",
+      "feed_url": "https://thediplomat.com/feed/",
+      "summary": "As Huang faced Senate questioning, the real revelation was how fragile China-U.S. relations truly are.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://thediplomat.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b99d11919e774227e2c68200"
     },
     {
       "title": "China and Russia pledge closer security ties at Beijing talks",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "75b0674071feb233ab5d7660"
-    },
-    {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://bbc.co.uk/news/articles/ck987p066nllo",
-      "source": "BBC World",
-      "published": "2026-12-04T17:30:48+00:00",
-      "retrieved_at": "2026-12-04T17:41:00.332876+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "6cbfb21cc59ec302070846d2"
     }
   ],
   "unverified_history": [
