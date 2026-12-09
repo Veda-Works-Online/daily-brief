@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:18:17.681840+00:00",
+  "updated": "2026-12-09T01:23:25.308130+00:00",
   "items": [
     {
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -393,23 +393,6 @@
       "story_fingerprint": "f909c552c8ec280247406232"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
-      "source": "TechCrunch",
-      "published": "2026-12-08T16:00:00+00:00",
-      "retrieved_at": "2026-12-08T16:01:53.156372+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
-    },
-    {
       "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
       "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
       "source": "TechCrunch AI",
@@ -425,6 +408,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8183c665817dbefc39f29f48"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+      "source": "TechCrunch",
+      "published": "2026-12-08T16:00:00+00:00",
+      "retrieved_at": "2026-12-08T16:01:53.156372+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
     },
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T01:18:13.217065+00:00",
+    "checked_at": "2026-12-09T01:23:20.867565+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
