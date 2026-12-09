@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-09T16:56:24.357612+00:00",
+  "updated": "2026-12-09T17:01:22.788073+00:00",
   "items": [
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "source": "Google AI",
+      "published": "2026-12-09T17:00:00+00:00",
+      "retrieved_at": "2026-12-09T17:01:18.808105+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "87c3de222a1620fb4c2e11c9"
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+      "source": "TechCrunch",
+      "published": "2026-12-09T17:00:00+00:00",
+      "retrieved_at": "2026-12-09T17:01:19.316046+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e230cb1224daa87bf4ec0b1e"
+    },
     {
       "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
       "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals",
@@ -614,23 +648,6 @@
       "story_fingerprint": "f909c552c8ec280247406232"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
-      "source": "TechCrunch",
-      "published": "2026-12-08T16:00:00+00:00",
-      "retrieved_at": "2026-12-08T16:01:53.156372+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
-    },
-    {
       "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
       "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
       "source": "TechCrunch AI",
@@ -646,6 +663,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8183c665817dbefc39f29f48"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+      "source": "TechCrunch",
+      "published": "2026-12-08T16:00:00+00:00",
+      "retrieved_at": "2026-12-08T16:01:53.156372+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
     },
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "50c62fd6696ab8dba7619e43"
-    },
-    {
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long",
-      "source": "TechCrunch",
-      "published": "2026-11-29T17:35:00+00:00",
-      "retrieved_at": "2026-11-29T17:39:12.249645+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "36f68ad3422c34336820f059"
-    },
-    {
-      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf",
-      "source": "TechCrunch",
-      "published": "2026-11-29T17:06:00+00:00",
-      "retrieved_at": "2026-11-29T17:09:17.931102+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "727ac70fdd28411798e9a48c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T16:56:17.436196+00:00",
+    "checked_at": "2026-12-09T17:01:18.054112+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
