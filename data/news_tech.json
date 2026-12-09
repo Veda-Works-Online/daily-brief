@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:22:10.957393+00:00",
+  "updated": "2026-12-09T19:27:07.154566+00:00",
   "items": [
     {
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -34,6 +34,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9eeb8dddab86039386c6a877"
+    },
+    {
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T19:00:00+00:00",
+      "retrieved_at": "2026-12-09T19:27:00.768027+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c8676905f81485c8fe0c3f74"
     },
     {
       "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
@@ -750,23 +767,6 @@
       "story_fingerprint": "f909c552c8ec280247406232"
     },
     {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T16:00:00+00:00",
-      "retrieved_at": "2026-12-08T20:37:50.353264+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8183c665817dbefc39f29f48"
-    },
-    {
       "title": "Nori launches an AI agent to help families manage their everyday lives",
       "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
       "source": "TechCrunch",
@@ -782,6 +782,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T16:00:00+00:00",
+      "retrieved_at": "2026-12-08T20:37:50.353264+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8183c665817dbefc39f29f48"
     },
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "648dd79c295d2e80afecce0f"
-    },
-    {
-      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-      "url": "https://wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai",
-      "source": "Wired",
-      "published": "2026-11-30T07:00:00+00:00",
-      "retrieved_at": "2026-11-30T07:07:00.281092+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "03cb4a4d268a98da041d7ec3"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T19:22:07.062787+00:00",
+    "checked_at": "2026-12-09T19:27:00.338743+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
