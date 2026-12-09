@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-09T17:01:22.788073+00:00",
+  "updated": "2026-12-09T17:06:26.383811+00:00",
   "items": [
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
+      "published": "2026-12-09T17:04:49+00:00",
+      "retrieved_at": "2026-12-09T17:06:21.703910+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "534f72786a9f8b41dbcc0cbe"
+    },
     {
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f56872a7c78b163cd9e749c5"
-    },
-    {
-      "title": "Is the newsletter business slowing down?",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
-      "source": "TechCrunch",
-      "published": "2026-11-29T20:20:12+00:00",
-      "retrieved_at": "2026-11-29T20:25:16.572240+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "50c62fd6696ab8dba7619e43"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T17:01:18.054112+00:00",
+    "checked_at": "2026-12-09T17:06:20.692487+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
