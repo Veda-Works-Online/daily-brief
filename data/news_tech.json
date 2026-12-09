@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:56:26.361599+00:00",
+  "updated": "2026-12-09T15:01:17.421934+00:00",
   "items": [
     {
       "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
@@ -546,23 +546,6 @@
       "story_fingerprint": "f909c552c8ec280247406232"
     },
     {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T16:00:00+00:00",
-      "retrieved_at": "2026-12-08T20:37:50.353264+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8183c665817dbefc39f29f48"
-    },
-    {
       "title": "Nori launches an AI agent to help families manage their everyday lives",
       "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
       "source": "TechCrunch",
@@ -578,6 +561,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T16:00:00+00:00",
+      "retrieved_at": "2026-12-08T20:37:50.353264+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8183c665817dbefc39f29f48"
     },
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T14:56:20.857257+00:00",
+    "checked_at": "2026-12-09T15:01:12.918590+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
