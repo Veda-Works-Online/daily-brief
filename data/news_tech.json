@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-09T14:01:02.523019+00:00",
+  "updated": "2026-12-09T14:05:39.820442+00:00",
   "items": [
+    {
+      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "url": "https://wired.com/review/amazon-bee-eclipse",
+      "source": "Wired",
+      "published": "2026-12-09T14:00:00+00:00",
+      "retrieved_at": "2026-12-09T14:05:36.930743+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ffcc06b681671ad02b4d2731"
+    },
     {
       "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
       "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1ac3ad057bf6f1d6fefa4071"
-    },
-    {
-      "title": "7 Pro Tips to Get More Out of the Google Health App",
-      "url": "https://wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app",
-      "source": "Wired",
-      "published": "2026-11-28T12:00:00+00:00",
-      "retrieved_at": "2026-11-28T13:03:47.389178+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1d46119a033c3b9226ded01f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T14:00:56.805000+00:00",
+    "checked_at": "2026-12-09T14:05:36.203665+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
