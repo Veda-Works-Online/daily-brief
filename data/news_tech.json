@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-09T16:06:22.336956+00:00",
+  "updated": "2026-12-09T16:11:19.027747+00:00",
   "items": [
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "published": "2026-12-09T16:00:00+00:00",
+      "retrieved_at": "2026-12-09T16:11:15.272877+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "3451c9e025dcbed94b6f0654"
+    },
     {
       "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
       "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d79eab591d06f66c5b676f16"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "source": "TechCrunch AI",
-      "published": "2026-11-28T20:45:00+00:00",
-      "retrieved_at": "2026-11-28T20:49:04.132242+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "70d7c47918a74502cd470c97"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T16:06:17.940128+00:00",
+    "checked_at": "2026-12-09T16:11:14.384093+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
