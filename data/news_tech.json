@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-09T18:01:20.510122+00:00",
+  "updated": "2026-12-09T18:06:29.615709+00:00",
   "items": [
+    {
+      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life",
+      "source": "Ars Technica",
+      "published": "2026-12-09T17:57:19+00:00",
+      "retrieved_at": "2026-12-09T18:06:24.115925+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Microfilm offers analog backup against risk of cyber attacks, digital data loss.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "028a471a7bc02b9cd0bd39b5"
+    },
     {
       "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
       "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "905937160d7515901e6a4918"
-    },
-    {
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
-      "source": "TechCrunch",
-      "published": "2026-11-30T00:00:00+00:00",
-      "retrieved_at": "2026-11-30T00:01:12.754286+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f27e2e85bfeb01cc58fb998a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T18:01:11.859385+00:00",
+    "checked_at": "2026-12-09T18:06:22.789375+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
