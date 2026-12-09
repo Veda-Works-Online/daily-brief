@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-09T13:00:31.031102+00:00",
+  "updated": "2026-12-09T13:05:28.305370+00:00",
   "items": [
+    {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "url": "https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
+      "source": "Wired",
+      "published": "2026-12-09T13:00:00+00:00",
+      "retrieved_at": "2026-12-09T13:05:25.525118+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "11bde35abe90a60523f318ec"
+    },
     {
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
       "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b0a73b9271794a34e06aea7c"
-    },
-    {
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "url": "https://wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
-      "source": "Wired",
-      "published": "2026-11-27T07:00:00+00:00",
-      "retrieved_at": "2026-11-27T07:07:47.010138+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cb0f3f33dc016940579c442c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T13:00:23.842857+00:00",
+    "checked_at": "2026-12-09T13:05:24.716200+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
