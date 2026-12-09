@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-09T14:05:39.820442+00:00",
+  "updated": "2026-12-09T14:10:46.027662+00:00",
   "items": [
-    {
-      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
-      "url": "https://wired.com/review/amazon-bee-eclipse",
-      "source": "Wired",
-      "published": "2026-12-09T14:00:00+00:00",
-      "retrieved_at": "2026-12-09T14:05:36.930743+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ffcc06b681671ad02b4d2731"
-    },
     {
       "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
       "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
@@ -51,6 +34,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "46fe4a8b781d7d0b36e9d53e"
+    },
+    {
+      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "url": "https://wired.com/review/amazon-bee-eclipse",
+      "source": "Wired",
+      "published": "2026-12-09T14:00:00+00:00",
+      "retrieved_at": "2026-12-09T14:05:36.930743+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ffcc06b681671ad02b4d2731"
     },
     {
       "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T14:05:36.203665+00:00",
+    "checked_at": "2026-12-09T14:10:41.497044+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
