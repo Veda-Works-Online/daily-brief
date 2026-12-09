@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-09T12:00:29.760933+00:00",
+  "updated": "2026-12-09T12:05:25.464162+00:00",
   "items": [
+    {
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "url": "https://wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge",
+      "source": "Wired",
+      "published": "2026-12-09T12:00:00+00:00",
+      "retrieved_at": "2026-12-09T12:05:22.711147+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c80a1fa4b108657995bcf1a9"
+    },
     {
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
       "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cb0f3f33dc016940579c442c"
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face",
-      "published": "2026-11-27T00:00:00+00:00",
-      "retrieved_at": "2026-11-27T12:03:23.207575+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "bba33a6612fcb2220d1514da"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T12:00:25.199634+00:00",
+    "checked_at": "2026-12-09T12:05:22.005994+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
