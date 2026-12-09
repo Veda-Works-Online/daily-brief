@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-09T21:46:47.269985+00:00",
+  "updated": "2026-12-09T21:51:58.065233+00:00",
   "items": [
+    {
+      "title": "Nvidia has reduced Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T21:48:56+00:00",
+      "retrieved_at": "2026-12-09T21:51:53.241907+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b58396a06987793dfad3169f"
+    },
     {
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "72c1aa3c25dbece3963d93cb"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "source": "Google AI",
-      "published": "2026-11-30T15:00:00+00:00",
-      "retrieved_at": "2026-11-30T15:03:57.133345+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "3cf0dc4c79854c580595b558"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T21:46:42.983560+00:00",
+    "checked_at": "2026-12-09T21:51:52.795167+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
