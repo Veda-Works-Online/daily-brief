@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:16:39.467266+00:00",
+  "updated": "2026-12-09T14:21:25.825502+00:00",
   "items": [
     {
       "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
@@ -119,6 +119,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "51ad498525ae8c9f6e09a9b9"
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "published": "2026-12-09T00:00:00+00:00",
+      "retrieved_at": "2026-12-09T14:21:21.937532+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "51a76c55fcc8ed4dd8bac269"
     },
     {
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f1e7b4a15fc5d9854a44dc4c"
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
-      "source": "TechCrunch",
-      "published": "2026-11-28T14:00:00+00:00",
-      "retrieved_at": "2026-11-28T14:03:30.482695+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1ac3ad057bf6f1d6fefa4071"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T14:16:34.816583+00:00",
+    "checked_at": "2026-12-09T14:21:21.368662+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
