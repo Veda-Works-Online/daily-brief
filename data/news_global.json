@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:29:44.736880+00:00",
+  "updated": "2026-12-09T07:39:31.041295+00:00",
   "items": [
     {
       "title": "Syrians mark second anniversary of revolution, but huge challenges remain",
@@ -48,6 +48,54 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "58dc82b1f308be4803987a2e"
+    },
+    {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "url": "https://bbc.co.uk/news/articles/cqj9mrgmmyw8o",
+      "source": "BBC World",
+      "published": "2026-12-09T05:54:58+00:00",
+      "retrieved_at": "2026-12-09T07:39:25.969383+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ea8521e9ceb371e4bfe71118"
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://bbc.co.uk/news/articles/cr782q4gv2glo",
+      "source": "BBC World",
+      "published": "2026-12-09T05:46:52+00:00",
+      "retrieved_at": "2026-12-09T07:39:25.969410+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "2e5e102ae78bc6c0cec58057"
+    },
+    {
+      "title": "Iran declares public shutdown over flu outbreak and gas shortages",
+      "url": "https://bbc.co.uk/news/articles/cm04w2vdw7d0o",
+      "source": "BBC World",
+      "published": "2026-12-09T05:21:32+00:00",
+      "retrieved_at": "2026-12-09T07:39:25.969459+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Wednesday's shutdown comes ahead of a winter Iran says will be worse because of US attacks on its gas infrastructure.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b0f1be6783b00c60e79ac872"
     },
     {
       "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
@@ -3952,54 +4000,6 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e494fd7496c11ffb9e25137e"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://bbc.co.uk/news/articles/cm4gn0k3yl1do",
-      "source": "BBC World",
-      "published": "2026-12-04T14:12:33+00:00",
-      "retrieved_at": "2026-12-04T14:25:55.777625+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4a634dbaaffba94e1eb8196e"
-    },
-    {
-      "title": "Can China and Japan Reset Relations after the Shenzhen APEC Summit?",
-      "url": "https://thediplomat.com/2026/12/can-china-and-japan-reset-relations-after-the-shenzhen-apec-summit",
-      "source": "The Diplomat",
-      "published": "2026-12-04T14:08:00+00:00",
-      "retrieved_at": "2026-12-04T18:15:46.275091+00:00",
-      "feed_url": "https://thediplomat.com/feed/",
-      "summary": "A rather chilly diplomatic encounter at the APEC summit could become a starting point for China and Japan to explore a new path toward stabilizing the bilateral relations.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://thediplomat.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ab32531ed379608768b71772"
-    },
-    {
-      "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
-      "url": "https://aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T14:06:02+00:00",
-      "retrieved_at": "2026-12-04T15:05:51.210758+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Analyst say the ISF's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7c29f5f97e953d1a2b88b915"
     }
   ],
   "unverified_history": [
