@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-09T12:05:25.464162+00:00",
+  "updated": "2026-12-09T12:10:27.117513+00:00",
   "items": [
-    {
-      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
-      "url": "https://wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge",
-      "source": "Wired",
-      "published": "2026-12-09T12:00:00+00:00",
-      "retrieved_at": "2026-12-09T12:05:22.711147+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c80a1fa4b108657995bcf1a9"
-    },
     {
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
       "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
@@ -34,6 +17,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5c3c6bdc0c93579d082efd05"
+    },
+    {
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "url": "https://wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge",
+      "source": "Wired",
+      "published": "2026-12-09T12:00:00+00:00",
+      "retrieved_at": "2026-12-09T12:05:22.711147+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c80a1fa4b108657995bcf1a9"
     },
     {
       "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-09T12:05:22.005994+00:00",
+    "checked_at": "2026-12-09T12:10:21.636699+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
