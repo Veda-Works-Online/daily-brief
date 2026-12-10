@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T18:45:19.703910+00:00",
+  "updated": "2026-12-10T18:50:27.010661+00:00",
   "items": [
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T18:49:39+00:00",
+      "retrieved_at": "2026-12-10T18:50:22.391289+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "fca5bc375070d86057c9d421"
+    },
     {
       "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
       "url": "https://wired.com/story/great-the-robots-are-speaking-in-tongues-now",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://deepmind.google/blog/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "5f1ae3aa79acfab238ab7969"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "published": "2026-12-01T16:30:00+00:00",
-      "retrieved_at": "2026-12-01T16:48:17.167325+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "3c0cd3b32f269d2b442d05a5"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T18:45:12.112670+00:00",
+    "checked_at": "2026-12-10T18:50:22.032477+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
