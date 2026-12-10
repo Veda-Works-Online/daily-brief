@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:30:31.795251+00:00",
+  "updated": "2026-12-10T15:35:33.026274+00:00",
   "items": [
     {
       "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -272,6 +272,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e88c931396f6ac901127a13e"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "published": "2026-12-10T00:00:00+00:00",
+      "retrieved_at": "2026-12-10T15:35:27.747067+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "ef0b8dd6521da7f87c5124e3"
     },
     {
       "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "152ef2be860508ed1cab980f"
-    },
-    {
-      "title": "Allstate’s tech outage enters second week as some systems come back online",
-      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online",
-      "source": "TechCrunch",
-      "published": "2026-11-30T23:27:25+00:00",
-      "retrieved_at": "2026-11-30T23:29:31.879403+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "526eb5824b7205eda3b1aceb"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T15:30:27.033431+00:00",
+    "checked_at": "2026-12-10T15:35:27.368189+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:25:38.655277+00:00",
+  "updated": "2026-12-10T15:35:40.361009+00:00",
   "items": [
     {
       "title": "US consumer inflation eases slightly in November, but stays stubbornly high",
@@ -70,9 +70,9 @@
       "url": "https://aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut",
       "source": "Al Jazeera",
       "published": "2026-12-10T14:04:49+00:00",
-      "retrieved_at": "2026-12-10T14:54:39.196020+00:00",
+      "retrieved_at": "2026-12-10T15:35:36.268184+00:00",
       "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Hezbollah supporters take to streets of capital in what they labelled an 'existential' fight against the government.",
+      "summary": "Hezbollah supporters demonstrate in capital in what they have labelled an 'existential' fight against authorities.",
       "category": "global",
       "relevance": "global",
       "verification_status": "SOURCE_CONFIRMED",
@@ -96,6 +96,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "18e6dbfb60e9e72d1b93cc2f"
+    },
+    {
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "url": "https://bbc.co.uk/news/articles/cxvg2mq375leo",
+      "source": "BBC World",
+      "published": "2026-12-10T13:44:50+00:00",
+      "retrieved_at": "2026-12-10T15:35:36.237556+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6bc2b8f985cfe5d4162c1eb3"
     },
     {
       "title": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5011b3ce6f64165fbc883d32"
-    },
-    {
-      "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-      "url": "https://aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T06:17:58+00:00",
-      "retrieved_at": "2026-12-06T08:32:05.909009+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "93b5382d5df81b645421a4e9"
     }
   ],
   "unverified_history": [
