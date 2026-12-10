@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T17:25:36.647624+00:00",
+  "updated": "2026-12-10T17:30:24.745785+00:00",
   "items": [
+    {
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+      "source": "Ars Technica AI",
+      "published": "2026-12-10T17:25:57+00:00",
+      "retrieved_at": "2026-12-10T17:30:18.366197+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "369ac874909d8976eee05ed8"
+    },
     {
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "00efc0ed60da7da6e275562d"
-    },
-    {
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T16:01:24+00:00",
-      "retrieved_at": "2026-12-01T16:03:17.388129+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8cf96bff1a57e8cdfa7c82fd"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T17:25:28.766192+00:00",
+    "checked_at": "2026-12-10T17:30:17.595547+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
