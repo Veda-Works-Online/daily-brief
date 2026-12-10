@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T18:40:18.101352+00:00",
+  "updated": "2026-12-10T18:45:19.703910+00:00",
   "items": [
+    {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "url": "https://wired.com/story/great-the-robots-are-speaking-in-tongues-now",
+      "source": "Wired",
+      "published": "2026-12-10T18:38:50+00:00",
+      "retrieved_at": "2026-12-10T18:45:12.953922+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "a47798b8bfe9f0b22b62744f"
+    },
     {
       "title": "Why Open Models Matter, and When Should Teams Customize Them",
       "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "3c0cd3b32f269d2b442d05a5"
-    },
-    {
-      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
-      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts",
-      "source": "TechCrunch",
-      "published": "2026-12-01T16:15:38+00:00",
-      "retrieved_at": "2026-12-01T16:18:17.118749+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ea090d33a3b4fc9ee60f2f68"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T18:40:14.203950+00:00",
+    "checked_at": "2026-12-10T18:45:12.112670+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
