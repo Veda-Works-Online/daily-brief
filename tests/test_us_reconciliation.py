@@ -37,6 +37,29 @@ class USReconciliationTests(unittest.TestCase):
         out = m.accepted(self.row, 'ADBE', self.yahoo, self.google, self.now)
         self.assertIsNone(out['changePercent'])
 
+    def test_observed_gm_amazon_and_microsoft_resets_and_genuine_zero(self):
+        now = datetime(2026, 12, 10, 11, tzinfo=timezone.utc)
+        ts = '2026-12-09T21:00:00+00:00'
+        for symbol, name, price, prev, expected in [
+            ('GM','General Motors','83.08','83.71','-0.752598'),
+            ('AMZN','Amazon','257.55','259.43','-0.724666'),
+            ('MSFT','Microsoft','457.89','476.88','-3.982134'),
+        ]:
+            row = dict(ticker=symbol,name=name,currency='USD')
+            identity = dict(self.yahoo,symbol=symbol,longName=name,regularMarketPrice=Decimal(price),
+                regularMarketPreviousClose=Decimal(prev),regularMarketTime=int(m.timestamp(ts).timestamp()),
+                _retrieved_at=now.isoformat())
+            quote = dict(self.google,id=symbol+':NASDAQ',name=name,price=Decimal(price),
+                previousClose=Decimal(price),reportedChangePercent=Decimal('0'),
+                timestamp=ts,retrieved_at=now.isoformat())
+            out = m.google_equity_reference(row,row,symbol,quote,identity,now)
+            self.assertEqual(out['changePercent'],Decimal(expected))
+            self.assertEqual(out['marketCap'],quote['marketCap'])
+            identity['regularMarketPreviousClose'] = Decimal(price)
+            flat = m.google_equity_reference(row,row,symbol,quote,identity,now)
+            self.assertEqual(flat['changePercent'],Decimal('0'))
+            self.assertEqual(flat['field_metadata']['changePercent']['source'],'Google Finance')
+
     def test_final_google_reference_does_not_restore_a_reset_zero_header(self):
         quote = dict(self.google, reportedChangePercent=Decimal('0'))
         out = m.google_equity_reference(self.row, self.row, 'ADBE', quote, self.yahoo, self.now)
