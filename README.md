@@ -64,6 +64,17 @@ substituted. A genuinely old source quote remains stale.
 
 ## Current stock reference: Google Finance
 
+Anthropic is tracked as ANT on Nasdaq in the United States tab. The configured
+addition is seeded idempotently before normal source validation; no cap or daily
+change is assumed before a valid source observation arrives.
+
+For a US pre-market quote only, a reset Google zero header can use Yahoo's
+regular-session previous close when symbol, issuer, listing, USD currency,
+closing price and exact quote timestamp all match and the Yahoo check is current.
+These fields explicitly identify Yahoo as their source. The exception preserves
+Google's market cap and regular-session timestamp and never uses pre-market
+percentage changes. Genuine zero and nonzero Google changes are unchanged.
+
 The displayed market cap and daily gain/loss for all US, Asia and India stocks
 use the matching Google Finance listing. Its regular-session header percentage
 is preferred to recalculation from rounded prices; extended-hours changes are
