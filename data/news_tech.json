@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:50:30.002917+00:00",
+  "updated": "2026-12-10T17:55:31.727513+00:00",
   "items": [
     {
       "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
@@ -36,23 +36,6 @@
       "story_fingerprint": "feefa57fd30d8272d0d11bf4"
     },
     {
-      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads",
-      "source": "TechCrunch",
-      "published": "2026-12-10T17:00:00+00:00",
-      "retrieved_at": "2026-12-10T17:50:27.024123+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "99449f3aff519db8aab76c47"
-    },
-    {
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
       "source": "Google AI",
@@ -85,6 +68,23 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "1f92d790a8690bbec3293f49"
+    },
+    {
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads",
+      "source": "TechCrunch",
+      "published": "2026-12-10T17:00:00+00:00",
+      "retrieved_at": "2026-12-10T17:50:27.024123+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "99449f3aff519db8aab76c47"
     },
     {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T17:50:26.256732+00:00",
+    "checked_at": "2026-12-10T17:55:26.077330+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
