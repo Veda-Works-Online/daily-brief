@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T21:10:57.850352+00:00",
+  "updated": "2026-12-10T21:15:59.311122+00:00",
   "items": [
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T21:14:59+00:00",
+      "retrieved_at": "2026-12-10T21:15:51.844466+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0de8f6901b04ea90054ea3d7"
+    },
     {
       "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
       "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "707fbea11d438fc600adc90a"
-    },
-    {
-      "title": "AI data startup Eon raises $250M at $7B valuation",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
-      "source": "TechCrunch",
-      "published": "2026-12-01T19:38:52+00:00",
-      "retrieved_at": "2026-12-01T19:43:14.229621+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "febb5412a6b1d4e24aa1cd15"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T21:10:49.840631+00:00",
+    "checked_at": "2026-12-10T21:15:51.224074+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
