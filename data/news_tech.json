@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:29:30.024824+00:00",
+  "updated": "2026-12-10T13:34:34.721803+00:00",
   "items": [
     {
       "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
@@ -119,6 +119,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e88c931396f6ac901127a13e"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "published": "2026-12-10T00:00:00+00:00",
+      "retrieved_at": "2026-12-10T13:34:27.624508+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "76aa4a20c2058c74d7dc3209"
     },
     {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6a75fdffa030f2301267d2db"
-    },
-    {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
-      "source": "Ars Technica",
-      "published": "2026-11-30T17:22:08+00:00",
-      "retrieved_at": "2026-11-30T17:23:58.963919+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "588766b29a329ece5335b119"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T13:29:22.628381+00:00",
+    "checked_at": "2026-12-10T13:34:27.332008+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
