@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T20:00:17.146011+00:00",
+  "updated": "2026-12-10T20:05:20.660559+00:00",
   "items": [
+    {
+      "title": "Is Nvidia Too Big to Fail?",
+      "url": "https://wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail",
+      "source": "Wired",
+      "published": "2026-12-10T19:58:19+00:00",
+      "retrieved_at": "2026-12-10T20:05:15.500725+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "cde07dedec2152adb2abec0f"
+    },
     {
       "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
       "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "770ab6ac0e936636063fe6c3"
-    },
-    {
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T17:15:52+00:00",
-      "retrieved_at": "2026-12-01T17:18:17.280750+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "78a6dab5022281416c72ad8d"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T20:00:13.239743+00:00",
+    "checked_at": "2026-12-10T20:05:14.595073+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
