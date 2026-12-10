@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:30:20.869960+00:00",
+  "updated": "2026-12-10T16:35:26.617477+00:00",
   "items": [
     {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
@@ -325,23 +325,6 @@
       "story_fingerprint": "e88c931396f6ac901127a13e"
     },
     {
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face",
-      "published": "2026-12-10T00:00:00+00:00",
-      "retrieved_at": "2026-12-10T16:30:17.322654+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "406efc26b886e2116bd00db3"
-    },
-    {
       "title": "Phonon TTS now speaks 15 languages",
       "url": "https://huggingface.co/blog/phonon-15-languages",
       "source": "Hugging Face",
@@ -357,6 +340,23 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "ef0b8dd6521da7f87c5124e3"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "published": "2026-12-10T00:00:00+00:00",
+      "retrieved_at": "2026-12-10T16:30:17.322654+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "406efc26b886e2116bd00db3"
     },
     {
       "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T16:30:16.846265+00:00",
+    "checked_at": "2026-12-10T16:35:22.734064+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
