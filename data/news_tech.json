@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T22:25:48.823362+00:00",
+  "updated": "2026-12-10T22:30:48.857815+00:00",
   "items": [
+    {
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+      "source": "TechCrunch",
+      "published": "2026-12-10T22:26:15+00:00",
+      "retrieved_at": "2026-12-10T22:30:44.249031+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6a44f0ab0583a072ce47118f"
+    },
     {
       "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
       "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "29013d463b01f31725bc1fe3"
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T21:21:29+00:00",
-      "retrieved_at": "2026-12-01T21:23:54.509940+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "bf85e2199da10ac65b4d63c2"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T22:25:44.180371+00:00",
+    "checked_at": "2026-12-10T22:30:42.947473+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
