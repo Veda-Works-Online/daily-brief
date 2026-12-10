@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-10T12:59:27.804439+00:00",
+  "updated": "2026-12-10T13:04:30.120979+00:00",
   "items": [
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T13:00:00+00:00",
+      "retrieved_at": "2026-12-10T13:04:22.886060+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "af1e91d323a215c15f50f2f4"
+    },
+    {
+      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric",
+      "source": "TechCrunch",
+      "published": "2026-12-10T13:00:00+00:00",
+      "retrieved_at": "2026-12-10T13:04:23.438520+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "752ee910d46853a0eb266ef1"
+    },
     {
       "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
       "url": "https://wired.com/gallery/gifts-for-gym-bros-2026",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "588766b29a329ece5335b119"
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "source": "Google AI",
-      "published": "2026-11-30T17:00:00+00:00",
-      "retrieved_at": "2026-11-30T20:24:40.209857+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "94ae4c6d5a139e54c1ebad39"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
-      "source": "TechCrunch AI",
-      "published": "2026-11-30T17:00:00+00:00",
-      "retrieved_at": "2026-11-30T17:03:54.818324+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "52a43921b5201be81ac9f5d2"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T12:59:24.437729+00:00",
+    "checked_at": "2026-12-10T13:04:22.708622+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
