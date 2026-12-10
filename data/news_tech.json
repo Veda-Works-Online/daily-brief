@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T19:15:22.802307+00:00",
+  "updated": "2026-12-10T19:20:20.965386+00:00",
   "items": [
+    {
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages",
+      "source": "TechCrunch",
+      "published": "2026-12-10T19:18:10+00:00",
+      "retrieved_at": "2026-12-10T19:20:14.286384+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "1f758aac114b1207a9dbc07b"
+    },
     {
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2dbda3a46ab6973ed54276a2"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "source": "Google DeepMind",
-      "published": "2026-12-01T17:01:46+00:00",
-      "retrieved_at": "2026-12-01T17:03:23.750368+00:00",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://deepmind.google/blog/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "163b5d353f4f931613d2aa7a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T19:15:15.705987+00:00",
+    "checked_at": "2026-12-10T19:20:13.189174+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
