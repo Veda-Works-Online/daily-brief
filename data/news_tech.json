@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:25:26.493084+00:00",
+  "updated": "2026-12-10T19:30:24.505940+00:00",
   "items": [
     {
       "title": "Allstate’s website is down again, while agents complain of continued outages",
@@ -325,23 +325,6 @@
       "story_fingerprint": "8845f4b2e96f19bf52ca78f3"
     },
     {
-      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai",
-      "source": "TechCrunch",
-      "published": "2026-12-10T14:00:00+00:00",
-      "retrieved_at": "2026-12-10T19:25:22.302634+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "83d27fc9dcebfd5788d05e2a"
-    },
-    {
       "title": "Honoring human rights defenders",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI",
@@ -357,6 +340,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "21a9bae393f77a3ba6482750"
+    },
+    {
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai",
+      "source": "TechCrunch",
+      "published": "2026-12-10T14:00:00+00:00",
+      "retrieved_at": "2026-12-10T19:25:22.302634+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "83d27fc9dcebfd5788d05e2a"
     },
     {
       "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T19:25:21.547649+00:00",
+    "checked_at": "2026-12-10T19:30:16.746192+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
