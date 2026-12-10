@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:51:04.213263+00:00",
+  "updated": "2026-12-10T20:56:07.587496+00:00",
   "items": [
     {
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
@@ -478,6 +478,23 @@
       "story_fingerprint": "752ee910d46853a0eb266ef1"
     },
     {
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "published": "2026-12-10T12:00:00+00:00",
+      "retrieved_at": "2026-12-10T20:56:04.020532+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "f44a4d74a472a0f6b102df0c"
+    },
+    {
       "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
       "url": "https://wired.com/gallery/gifts-for-gym-bros-2026",
       "source": "Wired",
@@ -510,6 +527,23 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "1ed7b465868cf022074230b9"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "published": "2026-12-10T08:00:00+00:00",
+      "retrieved_at": "2026-12-10T20:56:04.020545+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e8038db186389fb8aaa53ff5"
     },
     {
       "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6dbf69e1ad3f68189cc93a4a"
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T18:59:25+00:00",
-      "retrieved_at": "2026-12-01T19:03:14.829915+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "eb48eb98725ca908b905edec"
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T17:45:00+00:00",
-      "retrieved_at": "2026-12-01T17:48:18.394117+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "46badb7bbe3006f77f144595"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T20:50:59.542108+00:00",
+    "checked_at": "2026-12-10T20:56:02.926167+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
