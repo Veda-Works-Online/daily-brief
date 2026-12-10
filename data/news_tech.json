@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T18:35:22.031906+00:00",
+  "updated": "2026-12-10T18:40:18.101352+00:00",
   "items": [
+    {
+      "title": "Why Open Models Matter, and When Should Teams Customize Them",
+      "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+      "source": "Hugging Face",
+      "published": "2026-12-10T18:37:56+00:00",
+      "retrieved_at": "2026-12-10T18:40:14.652636+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "7b3b83c8a87c9127a068e10c"
+    },
     {
       "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
       "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ea090d33a3b4fc9ee60f2f68"
-    },
-    {
-      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-      "url": "https://wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai",
-      "source": "Wired",
-      "published": "2026-12-01T16:08:37+00:00",
-      "retrieved_at": "2026-12-01T16:13:17.082482+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "00efc0ed60da7da6e275562d"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T18:35:18.206417+00:00",
+    "checked_at": "2026-12-10T18:40:14.203950+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
