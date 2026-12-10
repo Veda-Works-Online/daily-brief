@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T09:13:31.438975+00:00",
+  "updated": "2026-12-10T09:18:24.346119+00:00",
   "items": [
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "published": "2026-12-10T09:18:08+00:00",
+      "retrieved_at": "2026-12-10T09:18:20.470003+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "1ed7b465868cf022074230b9"
+    },
     {
       "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
       "url": "https://wired.com/story/black-forest-labs-acquires-mimic-robotics",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "bc7a17051553e392d9676173"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face",
-      "published": "2026-11-30T16:17:39+00:00",
-      "retrieved_at": "2026-11-30T16:18:51.495178+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "2caddce46f81f01df2dec473"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T09:13:22.595270+00:00",
+    "checked_at": "2026-12-10T09:18:19.904671+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
