@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T20:36:10.466468+00:00",
+  "updated": "2026-12-10T20:41:19.028484+00:00",
   "items": [
+    {
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "url": "https://wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
+      "source": "Wired",
+      "published": "2026-12-10T20:31:32+00:00",
+      "retrieved_at": "2026-12-10T20:41:15.631614+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "42ec0c451e4a53113017d5b8"
+    },
     {
       "title": "Is Nvidia Too Big to Fail?",
       "url": "https://wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "46badb7bbe3006f77f144595"
-    },
-    {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "url": "https://wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date",
-      "source": "Wired",
-      "published": "2026-12-01T17:35:16+00:00",
-      "retrieved_at": "2026-12-01T17:43:19.139845+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "770ab6ac0e936636063fe6c3"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T20:36:02.425424+00:00",
+    "checked_at": "2026-12-10T20:41:14.345623+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
