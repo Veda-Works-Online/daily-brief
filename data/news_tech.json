@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T16:00:31.749602+00:00",
+  "updated": "2026-12-10T16:05:26.352497+00:00",
   "items": [
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "source": "Google AI",
+      "published": "2026-12-10T16:00:00+00:00",
+      "retrieved_at": "2026-12-10T16:05:21.915446+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "A barn in a grass field",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "b84a7031aeeef8a9d90a5ec4"
+    },
     {
       "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
       "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "dcddecc50c071b754b712662"
-    },
-    {
-      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-      "url": "https://wired.com/story/blade-runner-2099-behind-the-scenes",
-      "source": "Wired",
-      "published": "2026-12-01T11:00:00+00:00",
-      "retrieved_at": "2026-12-01T11:07:18.015764+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "fb49ff2e30f189d7073768ca"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-10T16:00:24.377262+00:00",
+    "checked_at": "2026-12-10T16:05:21.524047+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
