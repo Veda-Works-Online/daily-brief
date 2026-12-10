@@ -1120,6 +1120,37 @@ def indian_cap_unavailable(row, previous, reason, now):
     return out
 
 
+def rolled_us_session_change(row, symbol, quote, identity, now):
+    """Recover a zeroed pre-market header only from the identical closing quote."""
+    try:
+        if (quote.get('currency') != 'USD' or quote.get('exchange') not in {'NASDAQ','NYSE','NYSEAMERICAN'}
+                or quote.get('reportedChangePercent') is None or decimal(quote['reportedChangePercent']) != 0
+                or decimal(quote['previousClose']) != decimal(quote['price'])
+                or identity.get('symbol') != symbol or identity.get('quoteType') != 'EQUITY'
+                or identity.get('marketState') not in {'PRE','PREPRE'}
+                or identity.get('currency') != 'USD'
+                or EXCHANGES.get(identity.get('exchange')) != quote['exchange']
+                or not issuer_matches(row['name'], identity.get('longName') or identity.get('shortName',''), symbol)
+                or not -120 <= (now-timestamp(identity['_retrieved_at'])).total_seconds() <= 300
+                or timestamp(identity['regularMarketTime']) != timestamp(quote['timestamp'])
+                or decimal(identity['regularMarketPrice']) != decimal(quote['price'])):
+            return None
+        ts = timestamp(quote['timestamp'])
+        if ts.astimezone(ZoneInfo('America/New_York')).date() >= now.astimezone(ZoneInfo('America/New_York')).date():
+            return None
+        prev = decimal(identity['regularMarketPreviousClose'])
+        price = decimal(identity['regularMarketPrice'])
+        if prev <= 0 or prev == price:
+            return None
+        with localcontext() as ctx:
+            ctx.prec = 34
+            change = price - prev
+            pct = (change / prev * 100).quantize(Decimal('0.000001'), rounding=ROUND_HALF_UP)
+        return dict(previousClose=prev, absoluteChange=change, changePercent=pct)
+    except (ValueError, KeyError, TypeError, OverflowError):
+        return None
+
+
 def google_equity_reference(row, previous, symbol, quote, identity, now):
     """Displayed stock fields use Google's quote, not a different provider total.
 
@@ -1156,6 +1187,17 @@ def google_equity_reference(row, previous, symbol, quote, identity, now):
                 currency=None, verification_sources=[],
                 calculation='Google Finance regular-session header daily change; not extended hours',
                 input_price=quote['price'], input_previous_close=quote.get('previousClose'))
+        recovered = rolled_us_session_change(row, symbol, quote, identity, now)
+        if recovered is not None:
+            for field, value in recovered.items():
+                out[field] = value
+                out['field_metadata'][field] = dict(
+                    validation_status=out['validation_status'], quality='INDICATIVE',
+                    source='Yahoo Finance', source_timestamp=quote['timestamp'],
+                    retrieved_at=identity['_retrieved_at'], decimal=format(value, 'f'),
+                    currency=None if field == 'changePercent' else 'USD', verification_sources=[],
+                    calculation='Matching regular-session quote; Yahoo previous close replaces a reset Google zero header',
+                    input_price=quote['price'], input_previous_close=recovered['previousClose'])
     except (ValueError, KeyError, TypeError, OverflowError) as exc:
         reason = str(exc) if isinstance(exc, ValueError) else 'GOOGLE_QUOTE_UNAVAILABLE'
         out = deepcopy(row)

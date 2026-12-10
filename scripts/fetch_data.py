@@ -37,7 +37,11 @@ def market_refresh_counts(payload):
 # STOCK UNIVERSE
 # ────────────────────────────────────────────────────────────────────
 
-US_STOCKS = [
+ADDITIONAL_US_STOCKS = [
+    ("ANT",     "Anthropic",           "AI / Claude"),
+]
+
+US_STOCKS = ADDITIONAL_US_STOCKS + [
     ("ADBE",    "Adobe Inc",           "Software / Creative Cloud / AI"),
     ("AMD",     "AMD (Advanced Micro Devices)", "Semiconductors / AI Chips", None, "Advanced Micro Devices"),
     ("GOOGL",   "Alphabet Inc.",       "Earnings / AI growth"),
@@ -522,6 +526,18 @@ def fetch_x_posts(queries: list[str], section: str, topic_re: re.Pattern,
 def fetch_all_stocks():
     payload = read_json(DATA / "stocks.json")
     # Add missing listings to the latest snapshot before the normal source checks.
+    us = payload['regions'].setdefault('us', [])
+    us_symbols = {row.get('source_symbol') or row['ticker'] for row in us}
+    for symbol, name, sector in ADDITIONAL_US_STOCKS:
+        if symbol in us_symbols:
+            continue
+        row = dict(ticker=symbol, source_symbol=symbol, name=name, sector=sector,
+            currency='USD', quote_currency='USD', instrument_type='EQUITY',
+            exchange='NMS', market_timezone='America/New_York',
+            indexValue=None, marketCap=None, changePercent=None, source_timestamp=None,
+            validation_status='DATA_UNAVAILABLE', validationStatus='DATA_UNAVAILABLE')
+        us.append(row)
+        us_symbols.add(symbol)
     india = payload['regions']['india']
     # Replace the unresolved BSE provider code with the current NSE listing.
     for row in india:
