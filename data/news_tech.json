@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11T06:11:20.734090+00:00",
+  "updated": "2026-12-11T06:16:28.061468+00:00",
   "items": [
+    {
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
+      "source": "TechCrunch",
+      "published": "2026-12-11T06:13:00+00:00",
+      "retrieved_at": "2026-12-11T06:16:24.570980+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ff6a210e8a6b0bedd5563fc8"
+    },
     {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "044053a5fbaea2c2a70158d7"
-    },
-    {
-      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
-      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight",
-      "source": "Ars Technica",
-      "published": "2026-12-01T22:51:08+00:00",
-      "retrieved_at": "2026-12-02T13:31:17.887585+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "The FAA head flagged a tech issue without committing to a better process.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "953508137d22a788e16b2451"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T06:11:17.323692+00:00",
+    "checked_at": "2026-12-11T06:16:23.578730+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
