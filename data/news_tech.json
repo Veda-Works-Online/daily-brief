@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11T15:58:52.404966+00:00",
+  "updated": "2026-12-11T16:03:53.205703+00:00",
   "items": [
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T15:59:27+00:00",
+      "retrieved_at": "2026-12-11T16:03:44.639237+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4379ff80dded223cbcaab217"
+    },
     {
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "fcaacf93eb4af7145435bb25"
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "retrieved_at": "2026-12-03T01:32:56.192323+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "a5bd47e50e65d8e77aa6adbd"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T15:58:43.835713+00:00",
+    "checked_at": "2026-12-11T16:03:43.949272+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
