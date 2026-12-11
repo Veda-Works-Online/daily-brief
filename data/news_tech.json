@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11T14:58:55.484906+00:00",
+  "updated": "2026-12-11T15:03:57.015020+00:00",
   "items": [
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source": "Google DeepMind",
+      "published": "2026-12-11T14:59:34+00:00",
+      "retrieved_at": "2026-12-11T15:03:49.784140+00:00",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://deepmind.google/blog/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "5fc25a5db10640c8aee8265c"
+    },
     {
       "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
       "url": "https://wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "a5bd47e50e65d8e77aa6adbd"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "retrieved_at": "2026-12-02T15:01:28.235232+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T14:58:49.875811+00:00",
+    "checked_at": "2026-12-11T15:03:48.505820+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
