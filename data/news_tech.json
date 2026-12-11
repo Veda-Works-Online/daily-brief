@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:08:40.838503+00:00",
+  "updated": "2026-12-11T13:13:46.616984+00:00",
   "items": [
     {
       "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
@@ -85,6 +85,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1c1999a8b56ac1fd83b1496e"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "published": "2026-12-11T00:00:00+00:00",
+      "retrieved_at": "2026-12-11T13:13:40.996176+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "51d76b61669bf52567dcea5f"
     },
     {
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "74adb1cb24d346d3db1e2cb2"
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T23:45:58+00:00",
-      "retrieved_at": "2026-12-02T00:43:48.139710+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "67d544d25d8b9e0e9ebbf179"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T13:08:35.112120+00:00",
+    "checked_at": "2026-12-11T13:13:39.816532+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
