@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:12:40.510896+00:00",
+  "updated": "2026-12-11T11:17:33.497925+00:00",
   "items": [
     {
       "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
@@ -85,6 +85,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1c1999a8b56ac1fd83b1496e"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "published": "2026-12-11T00:00:00+00:00",
+      "retrieved_at": "2026-12-11T11:17:30.511976+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "b5343282c162c6f3cbe8b1da"
     },
     {
       "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "67d544d25d8b9e0e9ebbf179"
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T23:25:16+00:00",
-      "retrieved_at": "2026-12-01T23:28:49.510235+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b4f0713388862dffa22b8571"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T11:12:36.872379+00:00",
+    "checked_at": "2026-12-11T11:17:29.874432+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
