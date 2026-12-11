@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11T18:39:56.992781+00:00",
+  "updated": "2026-12-11T18:44:56.498417+00:00",
   "items": [
+    {
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage",
+      "source": "Ars Technica",
+      "published": "2026-12-11T18:41:06+00:00",
+      "retrieved_at": "2026-12-11T18:44:51.348802+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "eacea02df3148f04fb6770f8"
+    },
     {
       "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
       "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a234893a9bf22e4eacd98f79"
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI",
-      "published": "2026-12-02T08:00:00+00:00",
-      "retrieved_at": "2026-12-05T19:39:30.427707+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "2f42552b23d0f5d5ea8e060a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T18:39:51.558634+00:00",
+    "checked_at": "2026-12-11T18:44:50.173711+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
