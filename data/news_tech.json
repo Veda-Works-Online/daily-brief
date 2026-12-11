@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11T07:37:28.313508+00:00",
+  "updated": "2026-12-11T07:42:24.465442+00:00",
   "items": [
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T07:41:20+00:00",
+      "retrieved_at": "2026-12-11T07:42:21.003193+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "253f14abd509312d41c315dc"
+    },
     {
       "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
       "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cfdf430b70cfcfba21c61b77"
-    },
-    {
-      "title": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
-      "url": "https://wired.com/gallery/best-samsung-phones",
-      "source": "Wired",
-      "published": "2026-12-01T23:00:00+00:00",
-      "retrieved_at": "2026-12-01T23:03:51.362274+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "From flagship and budget to flipping and folding, Samsung’s Galaxy range spans the breadth of the smartphone cosmos. WIRED’s here to help you choose.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "044053a5fbaea2c2a70158d7"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T07:37:24.677372+00:00",
+    "checked_at": "2026-12-11T07:42:20.822864+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
