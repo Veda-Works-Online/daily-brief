@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11T00:00:55.205452+00:00",
+  "updated": "2026-12-11T00:05:53.200743+00:00",
   "items": [
+    {
+      "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
+      "url": "https://wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
+      "source": "Wired",
+      "published": "2026-12-11T00:00:13+00:00",
+      "retrieved_at": "2026-12-11T00:05:48.203528+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "bdaeb57d8910ce236c9ff0fb"
+    },
     {
       "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
       "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "fd451457eee294f6c1cb30ef"
-    },
-    {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T21:31:12+00:00",
-      "retrieved_at": "2026-12-01T21:33:58.660397+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "29013d463b01f31725bc1fe3"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T00:00:47.018516+00:00",
+    "checked_at": "2026-12-11T00:05:46.985596+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
