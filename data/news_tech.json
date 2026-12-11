@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:34:52.008380+00:00",
+  "updated": "2026-12-11T17:39:54.999053+00:00",
   "items": [
     {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -153,6 +153,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1c1999a8b56ac1fd83b1496e"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "published": "2026-12-11T00:00:00+00:00",
+      "retrieved_at": "2026-12-11T17:39:46.803691+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "8227911cda48396001e5a7da"
     },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "7bd4cf81b6999dd2657c972e"
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "published": "2026-12-02T01:05:00+00:00",
-      "retrieved_at": "2026-12-02T21:53:06.596170+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "4be54a05ca64c2044035568c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-11T17:34:46.482519+00:00",
+    "checked_at": "2026-12-11T17:39:45.773211+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
