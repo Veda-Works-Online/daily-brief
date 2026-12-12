@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-12T18:18:45.234089+00:00",
+  "updated": "2026-12-12T18:38:45.091937+00:00",
   "items": [
+    {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://bbc.co.uk/news/articles/cwj0538ngd21o",
+      "source": "BBC World",
+      "published": "2026-12-12T18:35:31+00:00",
+      "retrieved_at": "2026-12-12T18:38:39.648243+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d28413e78587ba4d446a4f2c"
+    },
     {
       "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
       "url": "https://aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
@@ -336,22 +352,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f7829133a4b4804991eacce0"
-    },
-    {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "url": "https://bbc.co.uk/news/articles/cwj0538ngd21o",
-      "source": "BBC World",
-      "published": "2026-12-12T02:16:56+00:00",
-      "retrieved_at": "2026-12-12T03:16:19.886627+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d28413e78587ba4d446a4f2c"
     },
     {
       "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
