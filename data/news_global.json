@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:38:45.091937+00:00",
+  "updated": "2026-12-12T18:53:45.641926+00:00",
   "items": [
     {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -16,6 +16,22 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d28413e78587ba4d446a4f2c"
+    },
+    {
+      "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+      "url": "https://aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T18:28:55+00:00",
+      "retrieved_at": "2026-12-12T18:53:40.459271+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Israel's new leader Gadi Eisenkot announced the appointment as Israel looks to strengthen ties with its top ally.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ebf2c03c8b0824714b8bb743"
     },
     {
       "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
       "source_type": "PUBLISHER",
       "story_fingerprint": "33e198ee5c210e43f214f920"
-    },
-    {
-      "title": "Could China hold the key to ending the Russia-Ukraine war?",
-      "url": "https://aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T15:25:05+00:00",
-      "retrieved_at": "2026-12-08T15:52:02.998123+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Could China hold the key to ending the Russia-Ukraine war?",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a71e1543b05531784c4d2404"
     }
   ],
   "unverified_history": [
