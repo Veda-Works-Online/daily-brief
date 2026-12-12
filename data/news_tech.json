@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:35:22.317504+00:00",
+  "updated": "2026-12-12T01:40:42.114517+00:00",
   "items": [
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -648,23 +648,6 @@
       "story_fingerprint": "7d63c6ffd552b4892267510e"
     },
     {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-      "source": "Google AI",
-      "published": "2026-12-10T16:00:00+00:00",
-      "retrieved_at": "2026-12-10T16:05:21.915446+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "A barn in a grass field",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "b84a7031aeeef8a9d90a5ec4"
-    },
-    {
       "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
       "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
       "source": "TechCrunch AI",
@@ -680,6 +663,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1d17e77f3aeefe0934b2e0e3"
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "source": "Google AI",
+      "published": "2026-12-10T16:00:00+00:00",
+      "retrieved_at": "2026-12-10T16:05:21.915446+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "A barn in a grass field",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "b84a7031aeeef8a9d90a5ec4"
     },
     {
       "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-12T01:35:18.149083+00:00",
+    "checked_at": "2026-12-12T01:40:28.570317+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
