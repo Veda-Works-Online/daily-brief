@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-12T17:58:39.914534+00:00",
+  "updated": "2026-12-12T18:03:36.888769+00:00",
   "items": [
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "source": "TechCrunch AI",
+      "published": "2026-12-12T18:00:00+00:00",
+      "retrieved_at": "2026-12-12T18:03:32.362042+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "637a43cbd9391a2be37d0aa8"
+    },
     {
       "title": "OpenAI reportedly sees major revenue slowdown",
       "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c3ae020e0d596deb044981dd"
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face",
-      "published": "2026-12-02T15:59:23+00:00",
-      "retrieved_at": "2026-12-02T16:01:24.774197+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "7df807930c376e0c41f0a464"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-12T17:58:31.247574+00:00",
+    "checked_at": "2026-12-12T18:03:32.055715+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
