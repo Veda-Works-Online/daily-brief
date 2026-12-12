@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-12T17:22:35.712072+00:00",
+  "updated": "2026-12-12T17:28:36.441945+00:00",
   "items": [
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "source": "TechCrunch AI",
+      "published": "2026-12-12T17:27:55+00:00",
+      "retrieved_at": "2026-12-12T17:28:27.956963+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "52ec9a4da1b09f248bbd212a"
+    },
     {
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "url": "https://wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "7df807930c376e0c41f0a464"
-    },
-    {
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face",
-      "published": "2026-12-02T15:06:47+00:00",
-      "retrieved_at": "2026-12-02T15:11:28.386544+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "1d8b6bb244000bbfe45f96c4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-12T17:22:31.613860+00:00",
+    "checked_at": "2026-12-12T17:28:27.582434+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
