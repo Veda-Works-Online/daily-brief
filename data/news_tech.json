@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:41:19.248346+00:00",
+  "updated": "2026-12-13T08:46:20.537549+00:00",
   "items": [
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -6263,7 +6263,7 @@
         "licence": "apache-2.0",
         "published": "2026-11-30T10:42:06+00:00",
         "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
@@ -6272,7 +6272,7 @@
         "licence": "mit",
         "published": "2026-11-18T17:08:25+00:00",
         "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "microsoft/Aion-1.0-Instruct-2.3B",
@@ -6281,7 +6281,7 @@
         "licence": "mit",
         "published": "2026-11-18T17:05:50+00:00",
         "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/olmicro-2.7b-base",
@@ -6290,7 +6290,7 @@
         "licence": "apache-2.0",
         "published": "2026-11-15T23:18:57+00:00",
         "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/olmicro-1.4b-base",
@@ -6299,7 +6299,7 @@
         "licence": "apache-2.0",
         "published": "2026-11-15T23:17:17+00:00",
         "url": "https://huggingface.co/allenai/olmicro-1.4b-base",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/olmicro-810m-base",
@@ -6308,7 +6308,7 @@
         "licence": "apache-2.0",
         "published": "2026-11-15T23:17:08+00:00",
         "url": "https://huggingface.co/allenai/olmicro-810m-base",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/olmicro-450m-base",
@@ -6317,7 +6317,7 @@
         "licence": "apache-2.0",
         "published": "2026-11-15T23:16:55+00:00",
         "url": "https://huggingface.co/allenai/olmicro-450m-base",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/olmicro-275m-base",
@@ -6326,7 +6326,7 @@
         "licence": "apache-2.0",
         "published": "2026-11-15T23:16:37+00:00",
         "url": "https://huggingface.co/allenai/olmicro-275m-base",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "microsoft/Sentiment-Analysis-7B",
@@ -6335,7 +6335,7 @@
         "licence": "mit",
         "published": "2026-10-17T00:51:18+00:00",
         "url": "https://huggingface.co/microsoft/Sentiment-Analysis-7B",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "ibm-granite/granite-switch-4.1-8b",
@@ -6344,7 +6344,7 @@
         "licence": "apache-2.0",
         "published": "2026-10-14T21:38:09+00:00",
         "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "ibm-granite/granite-switch-4.1-30b",
@@ -6353,7 +6353,7 @@
         "licence": "apache-2.0",
         "published": "2026-10-14T21:23:12+00:00",
         "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "microsoft/UserRepGen-4B",
@@ -6362,7 +6362,7 @@
         "licence": "mit",
         "published": "2026-10-14T20:30:00+00:00",
         "url": "https://huggingface.co/microsoft/UserRepGen-4B",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "microsoft/UserLM-2.0",
@@ -6371,7 +6371,7 @@
         "licence": "mit",
         "published": "2026-10-01T17:14:05+00:00",
         "url": "https://huggingface.co/microsoft/UserLM-2.0",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "ibm-granite/granite-4.1-8b-llmon-preview",
@@ -6380,7 +6380,7 @@
         "licence": "apache-2.0",
         "published": "2026-10-01T14:00:06+00:00",
         "url": "https://huggingface.co/ibm-granite/granite-4.1-8b-llmon-preview",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "ibm-granite/granite-4.1-3b-llmon-preview",
@@ -6389,7 +6389,7 @@
         "licence": "apache-2.0",
         "published": "2026-10-01T13:59:05+00:00",
         "url": "https://huggingface.co/ibm-granite/granite-4.1-3b-llmon-preview",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/AstaBrief_8B_SFT",
@@ -6398,7 +6398,7 @@
         "licence": "apache-2.0",
         "published": "2026-09-10T23:36:30+00:00",
         "url": "https://huggingface.co/allenai/AstaBrief_8B_SFT",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/Bwen-8B",
@@ -6407,7 +6407,7 @@
         "licence": "apache-2.0",
         "published": "2026-08-26T13:21:04+00:00",
         "url": "https://huggingface.co/allenai/Bwen-8B",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/Bwen-8B-Stage1",
@@ -6416,7 +6416,7 @@
         "licence": "apache-2.0",
         "published": "2026-08-26T13:18:26+00:00",
         "url": "https://huggingface.co/allenai/Bwen-8B-Stage1",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/Bolmo-1B-Stage1",
@@ -6425,7 +6425,7 @@
         "licence": "apache-2.0",
         "published": "2026-08-26T13:16:56+00:00",
         "url": "https://huggingface.co/allenai/Bolmo-1B-Stage1",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       },
       {
         "id": "allenai/Bolmo-7B-Stage1",
@@ -6434,69 +6434,12 @@
         "licence": "apache-2.0",
         "published": "2026-08-26T13:12:59+00:00",
         "url": "https://huggingface.co/allenai/Bolmo-7B-Stage1",
-        "source_status": "STALE"
+        "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-13T08:41:13.073800+00:00",
-    "status": "STALE",
-    "errors": [
-      {
-        "publisher": "Qwen",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "deepseek-ai",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "mistralai",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "allenai",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "HuggingFaceTB",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "HuggingFaceH4",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "microsoft",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "moonshotai",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "ibm-granite",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "zai-org",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "MiniMaxAI",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "openai",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "nvidia",
-        "reason": "HTTPError"
-      },
-      {
-        "publisher": "tiiuae",
-        "reason": "HTTPError"
-      }
-    ],
+    "checked_at": "2026-12-13T08:46:15.124583+00:00",
+    "status": "CURRENT",
+    "errors": [],
     "publishers": [
       "Qwen",
       "deepseek-ai",
