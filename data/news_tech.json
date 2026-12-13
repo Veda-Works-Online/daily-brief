@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-13T14:56:59.378087+00:00",
+  "updated": "2026-12-13T15:02:10.537688+00:00",
   "items": [
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "source": "TechCrunch",
+      "published": "2026-12-13T15:00:00+00:00",
+      "retrieved_at": "2026-12-13T15:02:04.008839+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "356d2300024da48083ddb7f4"
+    },
     {
       "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
       "url": "https://wired.com/review/rocco-essential-fridge",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a27abf3adc48b13c3d0ac57f"
-    },
-    {
-      "title": "How new materials can beat copper for internal chip wiring",
-      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner",
-      "source": "Ars Technica",
-      "published": "2026-12-02T17:05:18+00:00",
-      "retrieved_at": "2026-12-02T17:27:15.404322+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "60d67e4db153eb71bd6df7a4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-13T14:56:51.823063+00:00",
+    "checked_at": "2026-12-13T15:02:03.038845+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
