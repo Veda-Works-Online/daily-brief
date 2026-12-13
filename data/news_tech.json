@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-13T12:06:13.973660+00:00",
+  "updated": "2026-12-13T12:11:19.973120+00:00",
   "items": [
+    {
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "url": "https://wired.com/review/rocco-essential-fridge",
+      "source": "Wired",
+      "published": "2026-12-13T12:04:00+00:00",
+      "retrieved_at": "2026-12-13T12:11:13.859455+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "45cc9ac0b1bf1af3854615fc"
+    },
     {
       "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
       "url": "https://wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "60d67e4db153eb71bd6df7a4"
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
-      "source": "TechCrunch",
-      "published": "2026-12-02T17:02:00+00:00",
-      "retrieved_at": "2026-12-02T17:07:25.788388+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "530010c18ad7911381a734a8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-13T12:06:09.890856+00:00",
+    "checked_at": "2026-12-13T12:11:12.727922+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
