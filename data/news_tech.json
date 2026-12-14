@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T19:53:58.422599+00:00",
+  "updated": "2026-12-14T19:59:06.707700+00:00",
   "items": [
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "published": "2026-12-14T20:00:00+00:00",
+      "retrieved_at": "2026-12-14T19:59:02.704806+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "8cb1ff84a61aaa1e0927a4b1"
+    },
     {
       "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
       "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f70471e380b4ff23d408b188"
-    },
-    {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
-      "source": "TechCrunch AI",
-      "published": "2026-12-03T15:17:42+00:00",
-      "retrieved_at": "2026-12-03T15:21:24.046735+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9c6691766740a9b950189fd8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T19:53:50.230426+00:00",
+    "checked_at": "2026-12-14T19:59:01.557822+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
