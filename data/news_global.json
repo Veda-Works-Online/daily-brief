@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T16:19:57.289642+00:00",
+  "updated": "2026-12-14T16:29:48.266823+00:00",
   "items": [
+    {
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "url": "https://bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+      "source": "BBC World",
+      "published": "2026-12-14T16:23:19+00:00",
+      "retrieved_at": "2026-12-14T16:29:43.314801+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "75a3e74989023d1712576750"
+    },
     {
       "title": "Israel’s new prime minister announces October 7 investigation",
       "url": "https://aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation",
@@ -66,20 +82,20 @@
       "story_fingerprint": "b6a7544736bd982e6b14e98b"
     },
     {
-      "title": "LIVE: G20 summit kicks off in Florida with some missing leaders",
+      "title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
       "url": "https://aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit",
       "source": "Al Jazeera",
       "published": "2026-12-14T13:49:34+00:00",
-      "retrieved_at": "2026-12-14T16:19:52.405958+00:00",
+      "retrieved_at": "2026-12-14T16:29:43.440291+00:00",
       "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "The US president is hosting some of the world's most powerful leaders at his Florida golf resort.",
+      "summary": "The US president is preparing to welcome some of the world's most powerful leaders at his Florida golf resort.",
       "category": "global",
       "relevance": "global",
       "verification_status": "SOURCE_CONFIRMED",
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "5edc4c482b4722f06cd42779"
+      "story_fingerprint": "485c1e058f9c7fa3484a7912"
     },
     {
       "title": "Iran’s supreme leader rejects top clerical rank amid power consolidation",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a6561b4512b1ca9204d82e47"
-    },
-    {
-      "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
-      "url": "https://aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2",
-      "source": "Al Jazeera",
-      "published": "2026-12-09T21:00:51+00:00",
-      "retrieved_at": "2026-12-09T21:16:55.476801+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "US President Trump’s cyber director pick Kirsten Davies bought Oracle shares months before announcing a nearly $7bn deal",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d983475f626b692f8e4a6d6e"
     }
   ],
   "unverified_history": [
