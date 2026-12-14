@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:50:33.582001+00:00",
+  "updated": "2026-12-14T11:05:39.439866+00:00",
   "items": [
     {
       "title": "Why has Iran struck Kuwait’s airbase again?",
@@ -16,6 +16,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "90afed840938b50c468a190e"
+    },
+    {
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "url": "https://bbc.co.uk/news/articles/crvg2yvdxqx8o",
+      "source": "BBC World",
+      "published": "2026-12-14T10:00:36+00:00",
+      "retrieved_at": "2026-12-14T11:05:35.981955+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "dd030457c1dbbd00801aed5c"
     },
     {
       "title": "UK accuses Russia of cyberattack on energy sector this summer",
@@ -208,22 +224,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1f73b1b8916ced07b58620e2"
-    },
-    {
-      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-      "url": "https://bbc.co.uk/news/articles/crvg2yvdxqx8o",
-      "source": "BBC World",
-      "published": "2026-12-14T06:38:01+00:00",
-      "retrieved_at": "2026-12-14T08:39:43.856275+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "73d6730daa893af141e80a5b"
     },
     {
       "title": "Iran claims drone attack on Kuwaiti airbase",
