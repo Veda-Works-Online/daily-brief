@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-14T12:00:31.656625+00:00",
+  "updated": "2026-12-14T12:05:32.339276+00:00",
   "items": [
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
+      "source": "Ars Technica AI",
+      "published": "2026-12-14T12:00:59+00:00",
+      "retrieved_at": "2026-12-14T12:05:28.274360+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "da5c1f18dc55a442e13eb8ad"
+    },
+    {
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "url": "https://wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store",
+      "source": "Wired",
+      "published": "2026-12-14T12:00:00+00:00",
+      "retrieved_at": "2026-12-14T12:05:28.361735+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ab9c3727b68b1c31ac7fafff"
+    },
     {
       "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
       "url": "https://wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f645ba6e7c1338908b25a771"
-    },
-    {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-      "source": "TechCrunch AI",
-      "published": "2026-12-02T20:46:53+00:00",
-      "retrieved_at": "2026-12-03T00:08:08.797428+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "5176878ecd2d8e782b08d830"
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "published": "2026-12-02T20:00:00+00:00",
-      "retrieved_at": "2026-12-14T11:45:25.252327+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "08f4d4c1c61380f8d2ee1a44"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T12:00:25.371282+00:00",
+    "checked_at": "2026-12-14T12:05:27.278622+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
