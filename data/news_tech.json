@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T19:29:09.209187+00:00",
+  "updated": "2026-12-14T19:34:04.247665+00:00",
   "items": [
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T19:32:28+00:00",
+      "retrieved_at": "2026-12-14T19:33:57.831994+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "82c50d2ecc05f9cb2acfa956"
+    },
     {
       "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
       "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
@@ -393,11 +410,11 @@
       "story_fingerprint": "de4c5bea143d86e7690db755"
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title": "Google may have paused its work with data-labeling startup Mercor",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
       "source": "TechCrunch AI",
       "published": "2026-12-12T20:50:56+00:00",
-      "retrieved_at": "2026-12-12T20:53:22.596532+00:00",
+      "retrieved_at": "2026-12-14T19:33:57.832092+00:00",
       "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "isAI": true,
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "eabcb2c78500161fff4100ca"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "source": "Google AI",
-      "published": "2026-12-03T14:00:00+00:00",
-      "retrieved_at": "2026-12-03T19:02:03.458786+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "2eb0fdc2a08070fba2223832"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T19:29:00.233202+00:00",
+    "checked_at": "2026-12-14T19:33:57.178297+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
