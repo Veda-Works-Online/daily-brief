@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:44:45.872619+00:00",
+  "updated": "2026-12-14T06:49:39.994738+00:00",
   "items": [
     {
       "title": "Iran claims drone attack on Kuwaiti airbase",
@@ -16,6 +16,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a53962cba3883f22646cb509"
+    },
+    {
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "url": "https://bbc.co.uk/news/articles/c6p9d30727jro",
+      "source": "BBC World",
+      "published": "2026-12-14T05:33:36+00:00",
+      "retrieved_at": "2026-12-14T06:49:33.457468+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "68fc02613028b75690500c8f"
     },
     {
       "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
@@ -80,22 +96,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a3374f89be388c453b874444"
-    },
-    {
-      "title": "39 dead in earthquake in north-west China - state media",
-      "url": "https://bbc.co.uk/news/articles/c6p9d30727jro",
-      "source": "BBC World",
-      "published": "2026-12-14T02:39:43+00:00",
-      "retrieved_at": "2026-12-14T02:43:56.464810+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "334a271b7ca05666aad96bc6"
     },
     {
       "title": "Burnham will call out Putin if he joins G20 via video",
