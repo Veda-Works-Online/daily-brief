@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:39:44.302847+00:00",
+  "updated": "2026-12-14T22:44:35.923850+00:00",
   "items": [
     {
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -189,23 +189,6 @@
       "story_fingerprint": "4b398b9a050a13b3a90a9699"
     },
     {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T17:00:00+00:00",
-      "retrieved_at": "2026-12-14T17:04:26.530847+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ddd88f886e6740c0be23a6b3"
-    },
-    {
       "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
       "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
       "source": "TechCrunch",
@@ -221,6 +204,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "19b42499e20c8de4725e76e9"
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T17:00:00+00:00",
+      "retrieved_at": "2026-12-14T17:04:26.530847+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ddd88f886e6740c0be23a6b3"
     },
     {
       "title": "Vay is bringing its remotely driven cars to robotaxi country",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T22:39:41.114151+00:00",
+    "checked_at": "2026-12-14T22:44:32.706926+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
