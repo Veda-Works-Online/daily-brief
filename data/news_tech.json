@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T10:05:29.706966+00:00",
+  "updated": "2026-12-14T10:10:20.179581+00:00",
   "items": [
+    {
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "url": "https://wired.com/story/axon-taser-drone-face-recognition-investigation",
+      "source": "Wired",
+      "published": "2026-12-14T10:00:00+00:00",
+      "retrieved_at": "2026-12-14T10:10:13.595932+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "1b21b909da0bdbfa61569aa4"
+    },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "929a94a3528ba16db823db09"
-    },
-    {
-      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-      "url": "https://wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers",
-      "source": "Wired",
-      "published": "2026-12-02T19:33:33+00:00",
-      "retrieved_at": "2026-12-02T19:42:26.407789+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "491dfe512093618585fa614f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T10:05:22.041118+00:00",
+    "checked_at": "2026-12-14T10:10:12.430000+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
