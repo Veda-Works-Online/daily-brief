@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T19:44:07.365257+00:00",
+  "updated": "2026-12-14T19:48:52.398173+00:00",
   "items": [
+    {
+      "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage",
+      "source": "Ars Technica",
+      "published": "2026-12-14T19:47:27+00:00",
+      "retrieved_at": "2026-12-14T19:48:48.626329+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "aed4fa9749847ef019fced08"
+    },
     {
       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9c6691766740a9b950189fd8"
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
-      "source": "TechCrunch AI",
-      "published": "2026-12-03T14:20:33+00:00",
-      "retrieved_at": "2026-12-03T14:21:22.622392+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "df65daff62d98207f24b67ab"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T19:44:00.424479+00:00",
+    "checked_at": "2026-12-14T19:48:47.438372+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
