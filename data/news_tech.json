@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T21:49:46.087439+00:00",
+  "updated": "2026-12-14T21:54:43.738684+00:00",
   "items": [
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "published": "2026-12-14T21:49:44+00:00",
+      "retrieved_at": "2026-12-14T21:54:41.179341+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "19168c05fca0623d0af0333a"
+    },
     {
       "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
@@ -121,23 +138,6 @@
       "story_fingerprint": "ea41902fd4fcc852888b9990"
     },
     {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "published": "2026-12-14T18:00:00+00:00",
-      "retrieved_at": "2026-12-14T21:49:39.989378+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "b99fb9bf732cf91a63246345"
-    },
-    {
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "source": "OpenAI",
@@ -153,6 +153,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "0b9a3dc63143820b06e20ca2"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "published": "2026-12-14T18:00:00+00:00",
+      "retrieved_at": "2026-12-14T21:49:39.989378+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "b99fb9bf732cf91a63246345"
     },
     {
       "title": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "855a92a34c2e036097371622"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face",
-      "published": "2026-12-03T15:55:32+00:00",
-      "retrieved_at": "2026-12-03T15:56:21.315923+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "0979af21934e1cc71de95b71"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T21:49:39.182233+00:00",
+    "checked_at": "2026-12-14T21:54:40.603775+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
