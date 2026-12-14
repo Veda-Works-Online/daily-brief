@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T16:39:49.098013+00:00",
+  "updated": "2026-12-14T16:44:34.275403+00:00",
   "items": [
+    {
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country",
+      "source": "TechCrunch",
+      "published": "2026-12-14T16:42:43+00:00",
+      "retrieved_at": "2026-12-14T16:44:30.400146+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6cdda5c1d8ea89d4a6acf029"
+    },
     {
       "title": "A fresh wave of AI-led hacks hit dozens of U.S. government websites",
       "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "8ab1058277e372ef2ea2a2be"
-    },
-    {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "source": "TechCrunch AI",
-      "published": "2026-12-03T02:10:36+00:00",
-      "retrieved_at": "2026-12-03T02:13:02.649619+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b97a5180eeee97bd5aa36d6a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T16:39:43.900895+00:00",
+    "checked_at": "2026-12-14T16:44:29.284112+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
