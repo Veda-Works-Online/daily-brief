@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T20:39:10.438233+00:00",
+  "updated": "2026-12-14T20:44:03.333365+00:00",
   "items": [
+    {
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T20:41:52+00:00",
+      "retrieved_at": "2026-12-14T20:43:58.505328+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "43528b0bbf63b610b1d4f68b"
+    },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2b96721a47363570ab766b37"
-    },
-    {
-      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai",
-      "source": "TechCrunch",
-      "published": "2026-12-03T15:44:54+00:00",
-      "retrieved_at": "2026-12-03T18:12:06.425016+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f70471e380b4ff23d408b188"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T20:39:03.222954+00:00",
+    "checked_at": "2026-12-14T20:43:58.300805+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
