@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T11:05:33.289747+00:00",
+  "updated": "2026-12-14T11:10:34.910060+00:00",
   "items": [
+    {
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "url": "https://wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump",
+      "source": "Wired",
+      "published": "2026-12-14T11:00:00+00:00",
+      "retrieved_at": "2026-12-14T11:10:29.354898+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Here is your step-by-step guide to how they built China’s illicit chip pipeline and cashed in.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ba5a1f3feb2296c2c5d8d2e7"
+    },
     {
       "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
       "url": "https://wired.com/story/axon-taser-drone-face-recognition-investigation",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "08f4d4c1c61380f8d2ee1a44"
-    },
-    {
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "url": "https://wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
-      "source": "Wired",
-      "published": "2026-12-02T19:38:13+00:00",
-      "retrieved_at": "2026-12-02T19:47:21.430281+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "929a94a3528ba16db823db09"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T11:05:28.796668+00:00",
+    "checked_at": "2026-12-14T11:10:28.318468+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
