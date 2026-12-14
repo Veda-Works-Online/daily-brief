@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:14:19.829872+00:00",
+  "updated": "2026-12-14T18:19:22.317746+00:00",
   "items": [
     {
       "title": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -187,6 +187,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e38f2444300d814e7e5d93d0"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0cbc881ab02ad0887c44ad98"
-    },
-    {
-      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
-      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95",
-      "source": "TechCrunch",
-      "published": "2026-12-03T11:00:00+00:00",
-      "retrieved_at": "2026-12-03T11:05:07.618261+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "fe2bc73d0387b4cfc9ba3ed1"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T18:14:13.685061+00:00",
+    "checked_at": "2026-12-14T18:19:17.311616+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
