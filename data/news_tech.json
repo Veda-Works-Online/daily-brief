@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:24:40.064625+00:00",
+  "updated": "2026-12-14T22:29:35.507403+00:00",
   "items": [
     {
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -189,6 +189,23 @@
       "story_fingerprint": "4b398b9a050a13b3a90a9699"
     },
     {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "source": "TechCrunch",
+      "published": "2026-12-14T17:00:00+00:00",
+      "retrieved_at": "2026-12-14T22:29:33.299135+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "19b42499e20c8de4725e76e9"
+    },
+    {
       "title": "Google’s new Gemini agent takes on Muse and Instinct",
       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
       "source": "TechCrunch AI",
@@ -204,23 +221,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ddd88f886e6740c0be23a6b3"
-    },
-    {
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
-      "source": "TechCrunch",
-      "published": "2026-12-14T17:00:00+00:00",
-      "retrieved_at": "2026-12-14T17:04:27.277740+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving otherwise. The company […]",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "19b42499e20c8de4725e76e9"
     },
     {
       "title": "Vay is bringing its remotely driven cars to robotaxi country",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T22:24:33.043692+00:00",
+    "checked_at": "2026-12-14T22:29:32.405175+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
