@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T11:35:31.560374+00:00",
+  "updated": "2026-12-14T11:40:28.686564+00:00",
   "items": [
+    {
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you",
+      "source": "Wired",
+      "published": "2026-12-14T11:30:00+00:00",
+      "retrieved_at": "2026-12-14T11:40:25.147394+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d616a15dd9174bdb3c64f5a1"
+    },
     {
       "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
       "url": "https://wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "34c10bdb1cef657996f84b67"
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "published": "2026-12-02T20:00:00+00:00",
-      "retrieved_at": "2026-12-03T00:23:01.666366+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "08f4d4c1c61380f8d2ee1a44"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T11:35:27.141405+00:00",
+    "checked_at": "2026-12-14T11:40:24.079900+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
