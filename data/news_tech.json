@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T19:19:08.854340+00:00",
+  "updated": "2026-12-14T19:24:10.374061+00:00",
   "items": [
+    {
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "source": "TechCrunch",
+      "published": "2026-12-14T19:20:57+00:00",
+      "retrieved_at": "2026-12-14T19:24:06.408223+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "63e67939118645436858c700"
+    },
     {
       "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
       "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise",
@@ -17,6 +34,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ea41902fd4fcc852888b9990"
+    },
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "published": "2026-12-14T18:00:00+00:00",
+      "retrieved_at": "2026-12-14T19:24:06.360114+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "0b9a3dc63143820b06e20ca2"
     },
     {
       "title": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "2eb0fdc2a08070fba2223832"
-    },
-    {
-      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants",
-      "source": "Ars Technica",
-      "published": "2026-12-03T12:15:38+00:00",
-      "retrieved_at": "2026-12-03T12:25:05.099513+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "615f2dbbb16f55de9328c5aa"
-    },
-    {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "published": "2026-12-03T12:00:00+00:00",
-      "retrieved_at": "2026-12-03T18:17:05.912905+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "ea05d2dfbc7e439c858161cc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T19:19:02.652532+00:00",
+    "checked_at": "2026-12-14T19:24:05.265630+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
