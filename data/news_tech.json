@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:43:26.471499+00:00",
+  "updated": "2026-12-15T23:48:12.345447+00:00",
   "items": [
     {
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
@@ -6257,12 +6257,12 @@
   "open_llms": {
     "items": [
       {
-        "id": "nvidia/Qwen4-35B-NVFP4",
-        "name": "Qwen4-35B-NVFP4",
+        "id": "nvidia/Qwen4-35B-A3B-NVFP4",
+        "name": "Qwen4-35B-A3B-NVFP4",
         "publisher": "nvidia",
         "licence": "apache-2.0",
         "published": "2026-12-14T20:00:33+00:00",
-        "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4",
+        "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
         "source_status": "CURRENT"
       },
       {
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T23:43:17.368659+00:00",
+    "checked_at": "2026-12-15T23:48:03.805541+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
