@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T10:46:14.601858+00:00",
+  "updated": "2026-12-15T10:51:08.866489+00:00",
   "items": [
+    {
+      "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
+      "url": "https://wired.com/story/minimalist-tech-travel-kit-deals-december-2026",
+      "source": "Wired",
+      "published": "2026-12-15T10:45:00+00:00",
+      "retrieved_at": "2026-12-15T10:51:03.659142+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Three Anker chargers are all you need to power your gadgets.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "acb88ed1ab7958089eabd90b"
+    },
     {
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
       "url": "https://wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2d4f6f284e0d7aa154eeaf6d"
-    },
-    {
-      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
-      "url": "https://wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings",
-      "source": "Wired",
-      "published": "2026-12-03T19:07:46+00:00",
-      "retrieved_at": "2026-12-03T19:12:09.033156+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "382b2a4ed561f0b18e85fb03"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T10:46:06.506447+00:00",
+    "checked_at": "2026-12-15T10:51:02.439326+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
