@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T17:27:47.677583+00:00",
+  "updated": "2026-12-15T17:32:48.986823+00:00",
   "items": [
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "source": "Google AI",
+      "published": "2026-12-15T17:30:00+00:00",
+      "retrieved_at": "2026-12-15T17:32:45.425584+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "3cf4f816559df611fffdc930"
+    },
     {
       "title": "Tesla gets green light to sell its assisted driving software across the EU",
       "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu",
@@ -91,9 +108,9 @@
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
       "source": "TechCrunch AI",
       "published": "2026-12-15T15:11:14+00:00",
-      "retrieved_at": "2026-12-15T15:12:11.981613+00:00",
+      "retrieved_at": "2026-12-15T17:32:45.089692+00:00",
       "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -306,6 +323,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b9368cedfc6b66b096746e76"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
+      "published": "2026-12-15T00:00:00+00:00",
+      "retrieved_at": "2026-12-15T17:32:45.533963+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "d227d5a3f12eccf86fc653aa"
     },
     {
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "30cc1be64b7afb50fd90bd81"
-    },
-    {
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "url": "https://wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
-      "source": "Wired",
-      "published": "2026-12-04T11:00:00+00:00",
-      "retrieved_at": "2026-12-04T11:04:28.330771+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "dc30b18bd1ff3a3c95e032a2"
-    },
-    {
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "url": "https://wired.com/story/ai-generated-math-problems-humans-fix-it",
-      "source": "Wired",
-      "published": "2026-12-04T10:30:00+00:00",
-      "retrieved_at": "2026-12-04T10:34:32.396494+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "20e748393a127eaeb08aa72b"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T17:27:39.485113+00:00",
+    "checked_at": "2026-12-15T17:32:44.456947+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
