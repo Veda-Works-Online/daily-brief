@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:52:25.723815+00:00",
+  "updated": "2026-12-15T15:57:25.221167+00:00",
   "items": [
     {
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -238,6 +238,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b9368cedfc6b66b096746e76"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face",
+      "published": "2026-12-15T00:00:00+00:00",
+      "retrieved_at": "2026-12-15T15:57:20.497523+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "74de41a1aefe2b373bd01a55"
     },
     {
       "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "af0b78662cf2fe3e264c804f"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "published": "2026-12-04T00:00:00+00:00",
-      "retrieved_at": "2026-12-04T23:21:12.154261+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "b2d3231d0a28e6cb81af388f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T15:52:21.523136+00:00",
+    "checked_at": "2026-12-15T15:57:19.786752+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
