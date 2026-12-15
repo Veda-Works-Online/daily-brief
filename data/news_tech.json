@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T13:57:15.158901+00:00",
+  "updated": "2026-12-15T14:02:16.258506+00:00",
   "items": [
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+      "source": "TechCrunch",
+      "published": "2026-12-15T14:00:00+00:00",
+      "retrieved_at": "2026-12-15T14:02:13.308916+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e782e6696c1c1a4474d59869"
+    },
     {
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
       "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "70079347cf0d4acddd047779"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
-      "source": "TechCrunch AI",
-      "published": "2026-12-03T19:59:55+00:00",
-      "retrieved_at": "2026-12-03T20:02:01.861339+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "74f71310772130ca964c3620"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T13:57:07.200995+00:00",
+    "checked_at": "2026-12-15T14:02:12.143709+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
