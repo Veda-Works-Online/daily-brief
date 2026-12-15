@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T12:42:05.539057+00:00",
+  "updated": "2026-12-15T12:47:02.613906+00:00",
   "items": [
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T12:41:58+00:00",
+      "retrieved_at": "2026-12-15T12:46:55.826463+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "85e910d7392d0a7de1cced32"
+    },
     {
       "title": "Claude now lets you create widgets on iOS and Android",
       "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "74f71310772130ca964c3620"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
-      "source": "TechCrunch AI",
-      "published": "2026-12-03T19:52:11+00:00",
-      "retrieved_at": "2026-12-03T19:57:01.340477+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "99e68eb5cd02633723f0a4dc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T12:41:59.324583+00:00",
+    "checked_at": "2026-12-15T12:46:55.288509+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
