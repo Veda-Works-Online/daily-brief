@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T19:47:45.803442+00:00",
+  "updated": "2026-12-15T19:52:25.749499+00:00",
   "items": [
+    {
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T19:48:51+00:00",
+      "retrieved_at": "2026-12-15T19:52:20.909966+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "3f547cc1339275daf504718e"
+    },
     {
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "14b83179e0eebcd09b0f7756"
-    },
-    {
-      "title": "Chrome will stop trusting popular HTTPS certificates in March",
-      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march",
-      "source": "Ars Technica",
-      "published": "2026-12-04T20:09:20+00:00",
-      "retrieved_at": "2026-12-04T20:16:25.088832+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "732c39789da13212c5483da3"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T19:47:41.466902+00:00",
+    "checked_at": "2026-12-15T19:52:20.338009+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
