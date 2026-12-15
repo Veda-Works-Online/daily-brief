@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T20:47:29.064405+00:00",
+  "updated": "2026-12-15T20:52:41.447015+00:00",
   "items": [
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T20:49:47+00:00",
+      "retrieved_at": "2026-12-15T20:52:37.398865+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9e72a93c96f23e4be11d70b1"
+    },
     {
       "title": "Will a cuter robot get physical AI into homes faster?",
       "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e70fcaa781368f7e853a772b"
-    },
-    {
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
-      "source": "TechCrunch",
-      "published": "2026-12-04T20:51:06+00:00",
-      "retrieved_at": "2026-12-04T20:51:27.107862+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "038a6faacad1367f1ebdda38"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T20:47:23.729114+00:00",
+    "checked_at": "2026-12-15T20:52:36.780568+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
