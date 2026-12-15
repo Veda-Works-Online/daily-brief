@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:32:14.572547+00:00",
+  "updated": "2026-12-15T15:37:13.523814+00:00",
   "items": [
     {
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -6257,6 +6257,15 @@
   "open_llms": {
     "items": [
       {
+        "id": "nvidia/Qwen4-35B-NVFP4",
+        "name": "Qwen4-35B-NVFP4",
+        "publisher": "nvidia",
+        "licence": "apache-2.0",
+        "published": "2026-12-14T20:00:33+00:00",
+        "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4",
+        "source_status": "CURRENT"
+      },
+      {
         "id": "allenai/DR-Tulu2-4B",
         "name": "DR-Tulu2-4B",
         "publisher": "allenai",
@@ -6426,18 +6435,9 @@
         "published": "2026-08-26T13:16:56+00:00",
         "url": "https://huggingface.co/allenai/Bolmo-1B-Stage1",
         "source_status": "CURRENT"
-      },
-      {
-        "id": "allenai/Bolmo-7B-Stage1",
-        "name": "Bolmo-7B-Stage1",
-        "publisher": "allenai",
-        "licence": "apache-2.0",
-        "published": "2026-08-26T13:12:59+00:00",
-        "url": "https://huggingface.co/allenai/Bolmo-7B-Stage1",
-        "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T15:32:09.429569+00:00",
+    "checked_at": "2026-12-15T15:37:09.265247+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
