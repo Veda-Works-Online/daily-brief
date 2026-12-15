@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:47:31.403108+00:00",
+  "updated": "2026-12-15T21:52:35.949767+00:00",
   "items": [
     {
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
@@ -425,6 +425,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "08204b4378bdbc8d5fef11ed"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "source": "Google DeepMind",
+      "published": "2026-12-15T09:55:26+00:00",
+      "retrieved_at": "2026-12-15T21:52:30.503923+00:00",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://deepmind.google/blog/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "ada54234d46cbb35c876ddf8"
     },
     {
       "title": "How Meesho lets AI clear low-risk pull requests",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c5828f6778c4ce5c39625b35"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T22:07:35+00:00",
-      "retrieved_at": "2026-12-04T22:11:19.491911+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "96936fb26a84adc3b927bfe4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T21:47:26.968970+00:00",
+    "checked_at": "2026-12-15T21:52:29.357715+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
