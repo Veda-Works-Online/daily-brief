@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T11:56:11.730942+00:00",
+  "updated": "2026-12-15T12:02:03.769981+00:00",
   "items": [
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+      "source": "TechCrunch",
+      "published": "2026-12-15T12:00:00+00:00",
+      "retrieved_at": "2026-12-15T12:01:59.810956+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "cfd5b3bd2cc4b5b9ad765506"
+    },
     {
       "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
       "url": "https://wired.com/story/minimalist-tech-travel-kit-deals-december-2026",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "462c93fe76affbf2ef115acf"
-    },
-    {
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know",
-      "source": "Ars Technica",
-      "published": "2026-12-03T19:28:02+00:00",
-      "retrieved_at": "2026-12-03T19:31:56.760060+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "2d4f6f284e0d7aa154eeaf6d"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T11:56:03.671532+00:00",
+    "checked_at": "2026-12-15T12:01:58.583926+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
