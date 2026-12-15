@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T10:01:18.353990+00:00",
+  "updated": "2026-12-15T10:06:02.648850+00:00",
   "items": [
+    {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down",
+      "source": "Wired",
+      "published": "2026-12-15T10:00:00+00:00",
+      "retrieved_at": "2026-12-15T10:05:55.947061+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "08204b4378bdbc8d5fef11ed"
+    },
     {
       "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
       "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "382b2a4ed561f0b18e85fb03"
-    },
-    {
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
-      "source": "Ars Technica AI",
-      "published": "2026-12-03T18:39:06+00:00",
-      "retrieved_at": "2026-12-03T18:42:05.079308+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "671f1e64b87c7bcab9942d64"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T10:01:10.141482+00:00",
+    "checked_at": "2026-12-15T10:05:54.856019+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
