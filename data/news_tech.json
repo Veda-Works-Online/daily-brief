@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T12:21:59.591565+00:00",
+  "updated": "2026-12-15T12:27:00.296563+00:00",
   "items": [
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T12:24:20+00:00",
+      "retrieved_at": "2026-12-15T12:26:55.597841+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "84ee2ef1e27339bf13175c06"
+    },
     {
       "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "99e68eb5cd02633723f0a4dc"
-    },
-    {
-      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs",
-      "source": "Ars Technica",
-      "published": "2026-12-03T19:50:34+00:00",
-      "retrieved_at": "2026-12-03T19:51:57.651881+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "462c93fe76affbf2ef115acf"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T12:21:55.164916+00:00",
+    "checked_at": "2026-12-15T12:26:54.901320+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
