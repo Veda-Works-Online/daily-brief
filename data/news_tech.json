@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T23:48:12.345447+00:00",
+  "updated": "2026-12-15T23:53:31.582315+00:00",
   "items": [
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T23:48:41+00:00",
+      "retrieved_at": "2026-12-15T23:53:23.446857+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "a325593b340ff3ea897fa2e1"
+    },
     {
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "e4757fbc7d06060168621cca"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "source": "TechCrunch AI",
-      "published": "2026-12-05T01:29:08+00:00",
-      "retrieved_at": "2026-12-05T01:32:15.097140+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "87039e844b24ec920872937b"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T23:48:03.805541+00:00",
+    "checked_at": "2026-12-15T23:53:23.028996+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
