@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T14:57:20.643068+00:00",
+  "updated": "2026-12-15T15:02:15.265815+00:00",
   "items": [
+    {
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "source": "Google AI",
+      "published": "2026-12-15T15:00:00+00:00",
+      "retrieved_at": "2026-12-15T15:02:11.840605+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "983cf3609de680abb50f81df"
+    },
     {
       "title": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
@@ -2807,23 +2824,6 @@
       "story_fingerprint": "c905fe06df57fc31f8faa060"
     },
     {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "source": "Google AI",
-      "published": "2026-12-08T17:00:00+00:00",
-      "retrieved_at": "2026-12-08T17:06:44.941593+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "582a94f5f4bef1f357b7af52"
-    },
-    {
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
       "source": "Google AI",
@@ -2839,6 +2839,23 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "97c64570fd10128be5167d4b"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "source": "Google AI",
+      "published": "2026-12-08T17:00:00+00:00",
+      "retrieved_at": "2026-12-08T17:06:44.941593+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "582a94f5f4bef1f357b7af52"
     },
     {
       "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "30994d6e03258ed712cfc1b1"
-    },
-    {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
-      "source": "TechCrunch",
-      "published": "2026-12-03T22:10:01+00:00",
-      "retrieved_at": "2026-12-03T22:11:56.725084+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9e11f1c79588d4d8d8f69490"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T14:57:16.517772+00:00",
+    "checked_at": "2026-12-15T15:02:11.077957+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
