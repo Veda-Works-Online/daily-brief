@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T16:07:11.426243+00:00",
+  "updated": "2026-12-15T16:12:06.868586+00:00",
   "items": [
+    {
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
+      "source": "TechCrunch",
+      "published": "2026-12-15T16:07:47+00:00",
+      "retrieved_at": "2026-12-15T16:12:03.990754+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "7761c7427ac8f36ebf06c68b"
+    },
     {
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "dc335c1cfc563702c20286b3"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face",
-      "published": "2026-12-04T00:00:00+00:00",
-      "retrieved_at": "2026-12-04T02:12:49.753714+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "af0b78662cf2fe3e264c804f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T16:07:07.293204+00:00",
+    "checked_at": "2026-12-15T16:12:02.799510+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
