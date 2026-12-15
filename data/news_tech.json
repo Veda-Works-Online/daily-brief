@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:59:43.408897+00:00",
+  "updated": "2026-12-15T00:04:38.523557+00:00",
   "items": [
     {
       "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
@@ -391,6 +391,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "871685fd18750e507bc6b169"
     },
     {
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -3946,23 +3963,6 @@
       "story_fingerprint": "dc335c1cfc563702c20286b3"
     },
     {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "published": "2026-12-04T00:00:00+00:00",
-      "retrieved_at": "2026-12-04T23:21:12.154261+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "b2d3231d0a28e6cb81af388f"
-    },
-    {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
       "source": "Hugging Face",
@@ -3978,6 +3978,23 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "af0b78662cf2fe3e264c804f"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "published": "2026-12-04T00:00:00+00:00",
+      "retrieved_at": "2026-12-04T23:21:12.154261+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "b2d3231d0a28e6cb81af388f"
     },
     {
       "title": "Inference startup Baseten raises $3B at $30B valuation",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3d963b96a9e98564286c17f1"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
-      "source": "Google AI",
-      "published": "2026-12-03T17:00:00+00:00",
-      "retrieved_at": "2026-12-03T22:01:48.963162+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "52de6d251aa86b1232d76655"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-14T23:59:37.202249+00:00",
+    "checked_at": "2026-12-15T00:04:35.434138+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
