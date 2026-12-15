@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-15T19:02:30.812791+00:00",
+  "updated": "2026-12-15T19:07:34.442448+00:00",
   "items": [
     {
-      "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
-      "source": "Ars Technica",
+      "source": "Ars Technica AI",
       "published": "2026-12-15T18:49:20+00:00",
-      "retrieved_at": "2026-12-15T18:52:30.824827+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "retrieved_at": "2026-12-15T19:07:31.375492+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
       "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
       "verification_status": "SOURCE_CONFIRMED",
       "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "835711e130436d434ef763f0"
+      "story_fingerprint": "90f8dda40e622ca33a86606e"
     },
     {
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T19:02:26.432029+00:00",
+    "checked_at": "2026-12-15T19:07:30.142095+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
