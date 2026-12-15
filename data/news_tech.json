@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T16:47:13.910595+00:00",
+  "updated": "2026-12-15T16:52:06.922337+00:00",
   "items": [
+    {
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics",
+      "source": "TechCrunch",
+      "published": "2026-12-15T16:50:53+00:00",
+      "retrieved_at": "2026-12-15T16:52:04.045124+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "3fd07b93f5ff796b0411a72e"
+    },
     {
       "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
       "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e74fa5b1a775d855d6886fdc"
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T00:14:12+00:00",
-      "retrieved_at": "2026-12-04T00:17:45.466956+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "dc335c1cfc563702c20286b3"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-15T16:47:09.848231+00:00",
+    "checked_at": "2026-12-15T16:52:02.845010+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
