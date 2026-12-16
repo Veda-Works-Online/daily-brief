@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:00:53.833797+00:00",
+  "updated": "2026-12-16T17:05:54.623096+00:00",
   "items": [
     {
       "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
@@ -238,6 +238,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "deaed6ab20acafb57f05b580"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "published": "2026-12-16T00:00:00+00:00",
+      "retrieved_at": "2026-12-16T17:05:49.978761+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "2046d18e33d40a7e58797d05"
     },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -1243,6 +1260,23 @@
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
     },
     {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "15180ad038c44a3009c4cde0"
+    },
+    {
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
@@ -1275,23 +1309,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "e38f2444300d814e7e5d93d0"
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "15180ad038c44a3009c4cde0"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9ca5c2490df2d705129e231b"
-    },
-    {
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
-      "source": "TechCrunch AI",
-      "published": "2026-12-07T13:00:00+00:00",
-      "retrieved_at": "2026-12-07T18:52:56.295893+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "fd11a934c93cdbc6c6e99d46"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T17:00:49.368572+00:00",
+    "checked_at": "2026-12-16T17:05:49.099475+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
