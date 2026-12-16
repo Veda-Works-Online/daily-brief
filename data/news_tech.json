@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T11:29:46.806405+00:00",
+  "updated": "2026-12-16T11:34:51.154833+00:00",
   "items": [
+    {
+      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+      "url": "https://wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space",
+      "source": "Wired",
+      "published": "2026-12-16T11:30:00+00:00",
+      "retrieved_at": "2026-12-16T11:34:44.285866+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "889d8a8f2cfba0409026a7ca"
+    },
     {
       "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
       "url": "https://wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d9caca9050cce1dfb921d4c6"
-    },
-    {
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
-      "source": "TechCrunch",
-      "published": "2026-12-05T16:15:00+00:00",
-      "retrieved_at": "2026-12-05T16:19:33.386192+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4f2732043f432cc8c44ecc3d"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T11:29:41.978795+00:00",
+    "checked_at": "2026-12-16T11:34:42.781013+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
