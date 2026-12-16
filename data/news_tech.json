@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T14:40:59.725609+00:00",
+  "updated": "2026-12-16T14:46:04.236035+00:00",
   "items": [
+    {
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup",
+      "source": "Ars Technica",
+      "published": "2026-12-16T14:43:16+00:00",
+      "retrieved_at": "2026-12-16T14:45:58.793092+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "36a193b6689276986b1c145d"
+    },
     {
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "233997c3542912085dc6460b"
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-      "source": "TechCrunch AI",
-      "published": "2026-12-05T20:22:40+00:00",
-      "retrieved_at": "2026-12-05T20:25:27.928834+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8a34f6776c53a7bff1359d21"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T14:40:52.192603+00:00",
+    "checked_at": "2026-12-16T14:45:57.696674+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
