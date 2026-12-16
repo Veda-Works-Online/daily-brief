@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:14:53.466625+00:00",
+  "updated": "2026-12-16T10:20:09.428887+00:00",
   "items": [
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -17,6 +17,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "deaed6ab20acafb57f05b580"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "published": "2026-12-16T00:00:00+00:00",
+      "retrieved_at": "2026-12-16T10:20:02.280194+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "0903a9b30302b73917497346"
     },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -189,23 +206,6 @@
       "story_fingerprint": "069397d3d10212816c82b656"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "retrieved_at": "2026-12-15T18:22:24.904533+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
-    },
-    {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
@@ -221,6 +221,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "f4421bd97213443470c89203"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "retrieved_at": "2026-12-15T18:22:24.904533+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -988,13 +1005,13 @@
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
+      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1002,7 +1019,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "15180ad038c44a3009c4cde0"
+      "story_fingerprint": "871685fd18750e507bc6b169"
     },
     {
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -1022,13 +1039,13 @@
       "story_fingerprint": "e38f2444300d814e7e5d93d0"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
+      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1036,7 +1053,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "871685fd18750e507bc6b169"
+      "story_fingerprint": "15180ad038c44a3009c4cde0"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "949f6f5548ab45a0ee2f7158"
-    },
-    {
-      "title": "Somebody Made a Better Desktop App for Spotify",
-      "url": "https://wired.com/story/somebody-made-a-better-desktop-app-for-spotify",
-      "source": "Wired",
-      "published": "2026-12-05T10:00:00+00:00",
-      "retrieved_at": "2026-12-05T10:08:38.745290+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c7da0e14f66fc0d7be33a9d6"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T10:14:47.602899+00:00",
+    "checked_at": "2026-12-16T10:20:01.303164+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
