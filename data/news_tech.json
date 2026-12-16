@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T17:35:52.632335+00:00",
+  "updated": "2026-12-16T17:40:53.232177+00:00",
   "items": [
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T17:39:53+00:00",
+      "retrieved_at": "2026-12-16T17:40:45.325344+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "338764f70fbe3209a79fff0f"
+    },
     {
       "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
       "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f7c4bab84af13e9af9f16f35"
-    },
-    {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
-      "source": "TechCrunch AI",
-      "published": "2026-12-07T14:09:15+00:00",
-      "retrieved_at": "2026-12-07T14:12:21.290162+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8395edaa4a2f9cc9bb59716a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T17:35:45.427199+00:00",
+    "checked_at": "2026-12-16T17:40:44.869513+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
