@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-16T09:49:52.891144+00:00",
+  "updated": "2026-12-16T09:54:58.874633+00:00",
   "items": [
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://bbc.co.uk/news/articles/cqkgr5yeze9po",
+      "source": "BBC World",
+      "published": "2026-12-16T09:49:23+00:00",
+      "retrieved_at": "2026-12-16T09:54:55.159565+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0457fad7667a606148f3113c"
+    },
+    {
+      "title": "Why have sanctions failed to make Iran and Russia back down?",
+      "url": "https://aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T09:43:27+00:00",
+      "retrieved_at": "2026-12-16T09:54:55.167536+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "513c6a946862a5a32cc21879"
+    },
     {
       "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
       "url": "https://aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line",
@@ -162,20 +194,20 @@
       "story_fingerprint": "9554482bfa8c4703c9d5ff6c"
     },
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "url": "https://bbc.co.uk/news/articles/cqkgr5yeze9po",
+      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+      "url": "https://bbc.co.uk/news/videos/cmlyw0z38xzqo",
       "source": "BBC World",
-      "published": "2026-12-16T02:34:59+00:00",
-      "retrieved_at": "2026-12-16T03:44:06.388134+00:00",
+      "published": "2026-12-16T02:42:29+00:00",
+      "retrieved_at": "2026-12-16T09:54:55.159789+00:00",
       "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
       "category": "global",
       "relevance": "global",
       "verification_status": "SOURCE_CONFIRMED",
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "0457fad7667a606148f3113c"
+      "story_fingerprint": "eb30fbf0298e066940180770"
     },
     {
       "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
@@ -3968,38 +4000,6 @@
       "evidence_url": "https://thediplomat.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b0319b62ea96cd6a110c3dd5"
-    },
-    {
-      "title": "How strong is Hamas in Gaza after years of war?",
-      "url": "https://dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879",
-      "source": "DW",
-      "published": "2026-12-11T13:57:00+00:00",
-      "retrieved_at": "2026-12-11T14:13:57.223179+00:00",
-      "feed_url": "https://rss.dw.com/rdf/rss-en-world",
-      "summary": "More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "726ec6ebea950e22b3d0d6da"
-    },
-    {
-      "title": "Why Was Bougainville’s Bid for Independence Rejected by the PNG Parliament?",
-      "url": "https://thediplomat.com/2026/12/why-was-bougainvilles-bid-for-independence-rejected-by-the-png-parliament",
-      "source": "The Diplomat",
-      "published": "2026-12-11T13:33:00+00:00",
-      "retrieved_at": "2026-12-11T18:14:59.995481+00:00",
-      "feed_url": "https://thediplomat.com/feed/",
-      "summary": "Port Moresby is clearly reluctant to allow Bougainville independence, but isn’t keen on seeing a resumption of conflict over the matter either.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://thediplomat.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "19649f6645d7aab7bc5798ff"
     }
   ],
   "unverified_history": [
