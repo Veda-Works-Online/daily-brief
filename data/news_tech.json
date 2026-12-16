@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T15:55:58.714686+00:00",
+  "updated": "2026-12-16T16:01:05.460816+00:00",
   "items": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T16:00:35+00:00",
+      "retrieved_at": "2026-12-16T16:00:59.684201+00:00",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://deepmind.google/blog/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "24f621ae6c33f0a1c013ac24"
+    },
     {
       "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
       "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
@@ -159,9 +176,9 @@
       "url": "https://wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie",
       "source": "Wired",
       "published": "2026-12-16T11:00:00+00:00",
-      "retrieved_at": "2026-12-16T11:04:42.500123+00:00",
+      "retrieved_at": "2026-12-16T16:00:59.799775+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "f9d429b995431525af3f3632"
-    },
-    {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
-      "source": "TechCrunch AI",
-      "published": "2026-12-06T21:42:49+00:00",
-      "retrieved_at": "2026-12-06T21:44:34.221474+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "39db5b433d28693ab5a41116"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T15:55:52.108902+00:00",
+    "checked_at": "2026-12-16T16:00:58.655412+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
