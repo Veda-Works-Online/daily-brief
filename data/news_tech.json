@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:41:32.294646+00:00",
+  "updated": "2026-12-16T20:46:42.264420+00:00",
   "items": [
     {
       "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
@@ -17,6 +17,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1686f316abe0fd4cb4f4b4b5"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T20:40:00+00:00",
+      "retrieved_at": "2026-12-16T20:46:34.906490+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "67d544d25d8b9e0e9ebbf179"
     },
     {
       "title": "Muse arrives on Meta AI glasses in the US",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4816cf47de042ea8295388b5"
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "source": "Google AI",
-      "published": "2026-12-07T18:00:00+00:00",
-      "retrieved_at": "2026-12-07T19:47:47.128684+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Abstract intersecting boxes",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "a349fa6b7e113aa84314951c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T20:41:26.466528+00:00",
+    "checked_at": "2026-12-16T20:46:34.307495+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
