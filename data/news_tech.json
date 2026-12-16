@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T16:01:05.460816+00:00",
+  "updated": "2026-12-16T16:05:55.605187+00:00",
   "items": [
+    {
+      "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026",
+      "source": "TechCrunch",
+      "published": "2026-12-16T16:03:47+00:00",
+      "retrieved_at": "2026-12-16T16:05:51.195701+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "That can fund a lot of nuclear weapons.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "11b5854930e34d41ef4139ec"
+    },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
@@ -189,13 +206,13 @@
       "story_fingerprint": "d56e2776a219d8342c32ea7d"
     },
     {
-      "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
+      "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
       "url": "https://wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy",
       "source": "Wired",
       "published": "2026-12-16T10:30:00+00:00",
-      "retrieved_at": "2026-12-16T10:34:37.984829+00:00",
+      "retrieved_at": "2026-12-16T16:05:51.228367+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.",
+      "summary": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists' preferred presidential candidate.",
       "isAI": false,
       "category": "tech",
       "relevance": "tech",
@@ -203,7 +220,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "5467fab127400aac28ba5254"
+      "story_fingerprint": "b8f68e97d3fec5600402bf38"
     },
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "fd11a934c93cdbc6c6e99d46"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face",
-      "published": "2026-12-07T00:00:00+00:00",
-      "retrieved_at": "2026-12-07T15:42:21.749933+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "f9d429b995431525af3f3632"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T16:00:58.655412+00:00",
+    "checked_at": "2026-12-16T16:05:50.088390+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
