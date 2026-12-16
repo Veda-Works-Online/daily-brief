@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T19:11:50.643879+00:00",
+  "updated": "2026-12-16T19:16:47.899699+00:00",
   "items": [
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T19:13:34+00:00",
+      "retrieved_at": "2026-12-16T19:16:41.709295+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "19dabf9cb3bdb9e02f0cc4b2"
+    },
     {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
@@ -312,9 +329,9 @@
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
       "source": "TechCrunch AI",
       "published": "2026-12-16T03:42:00+00:00",
-      "retrieved_at": "2026-12-16T03:43:56.266305+00:00",
+      "retrieved_at": "2026-12-16T19:16:41.709410+00:00",
       "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Muse app will be available only on iOS in India at launch",
+      "summary": "The Muse app will be available only on iOS in India at launch.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "38fea7805048f0bee065fdde"
-    },
-    {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-      "source": "TechCrunch AI",
-      "published": "2026-12-07T15:47:33+00:00",
-      "retrieved_at": "2026-12-07T20:47:58.006009+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "38f08844c077aed9592ebd26"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T19:11:42.762327+00:00",
+    "checked_at": "2026-12-16T19:16:41.252588+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
