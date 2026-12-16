@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T17:55:57.659915+00:00",
+  "updated": "2026-12-16T18:00:58.607410+00:00",
   "items": [
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+      "source": "TechCrunch",
+      "published": "2026-12-16T18:00:00+00:00",
+      "retrieved_at": "2026-12-16T18:00:54.655604+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "50674b28bab771ae24a7ad0c"
+    },
     {
       "title": "Google will pay $1B FTC settlement, let kids opt out of AI in schools",
       "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3b77321ee5ef8123ebe23ecd"
-    },
-    {
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service",
-      "source": "Ars Technica AI",
-      "published": "2026-12-07T14:27:44+00:00",
-      "retrieved_at": "2026-12-07T14:42:17.871493+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f3d6b2bf74eef5ae06008ba4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T17:55:49.835415+00:00",
+    "checked_at": "2026-12-16T18:00:53.287234+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
