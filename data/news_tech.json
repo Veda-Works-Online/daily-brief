@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T10:59:50.212811+00:00",
+  "updated": "2026-12-16T11:04:49.110962+00:00",
   "items": [
+    {
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "url": "https://wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie",
+      "source": "Wired",
+      "published": "2026-12-16T11:00:00+00:00",
+      "retrieved_at": "2026-12-16T11:04:42.500123+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d56e2776a219d8342c32ea7d"
+    },
     {
       "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
       "url": "https://wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4f2732043f432cc8c44ecc3d"
-    },
-    {
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-      "source": "Wired",
-      "published": "2026-12-05T13:00:00+00:00",
-      "retrieved_at": "2026-12-05T13:08:39.142920+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7e1d980a90e3f28e88e2d11e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T10:59:43.293619+00:00",
+    "checked_at": "2026-12-16T11:04:40.893403+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
