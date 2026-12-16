@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T18:46:59.419339+00:00",
+  "updated": "2026-12-16T18:52:05.194250+00:00",
   "items": [
+    {
+      "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "source": "Ars Technica AI",
+      "published": "2026-12-16T18:47:34+00:00",
+      "retrieved_at": "2026-12-16T18:52:00.602006+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "1245f09a4ffbc7cce1590080"
+    },
     {
       "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
       "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "38f08844c077aed9592ebd26"
-    },
-    {
-      "title": "The New York Times is acquiring Letterboxd for $330M",
-      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m",
-      "source": "TechCrunch",
-      "published": "2026-12-07T14:35:25+00:00",
-      "retrieved_at": "2026-12-07T14:37:26.207801+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "3b77321ee5ef8123ebe23ecd"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T18:46:52.565646+00:00",
+    "checked_at": "2026-12-16T18:51:59.360766+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
