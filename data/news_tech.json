@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T20:01:42.505051+00:00",
+  "updated": "2026-12-16T20:06:41.956551+00:00",
   "items": [
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T20:03:38+00:00",
+      "retrieved_at": "2026-12-16T20:06:33.799049+00:00",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://deepmind.google/blog/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "f9053e03abff849916d208c9"
+    },
     {
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6834e3c93ce6908a914a20bc"
-    },
-    {
-      "title": "Reddit tightens teens’ access to chat, mature content, and more",
-      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content",
-      "source": "TechCrunch",
-      "published": "2026-12-07T17:00:00+00:00",
-      "retrieved_at": "2026-12-07T20:07:48.453998+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "38fea7805048f0bee065fdde"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T20:01:34.579689+00:00",
+    "checked_at": "2026-12-16T20:06:33.004638+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
