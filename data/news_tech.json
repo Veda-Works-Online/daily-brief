@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:05:54.623096+00:00",
+  "updated": "2026-12-16T17:11:00.932383+00:00",
   "items": [
     {
       "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
@@ -240,23 +240,6 @@
       "story_fingerprint": "deaed6ab20acafb57f05b580"
     },
     {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI",
-      "published": "2026-12-16T00:00:00+00:00",
-      "retrieved_at": "2026-12-16T17:05:49.978761+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "2046d18e33d40a7e58797d05"
-    },
-    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "source": "OpenAI",
@@ -272,6 +255,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "0903a9b30302b73917497346"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "published": "2026-12-16T00:00:00+00:00",
+      "retrieved_at": "2026-12-16T17:05:49.978761+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "2046d18e33d40a7e58797d05"
     },
     {
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T17:05:49.099475+00:00",
+    "checked_at": "2026-12-16T17:10:53.574234+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
