@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T17:50:58.071769+00:00",
+  "updated": "2026-12-16T17:55:57.659915+00:00",
   "items": [
+    {
+      "title": "Google will pay $1B FTC settlement, let kids opt out of AI in schools",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+      "source": "Ars Technica AI",
+      "published": "2026-12-16T17:49:10+00:00",
+      "retrieved_at": "2026-12-16T17:55:50.835084+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "80be1d132fe5397b2b2180a1"
+    },
     {
       "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
       "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f3d6b2bf74eef5ae06008ba4"
-    },
-    {
-      "title": "LG’s battery business resumes partial production after cyberattack",
-      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack",
-      "source": "TechCrunch",
-      "published": "2026-12-07T14:18:44+00:00",
-      "retrieved_at": "2026-12-07T14:22:21.007978+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f7c4bab84af13e9af9f16f35"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T17:50:53.031256+00:00",
+    "checked_at": "2026-12-16T17:55:49.835415+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
