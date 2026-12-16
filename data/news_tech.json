@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T15:31:08.220015+00:00",
+  "updated": "2026-12-16T15:36:02.977430+00:00",
   "items": [
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T15:34:04+00:00",
+      "retrieved_at": "2026-12-16T15:35:46.371895+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6369a188a9ea569599b2b050"
+    },
     {
       "title": "Orange Collective has a new playbook for AI-native venture capital",
       "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e555d3ebb164271f33af8ee0"
-    },
-    {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
-      "source": "Wired",
-      "published": "2026-12-06T12:00:00+00:00",
-      "retrieved_at": "2026-12-06T12:02:51.764032+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f9ab7629cd1537da9415e4ab"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T15:31:00.336983+00:00",
+    "checked_at": "2026-12-16T15:35:45.902299+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
