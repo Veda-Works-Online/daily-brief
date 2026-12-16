@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T02:28:22.244646+00:00",
+  "updated": "2026-12-16T02:43:20.928342+00:00",
   "items": [
+    {
+      "title": "Trump closes G20 summit by defending relationship with Putin",
+      "url": "https://bbc.co.uk/news/articles/cqkgr5yeze9po",
+      "source": "BBC World",
+      "published": "2026-12-16T02:34:59+00:00",
+      "retrieved_at": "2026-12-16T02:43:14.592889+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "390fa2136ea08ae4e3bd6661"
+    },
     {
       "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
       "url": "https://aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3bba61bee735d32a96a61f6c"
-    },
-    {
-      "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
-      "url": "https://aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T10:26:24+00:00",
-      "retrieved_at": "2026-12-11T11:43:38.027239+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Russia is trying to split Ukraine in two by striking key bridges that divide the country, says President Zelenskyy.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "02b45b92d58454ae66d79073"
     }
   ],
   "unverified_history": [
