@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T03:39:00.463506+00:00",
+  "updated": "2026-12-16T03:44:03.720911+00:00",
   "items": [
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T03:42:00+00:00",
+      "retrieved_at": "2026-12-16T03:43:56.266305+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "deaed6ab20acafb57f05b580"
+    },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c7da0e14f66fc0d7be33a9d6"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "published": "2026-12-05T09:00:00+00:00",
-      "retrieved_at": "2026-12-05T17:39:34.268633+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e4757fbc7d06060168621cca"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-16T03:38:52.537064+00:00",
+    "checked_at": "2026-12-16T03:43:55.986136+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
