@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:14:26.977733+00:00",
+  "updated": "2026-12-17T09:19:21.721625+00:00",
   "items": [
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
@@ -51,6 +51,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5bab85652125756d2f5bf043"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "published": "2026-12-17T00:00:00+00:00",
+      "retrieved_at": "2026-12-17T09:19:18.627145+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "bf7d916f9698e236bac1a2b1"
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -750,23 +767,6 @@
       "story_fingerprint": "069397d3d10212816c82b656"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "retrieved_at": "2026-12-15T18:22:24.904558+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "f4421bd97213443470c89203"
-    },
-    {
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI",
@@ -782,6 +782,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "retrieved_at": "2026-12-15T18:22:24.904558+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "f4421bd97213443470c89203"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -1549,13 +1566,13 @@
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
+      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1563,7 +1580,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "15180ad038c44a3009c4cde0"
+      "story_fingerprint": "e38f2444300d814e7e5d93d0"
     },
     {
       "title": "How teams across MIXI build software with Codex",
@@ -1583,13 +1600,13 @@
       "story_fingerprint": "871685fd18750e507bc6b169"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
+      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1597,7 +1614,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "e38f2444300d814e7e5d93d0"
+      "story_fingerprint": "15180ad038c44a3009c4cde0"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "5f74b2d088a1a8280356f5bc"
-    },
-    {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
-      "source": "TechCrunch AI",
-      "published": "2026-12-07T23:21:34+00:00",
-      "retrieved_at": "2026-12-07T23:23:49.496228+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b91fcd48fc4ffe5c0e2371db"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T09:14:22.777299+00:00",
+    "checked_at": "2026-12-17T09:19:17.810872+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
