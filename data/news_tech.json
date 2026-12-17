@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T19:00:07.692129+00:00",
+  "updated": "2026-12-17T19:05:03.029842+00:00",
   "items": [
+    {
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+      "source": "TechCrunch",
+      "published": "2026-12-17T19:01:29+00:00",
+      "retrieved_at": "2026-12-17T19:04:59.088652+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "1b27945a72512f76602fa2ae"
+    },
     {
       "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "05b780fa1a3d8714e0894ed9"
-    },
-    {
-      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
-      "source": "TechCrunch",
-      "published": "2026-12-08T18:00:00+00:00",
-      "retrieved_at": "2026-12-08T18:01:38.414282+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d0dc29db63d2de87be8e188a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T18:59:57.625614+00:00",
+    "checked_at": "2026-12-17T19:04:57.884257+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
