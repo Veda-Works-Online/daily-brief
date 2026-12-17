@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T17:40:02.829459+00:00",
+  "updated": "2026-12-17T17:45:02.801218+00:00",
   "items": [
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T17:42:57+00:00",
+      "retrieved_at": "2026-12-17T17:44:58.152054+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0485d44adc88e6309b54dd21"
+    },
     {
       "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
       "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f909c552c8ec280247406232"
-    },
-    {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T16:00:00+00:00",
-      "retrieved_at": "2026-12-08T20:37:50.353264+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8183c665817dbefc39f29f48"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T17:39:57.910602+00:00",
+    "checked_at": "2026-12-17T17:44:57.827127+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
