@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T21:21:20.808514+00:00",
+  "updated": "2026-12-17T21:26:22.770560+00:00",
   "items": [
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+      "source": "Wired",
+      "published": "2026-12-17T21:19:42+00:00",
+      "retrieved_at": "2026-12-17T21:26:16.726782+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "90daccb50ea0194bae0fb9b1"
+    },
     {
       "title": "Mercor acknowledges customers paused projects after security incident",
       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "bbbe22dc1f553fde00d80c78"
-    },
-    {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face",
-      "published": "2026-12-08T20:06:21+00:00",
-      "retrieved_at": "2026-12-08T20:07:44.653852+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "578672c71109aa424313b70e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T21:21:15.516215+00:00",
+    "checked_at": "2026-12-17T21:26:15.250782+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
