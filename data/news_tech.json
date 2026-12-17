@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:25:13.718842+00:00",
+  "updated": "2026-12-17T16:30:13.115668+00:00",
   "items": [
     {
       "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
@@ -221,6 +221,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5bab85652125756d2f5bf043"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "published": "2026-12-17T00:00:00+00:00",
+      "retrieved_at": "2026-12-17T16:30:04.085511+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "905bf76c7a3e6eceedc2ccbb"
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cf5bf0b5318abae1a00a3c93"
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "source": "Google DeepMind",
-      "published": "2026-12-08T14:20:38+00:00",
-      "retrieved_at": "2026-12-08T17:01:44.064608+00:00",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://deepmind.google/blog/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "3f3a7086fd26c44b0cfc899f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T16:25:05.498402+00:00",
+    "checked_at": "2026-12-17T16:30:03.292679+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
