@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:25:19.381356+00:00",
+  "updated": "2026-12-17T14:30:31.889100+00:00",
   "items": [
     {
       "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
@@ -17,6 +17,23 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0502055fdde8bafe5903275a"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "source": "Google AI",
+      "published": "2026-12-17T14:00:00+00:00",
+      "retrieved_at": "2026-12-17T14:30:25.208381+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Scrolling collage of various artistic works",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e41601823b19570c72d7e005"
     },
     {
       "title": "Cybersecurity leaders are not alright",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4c84a5a2534a3a2e77f11247"
-    },
-    {
-      "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
-      "url": "https://wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them",
-      "source": "Wired",
-      "published": "2026-12-08T11:30:00+00:00",
-      "retrieved_at": "2026-12-08T11:35:36.948103+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "16dad454d0e289e559ee52ed"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T14:25:10.198306+00:00",
+    "checked_at": "2026-12-17T14:30:24.696915+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
