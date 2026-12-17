@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:19:42.376289+00:00",
+  "updated": "2026-12-17T11:39:50.633594+00:00",
   "items": [
     {
       "title": "Is China's AI boom starting to show cracks?",
@@ -16,6 +16,22 @@
       "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
       "source_type": "PUBLISHER",
       "story_fingerprint": "858dce3f855f061402124606"
+    },
+    {
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "url": "https://bbc.co.uk/news/articles/cme399v0xq9ro",
+      "source": "BBC World",
+      "published": "2026-12-17T10:59:20+00:00",
+      "retrieved_at": "2026-12-17T11:39:46.709881+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e2bd1e5ec807d90a0adb6237"
     },
     {
       "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b4105f4a35f642e727f336a8"
-    },
-    {
-      "title": "2026: The year in pictures",
-      "url": "https://aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T08:05:08+00:00",
-      "retrieved_at": "2026-12-13T08:15:25.032973+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9daa52c297ea7f60f60f5f6d"
     }
   ],
   "unverified_history": [
