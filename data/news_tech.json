@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T19:51:22.774057+00:00",
+  "updated": "2026-12-17T19:56:24.923284+00:00",
   "items": [
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T19:55:41+00:00",
+      "retrieved_at": "2026-12-17T19:56:18.036332+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "866782c96ecf959f844181fc"
+    },
     {
       "title": "Small pipes could be a big business—if Autofac can automate it",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "a11b837219ef0f83de3a452e"
-    },
-    {
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
-      "source": "Ars Technica AI",
-      "published": "2026-12-08T19:22:29+00:00",
-      "retrieved_at": "2026-12-08T19:37:45.669455+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "NYT wants all Grok models trained on its articles destroyed.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7484084f9618224732ccd947"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T19:51:15.347567+00:00",
+    "checked_at": "2026-12-17T19:56:17.478546+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
