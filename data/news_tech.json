@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:30:03.355232+00:00",
+  "updated": "2026-12-17T15:35:04.278226+00:00",
   "items": [
     {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -204,6 +204,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5bab85652125756d2f5bf043"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "published": "2026-12-17T00:00:00+00:00",
+      "retrieved_at": "2026-12-17T15:34:58.553758+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "dff8309cc465c468bf69ff2b"
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "33ec7c246657d53de6d62598"
-    },
-    {
-      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T14:00:00+00:00",
-      "retrieved_at": "2026-12-09T01:38:20.310033+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7cedb316fb3abcf3ad2e6eff"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T15:29:58.045588+00:00",
+    "checked_at": "2026-12-17T15:34:58.081350+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
