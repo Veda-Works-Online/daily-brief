@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T13:44:23.550132+00:00",
+  "updated": "2026-12-17T13:49:38.028133+00:00",
   "items": [
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright",
+      "source": "TechCrunch",
+      "published": "2026-12-17T13:45:00+00:00",
+      "retrieved_at": "2026-12-17T13:49:32.802146+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "322ea5bc6c96b730b092c87a"
+    },
     {
       "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
       "url": "https://wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "75d07ce1dff2a612c95279da"
-    },
-    {
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "url": "https://wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
-      "source": "Wired",
-      "published": "2026-12-08T08:53:06+00:00",
-      "retrieved_at": "2026-12-08T11:05:31.798163+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8f58464ef8477af627bec4ab"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T13:44:19.536566+00:00",
+    "checked_at": "2026-12-17T13:49:31.916261+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
