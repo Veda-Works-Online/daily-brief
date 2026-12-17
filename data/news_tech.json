@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T00:18:04.165688+00:00",
+  "updated": "2026-12-17T00:22:54.997066+00:00",
   "items": [
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T00:21:58+00:00",
+      "retrieved_at": "2026-12-17T00:22:48.030831+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "5bab85652125756d2f5bf043"
+    },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4457947f4b1f83bc59086297"
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
-      "source": "TechCrunch AI",
-      "published": "2026-12-07T21:23:35+00:00",
-      "retrieved_at": "2026-12-07T21:27:50.804112+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cd4a14413cb1e8e7a572ff21"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T00:17:59.760565+00:00",
+    "checked_at": "2026-12-17T00:22:46.528289+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
