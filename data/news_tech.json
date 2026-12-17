@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T16:55:03.001878+00:00",
+  "updated": "2026-12-17T17:00:03.095798+00:00",
   "items": [
+    {
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads",
+      "source": "TechCrunch",
+      "published": "2026-12-17T16:57:03+00:00",
+      "retrieved_at": "2026-12-17T16:59:59.116052+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "2570f43aeef848ff442c5dd6"
+    },
     {
       "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
       "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "62e93394a17d12f9a568ecb4"
-    },
-    {
-      "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
-      "url": "https://wired.com/story/best-college-laptops",
-      "source": "Wired",
-      "published": "2026-12-08T14:30:00+00:00",
-      "retrieved_at": "2026-12-08T14:36:42.592313+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cf5bf0b5318abae1a00a3c93"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T16:54:57.931989+00:00",
+    "checked_at": "2026-12-17T16:59:57.921302+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
