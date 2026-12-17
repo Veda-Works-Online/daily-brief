@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:47:52.560663+00:00",
+  "updated": "2026-12-17T01:52:14.255008+00:00",
   "regions": {
     "us": [
       {
@@ -126,24 +126,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:03+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147830+00:00",
             "decimal": "223.19",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:03+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147830+00:00",
             "decimal": "213.08",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -196,7 +198,11 @@
           "retrieved_at": "2026-12-16T14:20:09.916759+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ADBE",
@@ -310,24 +316,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147845+00:00",
             "decimal": "201.84",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147845+00:00",
             "decimal": "194.8901",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -392,7 +400,11 @@
           "retrieved_at": "2026-12-15T13:46:30.972955+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "AMD",
@@ -519,24 +531,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147847+00:00",
             "decimal": "460.44",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147847+00:00",
             "decimal": "429.73",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -589,7 +603,11 @@
           "retrieved_at": "2026-12-16T13:35:35.135723+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "GOOGL",
@@ -715,24 +733,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147848+00:00",
             "decimal": "266.75",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147848+00:00",
             "decimal": "259.0",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -785,7 +805,11 @@
           "retrieved_at": "2026-12-16T13:35:10.567368+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "AMZN",
@@ -911,24 +935,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147850+00:00",
             "decimal": "250.88",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147850+00:00",
             "decimal": "245.56",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -981,7 +1007,11 @@
           "retrieved_at": "2026-12-16T13:35:10.359884+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "AAPL",
@@ -1107,24 +1137,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147851+00:00",
             "decimal": "328.48",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147851+00:00",
             "decimal": "323.2",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -1177,7 +1209,11 @@
           "retrieved_at": "2026-12-15T13:46:34.028848+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "AMAT",
@@ -1303,24 +1339,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147855+00:00",
             "decimal": "309.73",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147855+00:00",
             "decimal": "297.82",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -1373,7 +1411,11 @@
           "retrieved_at": "2026-12-14T13:39:09.929288+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "TEAM",
@@ -1499,24 +1541,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147859+00:00",
             "decimal": "126.41",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147859+00:00",
             "decimal": "120.6",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -1569,7 +1613,11 @@
           "retrieved_at": "2026-12-11T19:03:50.208869+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "AVGO",
@@ -1695,24 +1743,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147861+00:00",
             "decimal": "368.52",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147861+00:00",
             "decimal": "352.065",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -1765,7 +1815,11 @@
           "retrieved_at": "2026-12-15T13:36:03.751273+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "CSCO",
@@ -1891,24 +1945,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147862+00:00",
             "decimal": "121.89",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147862+00:00",
             "decimal": "117.5274",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -1961,7 +2017,11 @@
           "retrieved_at": "2026-12-15T13:36:04.302322+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "GE",
@@ -2092,24 +2152,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:03+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147865+00:00",
             "decimal": "328.0",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:03+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147865+00:00",
             "decimal": "320.09",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -2162,7 +2224,11 @@
           "retrieved_at": "2026-12-16T14:25:09.858739+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "GM",
@@ -2288,24 +2354,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147867+00:00",
             "decimal": "83.16",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147867+00:00",
             "decimal": "80.33",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -2358,7 +2426,11 @@
           "retrieved_at": "2026-12-15T13:36:04.378928+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "INTC",
@@ -2484,24 +2556,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147869+00:00",
             "decimal": "54.51",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147869+00:00",
             "decimal": "51.575",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -2554,7 +2628,11 @@
           "retrieved_at": "2026-12-16T13:40:36.690806+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "META",
@@ -2680,24 +2758,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147870+00:00",
             "decimal": "681.31",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147870+00:00",
             "decimal": "661.551",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -2750,7 +2830,11 @@
           "retrieved_at": "2026-12-16T13:35:11.535876+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "MU",
@@ -2876,24 +2960,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147872+00:00",
             "decimal": "811.06",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147872+00:00",
             "decimal": "777.7",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -2946,7 +3032,11 @@
           "retrieved_at": "2026-12-15T13:41:36.748591+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "MSFT",
@@ -3072,24 +3162,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147874+00:00",
             "decimal": "426.3",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147874+00:00",
             "decimal": "418.6701",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -3142,7 +3234,11 @@
           "retrieved_at": "2026-12-15T13:41:04.892311+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "NVDA",
@@ -3268,24 +3364,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147876+00:00",
             "decimal": "124.44",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147876+00:00",
             "decimal": "118.25",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -3338,7 +3436,11 @@
           "retrieved_at": "2026-12-07T13:41:28.864995+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ORCL",
@@ -3464,24 +3566,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:03:49+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147877+00:00",
             "decimal": "115.58",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:03:49+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147877+00:00",
             "decimal": "106.6101",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -3534,7 +3638,11 @@
           "source_timestamp": "2026-12-15T21:00:00+00:00",
           "retrieved_at": "2026-12-15T21:11:51.549816+00:00"
         },
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "CRM",
@@ -3660,24 +3768,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:02+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147879+00:00",
             "decimal": "159.94",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:02+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147879+00:00",
             "decimal": "153.525",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -3730,7 +3840,11 @@
           "retrieved_at": "2026-12-16T14:30:09.988344+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "SNDK",
@@ -3856,24 +3970,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147880+00:00",
             "decimal": "92.57",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147880+00:00",
             "decimal": "86.9",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -3926,7 +4042,11 @@
           "retrieved_at": "2026-12-11T19:53:59.577139+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "SAP",
@@ -4052,24 +4172,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:02+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147881+00:00",
             "decimal": "193.72",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:02+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147881+00:00",
             "decimal": "190.435",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -4122,7 +4244,11 @@
           "retrieved_at": "2026-12-15T21:11:51.549822+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "SHOP",
@@ -4248,24 +4374,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147883+00:00",
             "decimal": "169.63",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147883+00:00",
             "decimal": "164.09",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -4318,7 +4446,11 @@
           "retrieved_at": "2026-12-11T16:29:03.646207+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "SIFY",
@@ -4444,24 +4576,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147885+00:00",
             "decimal": "11.795",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147885+00:00",
             "decimal": "11.06",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -4514,7 +4648,11 @@
           "retrieved_at": "2026-12-11T16:39:03.525985+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "SNOW",
@@ -4640,24 +4778,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:02+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147886+00:00",
             "decimal": "284.69",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:02+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147886+00:00",
             "decimal": "272.87",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -4710,7 +4850,11 @@
           "retrieved_at": "2026-12-16T14:25:09.858762+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "SPCX",
@@ -4836,24 +4980,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147888+00:00",
             "decimal": "151.0",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147888+00:00",
             "decimal": "144.3301",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -4906,7 +5052,11 @@
           "retrieved_at": "2026-12-14T13:39:55.946229+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "TSLA",
@@ -5032,24 +5182,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147904+00:00",
             "decimal": "371.61",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:01+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147904+00:00",
             "decimal": "358.93",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -5102,7 +5254,11 @@
           "retrieved_at": "2026-12-01T13:41:46.118547+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ANT",
@@ -5231,24 +5387,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147906+00:00",
             "decimal": "134.57",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147906+00:00",
             "decimal": "125.36",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -5298,7 +5456,11 @@
           "source_timestamp": "2026-12-14T21:00:00+00:00",
           "retrieved_at": "2026-12-15T13:46:45.147393+00:00"
         },
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       }
     ],
     "asia": [
@@ -5426,24 +5588,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:02:27+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147908+00:00",
             "decimal": "83.72",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:02:27+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147908+00:00",
             "decimal": "82.2",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -5496,14 +5660,18 @@
           "retrieved_at": "2026-12-15T21:11:51.549835+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "005930.KS",
         "name": "Samsung Electronics",
         "sector": "Memory chips",
-        "currency": "USD",
-        "marketCap": 839669372606.4262372650785905454761,
+        "currency": "KRW",
+        "marketCap": 1135720000000000.00,
         "changePercent": 1.3395457,
         "indexValue": 174000.00,
         "legacy_snapshot": {
@@ -5516,7 +5684,7 @@
         "dayHigh": 181000.0,
         "dayLow": 176300.0,
         "volume": null,
-        "marketCapUSD": 839669372606.4262372650785905454761,
+        "marketCapUSD": null,
         "validation_status": "STALE",
         "source_timestamp": "2026-12-16T06:30:19+00:00",
         "market_status": "OPEN",
@@ -5558,8 +5726,8 @@
             "source": "Google Finance",
             "source_timestamp": "2026-12-16T06:30:19+00:00",
             "retrieved_at": "2026-12-16T19:11:07.466906+00:00",
-            "decimal": "839669372606.4262372650785905454761",
-            "currency": "USD",
+            "decimal": "1135720000000000.00",
+            "currency": "KRW",
             "verification_sources": [],
             "display_resolution": 10000000000.00,
             "timestamp_scope": "Google quote snapshot; no separate cap-specific timestamp",
@@ -5567,9 +5735,6 @@
             "valuation_basis": "Google Finance reported cap for 005930:KRX; share-class scope not independently verified",
             "reference": "https://www.google.com/finance/quote/005930:KRX",
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE",
-            "calculation": "FX conversion",
-            "fx_source_timestamp": "2026-12-17T01:46:57+00:00",
-            "fx_source": "Yahoo Finance",
             "trading_session": {
               "date": "2026-12-16",
               "timezone": "Asia/Seoul",
@@ -5630,54 +5795,33 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:26:59+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147909+00:00",
             "decimal": "181000.0",
             "currency": "KRW",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:26:59+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147909+00:00",
             "decimal": "176300.0",
             "currency": "KRW",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "marketCapUSD": {
-            "validation_status": "STALE",
-            "quality": "INDICATIVE",
-            "source": "Google Finance",
-            "source_timestamp": "2026-12-16T06:30:19+00:00",
-            "retrieved_at": "2026-12-16T19:11:07.466906+00:00",
-            "decimal": "839669372606.4262372650785905454761",
-            "currency": "USD",
-            "verification_sources": [],
-            "display_resolution": 10000000000.00,
-            "timestamp_scope": "Google quote snapshot; no separate cap-specific timestamp",
-            "reference_policy": "GOOGLE_FINANCE_V1",
-            "valuation_basis": "Google Finance reported cap for 005930:KRX; share-class scope not independently verified",
-            "reference": "https://www.google.com/finance/quote/005930:KRX",
-            "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE",
-            "trading_session": {
-              "date": "2026-12-16",
-              "timezone": "Asia/Seoul",
-              "basis": "Source quote session",
-              "observation_timestamp": "2026-12-16T06:30:19+00:00",
-              "timestamp": "2026-12-16T06:30:19+00:00",
-              "source": "Google Finance"
-            },
-            "calculation": "FX conversion",
-            "fx_source_timestamp": "2026-12-17T01:46:57+00:00",
-            "fx_source": "Yahoo Finance"
+            "validation_status": "DATA_UNAVAILABLE",
+            "reason": "FX_UNAVAILABLE"
           }
         },
         "sourceTimestamp": "2026-12-16T06:30:19+00:00",
@@ -5704,6 +5848,10 @@
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
         "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        },
         "nativeMarketCap": 1135720000000000.00,
         "native_market_cap_metadata": {
           "validation_status": "STALE",
@@ -5729,26 +5877,14 @@
             "source": "Google Finance"
           }
         },
-        "fxRate": 1352.58,
-        "fxTimestamp": "2026-12-17T01:46:57+00:00",
-        "fxValidation": "STALE",
-        "fx_metadata": {
-          "base_currency": "USD",
-          "quote_currency": "KRW",
-          "source_timestamp": "2026-12-17T01:46:57+00:00",
-          "source": "Yahoo Finance",
-          "market_cap_source_timestamp": "2026-12-16T06:30:19+00:00",
-          "timestamp_skew_seconds": 69398.0,
-          "calculation": "nativeMarketCap / units_of_native_currency_per_USD",
-          "decimal_precision": 34
-        }
+        "fxValidation": "DATA_UNAVAILABLE"
       },
       {
         "ticker": "0700.HK",
         "name": "Tencent",
         "sector": "Gaming / AI",
-        "currency": "USD",
-        "marketCap": 397058448024.9214820110818885172229,
+        "currency": "HKD",
+        "marketCap": 3110000000000.00,
         "changePercent": -0.8685582,
         "indexValue": 342.40,
         "legacy_snapshot": {
@@ -5761,7 +5897,7 @@
         "dayHigh": 340.8,
         "dayLow": 338.8,
         "volume": null,
-        "marketCapUSD": 397058448024.9214820110818885172229,
+        "marketCapUSD": null,
         "validation_status": "STALE",
         "source_timestamp": "2026-12-16T08:08:24+00:00",
         "market_status": "OPEN",
@@ -5805,8 +5941,8 @@
             "source": "Google Finance",
             "source_timestamp": "2026-12-16T08:08:24+00:00",
             "retrieved_at": "2026-12-16T19:21:08.452663+00:00",
-            "decimal": "397058448024.9214820110818885172229",
-            "currency": "USD",
+            "decimal": "3110000000000.00",
+            "currency": "HKD",
             "verification_sources": [],
             "display_resolution": 10000000000.00,
             "timestamp_scope": "Google quote snapshot; no separate cap-specific timestamp",
@@ -5814,9 +5950,6 @@
             "valuation_basis": "Google Finance reported cap for 0700:HKG; share-class scope not independently verified",
             "reference": "https://www.google.com/finance/quote/0700:HKG",
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE",
-            "calculation": "FX conversion",
-            "fx_source_timestamp": "2026-12-17T01:46:59+00:00",
-            "fx_source": "Yahoo Finance",
             "trading_session": {
               "date": "2026-12-16",
               "timezone": "Asia/Hong_Kong",
@@ -5877,54 +6010,33 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:56+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147911+00:00",
             "decimal": "340.8",
             "currency": "HKD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:56+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147911+00:00",
             "decimal": "338.8",
             "currency": "HKD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "marketCapUSD": {
-            "validation_status": "STALE",
-            "quality": "INDICATIVE",
-            "source": "Google Finance",
-            "source_timestamp": "2026-12-16T08:08:24+00:00",
-            "retrieved_at": "2026-12-16T19:21:08.452663+00:00",
-            "decimal": "397058448024.9214820110818885172229",
-            "currency": "USD",
-            "verification_sources": [],
-            "display_resolution": 10000000000.00,
-            "timestamp_scope": "Google quote snapshot; no separate cap-specific timestamp",
-            "reference_policy": "GOOGLE_FINANCE_V1",
-            "valuation_basis": "Google Finance reported cap for 0700:HKG; share-class scope not independently verified",
-            "reference": "https://www.google.com/finance/quote/0700:HKG",
-            "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE",
-            "trading_session": {
-              "date": "2026-12-16",
-              "timezone": "Asia/Hong_Kong",
-              "basis": "Source quote session",
-              "observation_timestamp": "2026-12-16T08:08:24+00:00",
-              "timestamp": "2026-12-16T08:08:24+00:00",
-              "source": "Google Finance"
-            },
-            "calculation": "FX conversion",
-            "fx_source_timestamp": "2026-12-17T01:46:59+00:00",
-            "fx_source": "Yahoo Finance"
+            "validation_status": "DATA_UNAVAILABLE",
+            "reason": "FX_UNAVAILABLE"
           }
         },
         "sourceTimestamp": "2026-12-16T08:08:24+00:00",
@@ -5949,6 +6061,10 @@
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
         "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        },
         "nativeMarketCap": 3110000000000.00,
         "native_market_cap_metadata": {
           "validation_status": "STALE",
@@ -5974,19 +6090,7 @@
             "source": "Google Finance"
           }
         },
-        "fxRate": 7.8326,
-        "fxTimestamp": "2026-12-17T01:46:59+00:00",
-        "fxValidation": "STALE",
-        "fx_metadata": {
-          "base_currency": "USD",
-          "quote_currency": "HKD",
-          "source_timestamp": "2026-12-17T01:46:59+00:00",
-          "source": "Yahoo Finance",
-          "market_cap_source_timestamp": "2026-12-16T08:08:24+00:00",
-          "timestamp_skew_seconds": 63515.0,
-          "calculation": "nativeMarketCap / units_of_native_currency_per_USD",
-          "decimal_precision": 34
-        }
+        "fxValidation": "DATA_UNAVAILABLE"
       },
       {
         "ticker": "TSM",
@@ -6117,24 +6221,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:02+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147913+00:00",
             "decimal": "335.94",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T21:00:02+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147913+00:00",
             "decimal": "326.09",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -6187,7 +6293,11 @@
           "retrieved_at": "2026-12-16T14:20:09.916841+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       }
     ],
     "india": [
@@ -6314,24 +6424,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147916+00:00",
             "decimal": "2473.5",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147916+00:00",
             "decimal": "2412.7",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -6364,7 +6476,11 @@
           "retrieved_at": "2026-12-11T06:46:24.643806+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ADANIGREEN.NS",
@@ -6487,24 +6603,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147918+00:00",
             "decimal": "1153.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147918+00:00",
             "decimal": "1124.1",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -6534,7 +6652,11 @@
           "retrieved_at": "2026-12-09T09:13:52.248429+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ADANIPORTS.NS",
@@ -6657,24 +6779,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147920+00:00",
             "decimal": "1842.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147920+00:00",
             "decimal": "1821.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -6704,7 +6828,11 @@
           "retrieved_at": "2026-12-01T09:40:12.484851+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ADANIPOWER.NS",
@@ -6827,24 +6955,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147922+00:00",
             "decimal": "192.98",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147922+00:00",
             "decimal": "189.69",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -6874,7 +7004,11 @@
           "retrieved_at": "2026-12-11T08:52:04.749579+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ATGL.NS",
@@ -7003,24 +7137,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:03+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147924+00:00",
             "decimal": "532.85",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:03+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147924+00:00",
             "decimal": "518.05",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -7050,7 +7186,11 @@
           "retrieved_at": "2026-12-15T03:39:24.699013+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "APOLLOHOSP.NS",
@@ -7175,24 +7315,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147925+00:00",
             "decimal": "9645.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147925+00:00",
             "decimal": "9504.5",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -7225,7 +7367,11 @@
           "retrieved_at": "2026-12-11T08:31:25.120294+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ASTERDM.NS",
@@ -7356,24 +7502,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:04+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147927+00:00",
             "decimal": "885.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:04+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147927+00:00",
             "decimal": "853.05",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -7406,7 +7554,11 @@
           "retrieved_at": "2026-12-11T09:12:06.598657+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "AUROPHARMA.NS",
@@ -7531,24 +7683,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147929+00:00",
             "decimal": "1924.9",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147929+00:00",
             "decimal": "1874.2",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -7581,7 +7735,11 @@
           "retrieved_at": "2026-12-11T09:56:26.245389+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "BHARTIARTL",
@@ -7706,24 +7864,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147931+00:00",
             "decimal": "2022.1",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147931+00:00",
             "decimal": "2002.5",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -7756,7 +7916,11 @@
           "retrieved_at": "2026-11-26T04:02:40.802670+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "DIVISLAB.NS",
@@ -7883,24 +8047,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147933+00:00",
             "decimal": "13039.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147933+00:00",
             "decimal": "12505.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -7931,7 +8097,11 @@
           "retrieved_at": "2026-12-10T05:18:01.284100+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "DRREDDY.NS",
@@ -8056,24 +8226,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147935+00:00",
             "decimal": "1386.8",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147935+00:00",
             "decimal": "1353.4",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -8106,7 +8278,11 @@
           "retrieved_at": "2026-12-11T10:11:25.359608+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "GLAND.NS",
@@ -8293,7 +8469,7 @@
         "quote_quality": "INDICATIVE",
         "error": {
           "status": "VALIDATION_FAILED",
-          "reason": "OLDER_SOURCE_OBSERVATION"
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
         }
       },
       {
@@ -8419,24 +8595,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147939+00:00",
             "decimal": "3142.3",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147939+00:00",
             "decimal": "3059.1",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -8469,7 +8647,11 @@
           "retrieved_at": "2026-11-27T08:07:25.895510+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "HCLTECH.NS",
@@ -8596,24 +8778,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147941+00:00",
             "decimal": "1514.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147941+00:00",
             "decimal": "1460.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -8644,7 +8828,11 @@
           "retrieved_at": "2026-12-11T06:26:26.165139+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "HDFCBANK.NS",
@@ -8769,24 +8957,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147943+00:00",
             "decimal": "880.6",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147943+00:00",
             "decimal": "868.45",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -8819,7 +9009,11 @@
           "retrieved_at": "2026-12-11T08:47:12.596911+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "HEROMOTOCO.NS",
@@ -8944,24 +9138,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147945+00:00",
             "decimal": "5398.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147945+00:00",
             "decimal": "5241.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -8994,7 +9190,11 @@
           "retrieved_at": "2026-12-11T08:51:27.702489+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "INFY.NS",
@@ -9119,24 +9319,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147947+00:00",
             "decimal": "1155.5",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147947+00:00",
             "decimal": "1117.1",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -9169,7 +9371,11 @@
           "retrieved_at": "2026-12-11T09:31:26.474843+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "INDIGO.NS",
@@ -9294,24 +9500,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147949+00:00",
             "decimal": "5816.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147949+00:00",
             "decimal": "5736.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -9344,7 +9552,11 @@
           "retrieved_at": "2026-12-11T10:12:09.888641+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "JIOFIN.NS",
@@ -9467,24 +9679,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147952+00:00",
             "decimal": "213.9",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.147952+00:00",
             "decimal": "210.55",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -9514,7 +9728,11 @@
           "source_timestamp": "2026-12-11T08:15:38+00:00",
           "retrieved_at": "2026-12-11T08:27:12.808787+00:00"
         },
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "KERNEX.NS",
@@ -9645,24 +9863,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:04+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203185+00:00",
             "decimal": "1524.7",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:04+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203185+00:00",
             "decimal": "1439.5",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -9695,7 +9915,11 @@
           "retrieved_at": "2026-12-16T03:38:24.192487+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "KIMS.NS",
@@ -9826,24 +10050,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:04+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203196+00:00",
             "decimal": "752.15",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:04+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203196+00:00",
             "decimal": "737.4",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -9876,7 +10102,11 @@
           "retrieved_at": "2026-12-15T03:34:24.843135+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "MARUTI.NS",
@@ -10001,24 +10231,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203198+00:00",
             "decimal": "13840.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203198+00:00",
             "decimal": "13531.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -10051,7 +10283,11 @@
           "retrieved_at": "2026-12-11T08:42:17.551582+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "NCC.NS",
@@ -10184,24 +10420,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:04+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203201+00:00",
             "decimal": "119.49",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:04+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203201+00:00",
             "decimal": "117.27",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -10232,7 +10470,11 @@
           "retrieved_at": "2026-12-15T03:24:24.758231+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "NEULANDLAB.NS",
@@ -10419,7 +10661,7 @@
         "quote_quality": "INDICATIVE",
         "error": {
           "status": "VALIDATION_FAILED",
-          "reason": "OLDER_SOURCE_OBSERVATION"
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
         }
       },
       {
@@ -10607,7 +10849,7 @@
         "quote_quality": "INDICATIVE",
         "error": {
           "status": "VALIDATION_FAILED",
-          "reason": "OLDER_SOURCE_OBSERVATION"
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
         }
       },
       {
@@ -10790,7 +11032,7 @@
         "quote_quality": "INDICATIVE",
         "error": {
           "status": "VALIDATION_FAILED",
-          "reason": "OLDER_SOURCE_OBSERVATION"
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
         }
       },
       {
@@ -10973,7 +11215,7 @@
         "quote_quality": "INDICATIVE",
         "error": {
           "status": "VALIDATION_FAILED",
-          "reason": "OLDER_SOURCE_OBSERVATION"
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
         }
       },
       {
@@ -11099,24 +11341,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203208+00:00",
             "decimal": "1273.5",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203208+00:00",
             "decimal": "1238.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -11149,7 +11393,11 @@
           "retrieved_at": "2026-12-11T08:21:29.003006+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "SAILIFE.NS",
@@ -11336,7 +11584,7 @@
         "quote_quality": "INDICATIVE",
         "error": {
           "status": "VALIDATION_FAILED",
-          "reason": "OLDER_SOURCE_OBSERVATION"
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
         }
       },
       {
@@ -11524,7 +11772,7 @@
         "quote_quality": "INDICATIVE",
         "error": {
           "status": "VALIDATION_FAILED",
-          "reason": "OLDER_SOURCE_OBSERVATION"
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
         }
       },
       {
@@ -11650,24 +11898,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203213+00:00",
             "decimal": "1121.6",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203213+00:00",
             "decimal": "1073.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -11700,7 +11950,11 @@
           "retrieved_at": "2026-12-11T10:06:29.707754+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "SWIGGY.NS",
@@ -11825,24 +12079,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203215+00:00",
             "decimal": "222.85",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203215+00:00",
             "decimal": "212.31",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -11875,7 +12131,11 @@
           "retrieved_at": "2026-12-11T08:22:18.324474+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "TANLA.NS",
@@ -12004,24 +12264,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:05+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203217+00:00",
             "decimal": "592.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:05+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203217+00:00",
             "decimal": "570.45",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -12051,7 +12313,11 @@
           "retrieved_at": "2026-12-11T10:02:20.139296+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "TCS.NS",
@@ -12176,24 +12442,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203219+00:00",
             "decimal": "2621.3",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203219+00:00",
             "decimal": "2562.1",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -12226,7 +12494,11 @@
           "retrieved_at": "2026-12-11T09:16:29.628532+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "TECHM.NS",
@@ -12351,24 +12623,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203221+00:00",
             "decimal": "958.25",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203221+00:00",
             "decimal": "935.0",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -12401,7 +12675,11 @@
           "retrieved_at": "2026-12-11T09:52:22.855740+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "RAMCOCEM.NS",
@@ -12530,24 +12808,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203223+00:00",
             "decimal": "778.3",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:00:00+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203223+00:00",
             "decimal": "759.4",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -12577,7 +12857,11 @@
           "retrieved_at": "2026-12-16T03:28:24.356140+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "WIPRO.NS",
@@ -12702,24 +12986,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203224+00:00",
             "decimal": "194.12",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203224+00:00",
             "decimal": "188.26",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -12752,7 +13038,11 @@
           "retrieved_at": "2026-12-11T08:37:27.891286+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "ETERNAL.NS",
@@ -12877,24 +13167,26 @@
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203226+00:00",
             "decimal": "413.95",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:09:11+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203226+00:00",
             "decimal": "405.05",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -12927,7 +13219,11 @@
           "retrieved_at": "2026-12-11T10:02:22.373905+00:00"
         },
         "stock_reference_policy": "GOOGLE_FINANCE_V1",
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       }
     ],
     "indexes": [
@@ -12950,10 +13246,10 @@
         "dayLow": 83449.81,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "INDICATIVE",
+        "validation_status": "STALE",
         "source_timestamp": "2026-12-16T10:12:19+00:00",
         "market_status": "CLOSED",
-        "validationStatus": "INDICATIVE",
+        "validationStatus": "STALE",
         "verification_version": 1,
         "source": "Yahoo Finance",
         "retrieved_at": "2026-12-17T01:47:00.203228+00:00",
@@ -12966,20 +13262,21 @@
         "provider_market_state": "PREPRE",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:12:19+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203228+00:00",
             "decimal": "83528.36",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "marketCap": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:12:19+00:00",
@@ -12989,10 +13286,11 @@
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
             "input_price": 83528.36,
-            "input_previous_close": 84602.5
+            "input_previous_close": 84602.5,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "absoluteChange": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:12:19+00:00",
@@ -13002,37 +13300,41 @@
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
             "input_price": 83528.36,
-            "input_previous_close": 84602.5
+            "input_previous_close": 84602.5,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "previousClose": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:12:19+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203228+00:00",
             "decimal": "84602.5",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:12:19+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203228+00:00",
             "decimal": "84334.64",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T10:12:19+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203228+00:00",
             "decimal": "83449.81",
             "currency": "INR",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -13062,7 +13364,11 @@
           "source_timestamp": "2026-12-15T10:00:00+00:00",
           "retrieved_at": "2026-12-17T00:12:00.258399+00:00"
         },
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "^HSI",
@@ -13083,10 +13389,10 @@
         "dayLow": 21835.72,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "INDICATIVE",
+        "validation_status": "STALE",
         "source_timestamp": "2026-12-17T01:31:58+00:00",
         "market_status": "OPEN",
-        "validationStatus": "INDICATIVE",
+        "validationStatus": "STALE",
         "verification_version": 1,
         "source": "Yahoo Finance",
         "retrieved_at": "2026-12-17T01:47:00.203229+00:00",
@@ -13101,20 +13407,21 @@
         "provider_market_state": "PREPRE",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:58+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203229+00:00",
             "decimal": "21858.78",
             "currency": "HKD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "marketCap": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:58+00:00",
@@ -13124,10 +13431,11 @@
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
             "input_price": 21858.78,
-            "input_previous_close": 21956.81
+            "input_previous_close": 21956.81,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "absoluteChange": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:58+00:00",
@@ -13137,37 +13445,41 @@
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
             "input_price": 21858.78,
-            "input_previous_close": 21956.81
+            "input_previous_close": 21956.81,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "previousClose": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:58+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203229+00:00",
             "decimal": "21956.81",
             "currency": "HKD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:58+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203229+00:00",
             "decimal": "21881.93",
             "currency": "HKD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:58+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203229+00:00",
             "decimal": "21835.72",
             "currency": "HKD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -13195,7 +13507,11 @@
           "source_timestamp": "2026-12-15T08:10:00+00:00",
           "retrieved_at": "2026-12-17T00:12:00.258401+00:00"
         },
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "^IXIC",
@@ -13216,10 +13532,10 @@
         "dayLow": 23045.117,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "INDICATIVE",
+        "validation_status": "STALE",
         "source_timestamp": "2026-12-16T22:15:59+00:00",
         "market_status": "CLOSED",
-        "validationStatus": "INDICATIVE",
+        "validationStatus": "STALE",
         "verification_version": 1,
         "source": "Yahoo Finance",
         "retrieved_at": "2026-12-17T01:47:00.203230+00:00",
@@ -13232,20 +13548,21 @@
         "provider_market_state": "REGULAR",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T22:15:59+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203230+00:00",
             "decimal": "23448.498",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "marketCap": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T22:15:59+00:00",
@@ -13255,10 +13572,11 @@
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
             "input_price": 23448.498,
-            "input_previous_close": 23106.428
+            "input_previous_close": 23106.428,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "absoluteChange": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T22:15:59+00:00",
@@ -13268,37 +13586,41 @@
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
             "input_price": 23448.498,
-            "input_previous_close": 23106.428
+            "input_previous_close": 23106.428,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "previousClose": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T22:15:59+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203230+00:00",
             "decimal": "23106.428",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T22:15:59+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203230+00:00",
             "decimal": "23543.521",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-16T22:15:59+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203230+00:00",
             "decimal": "23045.117",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -13328,7 +13650,11 @@
           "source_timestamp": "2026-11-18T20:38:36+00:00",
           "retrieved_at": "2026-11-18T20:46:06.375147+00:00"
         },
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "000001.SS",
@@ -13349,10 +13675,10 @@
         "dayLow": 3625.523,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "INDICATIVE",
+        "validation_status": "STALE",
         "source_timestamp": "2026-12-17T01:31:55+00:00",
         "market_status": "OPEN",
-        "validationStatus": "INDICATIVE",
+        "validationStatus": "STALE",
         "verification_version": 1,
         "source": "Yahoo Finance",
         "retrieved_at": "2026-12-17T01:47:00.203232+00:00",
@@ -13367,20 +13693,21 @@
         "provider_market_state": "POSTPOST",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:55+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203232+00:00",
             "decimal": "3628.5857",
             "currency": "CNY",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "marketCap": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:55+00:00",
@@ -13390,10 +13717,11 @@
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
             "input_price": 3628.5857,
-            "input_previous_close": 3622.139
+            "input_previous_close": 3622.139,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "absoluteChange": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:55+00:00",
@@ -13403,37 +13731,41 @@
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
             "input_price": 3628.5857,
-            "input_previous_close": 3622.139
+            "input_previous_close": 3622.139,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "previousClose": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:55+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203232+00:00",
             "decimal": "3622.139",
             "currency": "CNY",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayHigh": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:55+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203232+00:00",
             "decimal": "3629.9",
             "currency": "CNY",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayLow": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:31:55+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203232+00:00",
             "decimal": "3625.523",
             "currency": "CNY",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "volume": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -13461,7 +13793,11 @@
           "source_timestamp": "2026-12-16T07:00:29+00:00",
           "retrieved_at": "2026-12-17T01:37:00.212276+00:00"
         },
-        "quote_quality": "INDICATIVE"
+        "quote_quality": "INDICATIVE",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "399001.SZ",
@@ -13469,26 +13805,26 @@
         "sector": "Index / China Equities",
         "currency": "CNY",
         "marketCap": null,
-        "changePercent": 0.49,
-        "indexValue": 10858.72,
+        "changePercent": 0.76,
+        "indexValue": 10888.43,
         "legacy_snapshot": {
           "indexValue": 13815.359,
           "marketCap": null,
           "changePercent": 0.29362687
         },
-        "absoluteChange": 52.53,
+        "absoluteChange": 82.24,
         "previousClose": 10806.19,
         "dayHigh": null,
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
         "validation_status": "INDICATIVE",
-        "source_timestamp": "2026-12-17T01:47:03+00:00",
+        "source_timestamp": "2026-12-17T01:52:03+00:00",
         "market_status": "UNKNOWN",
         "validationStatus": "INDICATIVE",
         "verification_version": 1,
         "source": "Eastmoney",
-        "retrieved_at": "2026-12-17T01:47:05.396210+00:00",
+        "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
         "quote_currency": "CNY",
         "exchange": "SHZ",
         "market_timezone": "Asia/Shanghai",
@@ -13501,9 +13837,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Eastmoney",
-            "source_timestamp": "2026-12-17T01:47:03+00:00",
-            "retrieved_at": "2026-12-17T01:47:05.396210+00:00",
-            "decimal": "10858.72",
+            "source_timestamp": "2026-12-17T01:52:03+00:00",
+            "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
+            "decimal": "10888.43",
             "currency": null,
             "verification_sources": []
           },
@@ -13514,9 +13850,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Eastmoney",
-            "source_timestamp": "2026-12-17T01:47:03+00:00",
-            "retrieved_at": "2026-12-17T01:47:05.396210+00:00",
-            "decimal": "0.49",
+            "source_timestamp": "2026-12-17T01:52:03+00:00",
+            "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
+            "decimal": "0.76",
             "currency": null,
             "verification_sources": []
           },
@@ -13524,9 +13860,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Eastmoney",
-            "source_timestamp": "2026-12-17T01:47:03+00:00",
-            "retrieved_at": "2026-12-17T01:47:05.396210+00:00",
-            "decimal": "52.53",
+            "source_timestamp": "2026-12-17T01:52:03+00:00",
+            "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
+            "decimal": "82.24",
             "currency": null,
             "verification_sources": []
           },
@@ -13534,8 +13870,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Eastmoney",
-            "source_timestamp": "2026-12-17T01:47:03+00:00",
-            "retrieved_at": "2026-12-17T01:47:05.396210+00:00",
+            "source_timestamp": "2026-12-17T01:52:03+00:00",
+            "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
             "decimal": "10806.19",
             "currency": null,
             "verification_sources": []
@@ -13553,10 +13889,10 @@
             "validation_status": "DATA_UNAVAILABLE"
           }
         },
-        "sourceTimestamp": "2026-12-17T01:47:03+00:00",
+        "sourceTimestamp": "2026-12-17T01:52:03+00:00",
         "marketStatus": "UNKNOWN",
         "marketTimezone": "Asia/Shanghai",
-        "retrievedAt": "2026-12-17T01:47:05.396210+00:00",
+        "retrievedAt": "2026-12-17T01:52:05.713456+00:00",
         "country": "CN",
         "country_basis": "listing exchange; not issuer domicile",
         "value_unit": "index points",
@@ -13690,7 +14026,7 @@
         },
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:47:51.953639+00:00",
+          "checked_at": "2026-12-17T01:52:13.831571+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -13818,7 +14154,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:47:51.953697+00:00",
+          "checked_at": "2026-12-17T01:52:13.831628+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -13942,7 +14278,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:47:51.953750+00:00",
+          "checked_at": "2026-12-17T01:52:13.831678+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14066,7 +14402,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:47:51.953799+00:00",
+          "checked_at": "2026-12-17T01:52:13.831728+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14118,7 +14454,7 @@
         "source_date": "2026-12-17",
         "source_timestamp": "2026-12-17T00:00:00+05:30",
         "timestamp_scope": "Source publishes date only",
-        "retrieved_at": "2026-12-17T01:47:51.953804+00:00"
+        "retrieved_at": "2026-12-17T01:52:13.831734+00:00"
       },
       {
         "ticker": "NG=F",
@@ -14235,7 +14571,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:47:52.554387+00:00",
+          "checked_at": "2026-12-17T01:52:14.249325+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14359,7 +14695,7 @@
         },
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:47:52.554451+00:00",
+          "checked_at": "2026-12-17T01:52:14.249387+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14483,21 +14819,13 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:47:52.554510+00:00",
+          "checked_at": "2026-12-17T01:52:14.249445+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
         "error": {
           "status": "VALIDATION_FAILED",
           "reason": "GOOGLE_IDENTITY_MISMATCH"
-        },
-        "dated_contract_reference": {
-          "contract": "Jan 2027",
-          "decimal": "1236.25",
-          "source": "Yahoo Finance",
-          "source_timestamp": "2026-12-17T01:36:29+00:00",
-          "retrieved_at": "2026-12-17T01:47:00.203244+00:00",
-          "max_quote_age_seconds": 1800
         }
       },
       {
@@ -14615,7 +14943,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:47:52.554720+00:00",
+          "checked_at": "2026-12-17T01:52:14.249507+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14650,7 +14978,9 @@
         "market_status": "UNKNOWN",
         "validationStatus": "STALE",
         "quote_policy": {
-          "policy_version": 3,
+          "policy_version": 2,
+          "price_relative_tolerance": 0.0001,
+          "max_timestamp_skew_seconds": 60,
           "max_quote_age_seconds": 480
         },
         "verification_version": 1,
@@ -14738,7 +15068,11 @@
           "retrieved_at": "2026-12-16T18:11:04.821617+00:00"
         },
         "reference_policy": "GOOGLE_FINANCE_FX_V1",
-        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation"
+        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "EURUSD=X",
@@ -14759,12 +15093,14 @@
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "INDICATIVE",
+        "validation_status": "STALE",
         "source_timestamp": "2026-12-17T01:46:45+00:00",
         "market_status": "UNKNOWN",
-        "validationStatus": "INDICATIVE",
+        "validationStatus": "STALE",
         "quote_policy": {
-          "policy_version": 3,
+          "policy_version": 2,
+          "price_relative_tolerance": 0.0001,
+          "max_timestamp_skew_seconds": 60,
           "max_quote_age_seconds": 480
         },
         "verification_version": 1,
@@ -14782,19 +15118,20 @@
         "market_status_basis": "Source quote does not establish current market session",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:45+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203248+00:00",
             "decimal": "1.0681478",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "marketCap": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:45+00:00",
@@ -14804,10 +15141,11 @@
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
             "input_price": 1.0681478,
-            "input_previous_close": 1.0674638
+            "input_previous_close": 1.0674638,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "absoluteChange": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:45+00:00",
@@ -14817,17 +15155,19 @@
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
             "input_price": 1.0681478,
-            "input_previous_close": 1.0674638
+            "input_previous_close": 1.0674638,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "previousClose": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:45+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203248+00:00",
             "decimal": "1.0674638",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayHigh": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -14852,7 +15192,11 @@
           "retrieved_at": "2026-12-13T21:11:35.538578+00:00"
         },
         "reference_policy": "GOOGLE_FINANCE_FX_V1",
-        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation"
+        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "GBPUSD=X",
@@ -14873,12 +15217,14 @@
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "INDICATIVE",
+        "validation_status": "STALE",
         "source_timestamp": "2026-12-17T01:46:45+00:00",
         "market_status": "UNKNOWN",
-        "validationStatus": "INDICATIVE",
+        "validationStatus": "STALE",
         "quote_policy": {
-          "policy_version": 3,
+          "policy_version": 2,
+          "price_relative_tolerance": 0.0001,
+          "max_timestamp_skew_seconds": 60,
           "max_quote_age_seconds": 480
         },
         "verification_version": 1,
@@ -14896,19 +15242,20 @@
         "market_status_basis": "Source quote does not establish current market session",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:45+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203250+00:00",
             "decimal": "1.276699",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "marketCap": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:45+00:00",
@@ -14918,10 +15265,11 @@
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
             "input_price": 1.276699,
-            "input_previous_close": 1.2757542
+            "input_previous_close": 1.2757542,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "absoluteChange": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:45+00:00",
@@ -14931,17 +15279,19 @@
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
             "input_price": 1.276699,
-            "input_previous_close": 1.2757542
+            "input_previous_close": 1.2757542,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "previousClose": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:45+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203250+00:00",
             "decimal": "1.2757542",
             "currency": "USD",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayHigh": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -14966,7 +15316,11 @@
           "retrieved_at": "2026-12-13T22:01:35.493814+00:00"
         },
         "reference_policy": "GOOGLE_FINANCE_FX_V1",
-        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation"
+        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "JPY=X",
@@ -14987,12 +15341,14 @@
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "INDICATIVE",
+        "validation_status": "STALE",
         "source_timestamp": "2026-12-17T01:46:58+00:00",
         "market_status": "UNKNOWN",
-        "validationStatus": "INDICATIVE",
+        "validationStatus": "STALE",
         "quote_policy": {
-          "policy_version": 3,
+          "policy_version": 2,
+          "price_relative_tolerance": 0.0001,
+          "max_timestamp_skew_seconds": 60,
           "max_quote_age_seconds": 480
         },
         "verification_version": 1,
@@ -15010,19 +15366,20 @@
         "market_status_basis": "Source quote does not establish current market session",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:58+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203251+00:00",
             "decimal": "162.049",
             "currency": "JPY",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "marketCap": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:58+00:00",
@@ -15032,10 +15389,11 @@
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
             "input_price": 162.049,
-            "input_previous_close": 162.148
+            "input_previous_close": 162.148,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "absoluteChange": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:58+00:00",
@@ -15045,17 +15403,19 @@
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
             "input_price": 162.049,
-            "input_previous_close": 162.148
+            "input_previous_close": 162.148,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "previousClose": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:58+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203251+00:00",
             "decimal": "162.148",
             "currency": "JPY",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayHigh": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -15080,7 +15440,11 @@
           "retrieved_at": "2026-12-13T21:16:56.239772+00:00"
         },
         "reference_policy": "GOOGLE_FINANCE_FX_V1",
-        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation"
+        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       },
       {
         "ticker": "CNY=X",
@@ -15101,12 +15465,14 @@
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "INDICATIVE",
+        "validation_status": "STALE",
         "source_timestamp": "2026-12-17T01:46:30+00:00",
         "market_status": "UNKNOWN",
-        "validationStatus": "INDICATIVE",
+        "validationStatus": "STALE",
         "quote_policy": {
-          "policy_version": 3,
+          "policy_version": 2,
+          "price_relative_tolerance": 0.0001,
+          "max_timestamp_skew_seconds": 60,
           "max_quote_age_seconds": 480
         },
         "verification_version": 1,
@@ -15124,19 +15490,20 @@
         "market_status_basis": "Source quote does not establish current market session",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:30+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203255+00:00",
             "decimal": "6.7092",
             "currency": "CNY",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "marketCap": {
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:30+00:00",
@@ -15146,10 +15513,11 @@
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
             "input_price": 6.7092,
-            "input_previous_close": 6.7105
+            "input_previous_close": 6.7105,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "absoluteChange": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:30+00:00",
@@ -15159,17 +15527,19 @@
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
             "input_price": 6.7092,
-            "input_previous_close": 6.7105
+            "input_previous_close": 6.7105,
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "previousClose": {
-            "validation_status": "INDICATIVE",
+            "validation_status": "STALE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T01:46:30+00:00",
             "retrieved_at": "2026-12-17T01:47:00.203255+00:00",
             "decimal": "6.7105",
             "currency": "CNY",
-            "verification_sources": []
+            "verification_sources": [],
+            "reason": "GOOGLE_IDENTITY_MISMATCH"
           },
           "dayHigh": {
             "validation_status": "DATA_UNAVAILABLE"
@@ -15194,7 +15564,11 @@
           "retrieved_at": "2026-12-16T17:20:09.964787+00:00"
         },
         "reference_policy": "GOOGLE_FINANCE_FX_V1",
-        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation"
+        "reference_fallback": "Google Finance unavailable or older than 8 minutes; Yahoo Finance observation",
+        "error": {
+          "status": "VALIDATION_FAILED",
+          "reason": "GOOGLE_IDENTITY_MISMATCH"
+        }
       }
     ]
   },
@@ -15205,9 +15579,9 @@
   },
   "refresh_interval_seconds": 300,
   "refresh": {
-    "completed_at": "2026-12-17T01:47:52.560674+00:00",
+    "completed_at": "2026-12-17T01:52:14.255037+00:00",
     "interval_seconds": 300,
-    "stale_count": 78,
+    "stale_count": 86,
     "unavailable_count": 0
   }
 }
