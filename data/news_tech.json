@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:55:11.945016+00:00",
+  "updated": "2026-12-17T16:00:10.205300+00:00",
   "items": [
     {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -6266,6 +6266,15 @@
         "source_status": "CURRENT"
       },
       {
+        "id": "ibm-granite/granite-switch-4.2-preview",
+        "name": "granite-switch-4.2-preview",
+        "publisher": "ibm-granite",
+        "licence": "apache-2.0",
+        "published": "2026-12-14T17:45:28+00:00",
+        "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview",
+        "source_status": "CURRENT"
+      },
+      {
         "id": "allenai/DR-Tulu2-4B",
         "name": "DR-Tulu2-4B",
         "publisher": "allenai",
@@ -6426,18 +6435,9 @@
         "published": "2026-08-26T13:18:26+00:00",
         "url": "https://huggingface.co/allenai/Bwen-8B-Stage1",
         "source_status": "CURRENT"
-      },
-      {
-        "id": "allenai/Bolmo-1B-Stage1",
-        "name": "Bolmo-1B-Stage1",
-        "publisher": "allenai",
-        "licence": "apache-2.0",
-        "published": "2026-08-26T13:16:56+00:00",
-        "url": "https://huggingface.co/allenai/Bolmo-1B-Stage1",
-        "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T15:55:04.435525+00:00",
+    "checked_at": "2026-12-17T15:59:59.197381+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
