@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T13:09:24.233949+00:00",
+  "updated": "2026-12-17T13:14:27.107891+00:00",
   "items": [
+    {
+      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+      "url": "https://wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design",
+      "source": "Wired",
+      "published": "2026-12-17T13:10:27+00:00",
+      "retrieved_at": "2026-12-17T13:14:23.981890+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "1ebc7f75f33d5b55156745ae"
+    },
     {
       "title": "Open models had a moment this year: Here's what you need to know about them.",
       "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8f58464ef8477af627bec4ab"
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI",
-      "published": "2026-12-08T08:00:00+00:00",
-      "retrieved_at": "2026-12-08T18:37:43.976177+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "7a7a81099cbbf067d07e766f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T13:09:19.014582+00:00",
+    "checked_at": "2026-12-17T13:14:22.986841+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
