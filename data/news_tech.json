@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:30:13.115668+00:00",
+  "updated": "2026-12-17T16:35:11.282856+00:00",
   "items": [
     {
       "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
@@ -223,23 +223,6 @@
       "story_fingerprint": "5bab85652125756d2f5bf043"
     },
     {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face",
-      "published": "2026-12-17T00:00:00+00:00",
-      "retrieved_at": "2026-12-17T16:30:04.085511+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "905bf76c7a3e6eceedc2ccbb"
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI",
@@ -255,6 +238,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "bf7d916f9698e236bac1a2b1"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "published": "2026-12-17T00:00:00+00:00",
+      "retrieved_at": "2026-12-17T16:30:04.085511+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "905bf76c7a3e6eceedc2ccbb"
     },
     {
       "title": "SmolSwarm: learning to collaborate through self-distillation",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T16:30:03.292679+00:00",
+    "checked_at": "2026-12-17T16:35:04.150996+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
