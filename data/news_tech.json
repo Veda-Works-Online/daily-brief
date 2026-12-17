@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T18:25:04.290527+00:00",
+  "updated": "2026-12-17T18:30:14.612623+00:00",
   "items": [
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T18:29:37+00:00",
+      "retrieved_at": "2026-12-17T18:30:04.607053+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "917a4d6e59be72aaa8bb9068"
+    },
     {
       "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
       "url": "https://wired.com/story/automated-auditing-research-ai-agents-hall-monitors",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "5145a1291bc010cba5afa2c4"
-    },
-    {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T17:00:38+00:00",
-      "retrieved_at": "2026-12-08T17:21:37.892692+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c905fe06df57fc31f8faa060"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T18:24:58.485552+00:00",
+    "checked_at": "2026-12-17T18:30:04.357201+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
