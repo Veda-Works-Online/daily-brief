@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:52:14.255008+00:00",
+  "updated": "2026-12-17T01:57:21.831362+00:00",
   "regions": {
     "us": [
       {
@@ -13805,26 +13805,26 @@
         "sector": "Index / China Equities",
         "currency": "CNY",
         "marketCap": null,
-        "changePercent": 0.76,
-        "indexValue": 10888.43,
+        "changePercent": 0.7,
+        "indexValue": 10881.53,
         "legacy_snapshot": {
           "indexValue": 13815.359,
           "marketCap": null,
           "changePercent": 0.29362687
         },
-        "absoluteChange": 82.24,
+        "absoluteChange": 75.34,
         "previousClose": 10806.19,
         "dayHigh": null,
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
         "validation_status": "INDICATIVE",
-        "source_timestamp": "2026-12-17T01:52:03+00:00",
+        "source_timestamp": "2026-12-17T01:57:03+00:00",
         "market_status": "UNKNOWN",
         "validationStatus": "INDICATIVE",
         "verification_version": 1,
         "source": "Eastmoney",
-        "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
+        "retrieved_at": "2026-12-17T01:57:06.161263+00:00",
         "quote_currency": "CNY",
         "exchange": "SHZ",
         "market_timezone": "Asia/Shanghai",
@@ -13837,9 +13837,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Eastmoney",
-            "source_timestamp": "2026-12-17T01:52:03+00:00",
-            "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
-            "decimal": "10888.43",
+            "source_timestamp": "2026-12-17T01:57:03+00:00",
+            "retrieved_at": "2026-12-17T01:57:06.161263+00:00",
+            "decimal": "10881.53",
             "currency": null,
             "verification_sources": []
           },
@@ -13850,9 +13850,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Eastmoney",
-            "source_timestamp": "2026-12-17T01:52:03+00:00",
-            "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
-            "decimal": "0.76",
+            "source_timestamp": "2026-12-17T01:57:03+00:00",
+            "retrieved_at": "2026-12-17T01:57:06.161263+00:00",
+            "decimal": "0.7",
             "currency": null,
             "verification_sources": []
           },
@@ -13860,9 +13860,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Eastmoney",
-            "source_timestamp": "2026-12-17T01:52:03+00:00",
-            "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
-            "decimal": "82.24",
+            "source_timestamp": "2026-12-17T01:57:03+00:00",
+            "retrieved_at": "2026-12-17T01:57:06.161263+00:00",
+            "decimal": "75.34",
             "currency": null,
             "verification_sources": []
           },
@@ -13870,8 +13870,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Eastmoney",
-            "source_timestamp": "2026-12-17T01:52:03+00:00",
-            "retrieved_at": "2026-12-17T01:52:05.713456+00:00",
+            "source_timestamp": "2026-12-17T01:57:03+00:00",
+            "retrieved_at": "2026-12-17T01:57:06.161263+00:00",
             "decimal": "10806.19",
             "currency": null,
             "verification_sources": []
@@ -13889,10 +13889,10 @@
             "validation_status": "DATA_UNAVAILABLE"
           }
         },
-        "sourceTimestamp": "2026-12-17T01:52:03+00:00",
+        "sourceTimestamp": "2026-12-17T01:57:03+00:00",
         "marketStatus": "UNKNOWN",
         "marketTimezone": "Asia/Shanghai",
-        "retrievedAt": "2026-12-17T01:52:05.713456+00:00",
+        "retrievedAt": "2026-12-17T01:57:06.161263+00:00",
         "country": "CN",
         "country_basis": "listing exchange; not issuer domicile",
         "value_unit": "index points",
@@ -14026,7 +14026,7 @@
         },
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:52:13.831571+00:00",
+          "checked_at": "2026-12-17T01:57:21.374862+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14154,7 +14154,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:52:13.831628+00:00",
+          "checked_at": "2026-12-17T01:57:21.374930+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14278,7 +14278,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:52:13.831678+00:00",
+          "checked_at": "2026-12-17T01:57:21.374982+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14402,7 +14402,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:52:13.831728+00:00",
+          "checked_at": "2026-12-17T01:57:21.375032+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14454,7 +14454,7 @@
         "source_date": "2026-12-17",
         "source_timestamp": "2026-12-17T00:00:00+05:30",
         "timestamp_scope": "Source publishes date only",
-        "retrieved_at": "2026-12-17T01:52:13.831734+00:00"
+        "retrieved_at": "2026-12-17T01:57:21.375037+00:00"
       },
       {
         "ticker": "NG=F",
@@ -14571,7 +14571,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:52:14.249325+00:00",
+          "checked_at": "2026-12-17T01:57:21.825513+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14695,7 +14695,7 @@
         },
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:52:14.249387+00:00",
+          "checked_at": "2026-12-17T01:57:21.825568+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14819,7 +14819,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:52:14.249445+00:00",
+          "checked_at": "2026-12-17T01:57:21.825620+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14943,7 +14943,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T01:52:14.249507+00:00",
+          "checked_at": "2026-12-17T01:57:21.825685+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -15579,7 +15579,7 @@
   },
   "refresh_interval_seconds": 300,
   "refresh": {
-    "completed_at": "2026-12-17T01:52:14.255037+00:00",
+    "completed_at": "2026-12-17T01:57:21.831419+00:00",
     "interval_seconds": 300,
     "stale_count": 86,
     "unavailable_count": 0
