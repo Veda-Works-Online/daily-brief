@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T18:40:12.666719+00:00",
+  "updated": "2026-12-17T18:45:02.711766+00:00",
   "items": [
+    {
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "url": "https://wired.com/story/mistral-nano-flash-5-ai-models-china",
+      "source": "Wired",
+      "published": "2026-12-17T18:42:51+00:00",
+      "retrieved_at": "2026-12-17T18:44:58.956094+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c3208a7eb8d6e229a9a08a9a"
+    },
     {
       "title": "Mistral takes aim at China’s open AI dominance with two new models",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "7bf841b314c9ac4418d5ef65"
-    },
-    {
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
-      "source": "Ars Technica AI",
-      "published": "2026-12-08T17:14:00+00:00",
-      "retrieved_at": "2026-12-08T17:21:38.599469+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "5145a1291bc010cba5afa2c4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T18:40:03.837329+00:00",
+    "checked_at": "2026-12-17T18:44:57.748351+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
