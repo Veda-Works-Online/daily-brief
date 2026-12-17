@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T18:15:02.942135+00:00",
+  "updated": "2026-12-17T18:20:13.167428+00:00",
   "items": [
+    {
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "url": "https://wired.com/story/automated-auditing-research-ai-agents-hall-monitors",
+      "source": "Wired",
+      "published": "2026-12-17T18:16:09+00:00",
+      "retrieved_at": "2026-12-17T18:20:05.612850+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e59c7403ca53fb0f24fc3038"
+    },
     {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c905fe06df57fc31f8faa060"
-    },
-    {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "source": "Google AI",
-      "published": "2026-12-08T17:00:00+00:00",
-      "retrieved_at": "2026-12-08T17:06:44.941593+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "582a94f5f4bef1f357b7af52"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T18:14:58.005212+00:00",
+    "checked_at": "2026-12-17T18:20:04.426989+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
