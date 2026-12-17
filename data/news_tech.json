@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T09:59:21.323879+00:00",
+  "updated": "2026-12-17T10:04:30.691222+00:00",
   "items": [
+    {
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "url": "https://wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
+      "source": "Wired",
+      "published": "2026-12-17T10:00:00+00:00",
+      "retrieved_at": "2026-12-17T10:04:25.625658+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "79b98d0aaa50fe6e938d3edd"
+    },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "031373f3da13bd3389a87a9a"
-    },
-    {
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face",
-      "published": "2026-12-08T00:00:00+00:00",
-      "retrieved_at": "2026-12-08T07:34:34.344994+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "5f74b2d088a1a8280356f5bc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T09:59:17.318252+00:00",
+    "checked_at": "2026-12-17T10:04:24.693032+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
