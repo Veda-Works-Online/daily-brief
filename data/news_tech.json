@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T18:45:02.711766+00:00",
+  "updated": "2026-12-17T18:50:13.065829+00:00",
   "items": [
+    {
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law",
+      "source": "Ars Technica",
+      "published": "2026-12-17T18:46:25+00:00",
+      "retrieved_at": "2026-12-17T18:50:05.216378+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "143ae1e814a22fa219cbda3a"
+    },
     {
       "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
       "url": "https://wired.com/story/mistral-nano-flash-5-ai-models-china",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d0dc29db63d2de87be8e188a"
-    },
-    {
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says",
-      "source": "Ars Technica AI",
-      "published": "2026-12-08T17:53:05+00:00",
-      "retrieved_at": "2026-12-08T18:12:52.066952+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7bf841b314c9ac4418d5ef65"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T18:44:57.748351+00:00",
+    "checked_at": "2026-12-17T18:50:03.980631+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
