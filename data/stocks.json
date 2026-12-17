@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:31:15.922045+00:00",
+  "updated": "2026-12-17T19:36:09.146806+00:00",
   "regions": {
     "us": [
       {
@@ -129,8 +129,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960481+00:00",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015259+00:00",
             "decimal": "225.635",
             "currency": "USD",
             "verification_sources": []
@@ -139,8 +139,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960481+00:00",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015259+00:00",
             "decimal": "211.57",
             "currency": "USD",
             "verification_sources": []
@@ -313,8 +313,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960499+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015277+00:00",
             "decimal": "203.29",
             "currency": "USD",
             "verification_sources": []
@@ -323,8 +323,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960499+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015277+00:00",
             "decimal": "198.6105",
             "currency": "USD",
             "verification_sources": []
@@ -522,8 +522,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960502+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015281+00:00",
             "decimal": "501.74",
             "currency": "USD",
             "verification_sources": []
@@ -532,8 +532,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960502+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015281+00:00",
             "decimal": "471.96",
             "currency": "USD",
             "verification_sources": []
@@ -601,7 +601,7 @@
         "indexValue": 266.10,
         "absoluteChange": 3.53,
         "previousClose": 262.57,
-        "dayHigh": 279.99,
+        "dayHigh": 280.16,
         "dayLow": 270.91,
         "volume": null,
         "marketCapUSD": 3250000000000.00,
@@ -718,9 +718,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960504+00:00",
-            "decimal": "279.99",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015290+00:00",
+            "decimal": "280.16",
             "currency": "USD",
             "verification_sources": []
           },
@@ -728,8 +728,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960504+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015290+00:00",
             "decimal": "270.91",
             "currency": "USD",
             "verification_sources": []
@@ -914,8 +914,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960507+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015294+00:00",
             "decimal": "260.3",
             "currency": "USD",
             "verification_sources": []
@@ -924,8 +924,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960507+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015294+00:00",
             "decimal": "253.87",
             "currency": "USD",
             "verification_sources": []
@@ -1110,8 +1110,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960509+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015297+00:00",
             "decimal": "329.9",
             "currency": "USD",
             "verification_sources": []
@@ -1120,8 +1120,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960509+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015297+00:00",
             "decimal": "324.96",
             "currency": "USD",
             "verification_sources": []
@@ -1306,8 +1306,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:25+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960512+00:00",
+            "source_timestamp": "2026-12-17T19:35:23+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015301+00:00",
             "decimal": "325.68",
             "currency": "USD",
             "verification_sources": []
@@ -1316,8 +1316,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:25+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960512+00:00",
+            "source_timestamp": "2026-12-17T19:35:23+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015301+00:00",
             "decimal": "317.81644",
             "currency": "USD",
             "verification_sources": []
@@ -1385,7 +1385,7 @@
         "indexValue": 122.52,
         "absoluteChange": -1.04,
         "previousClose": 123.56,
-        "dayHigh": 127.775,
+        "dayHigh": 127.84,
         "dayLow": 122.265,
         "volume": null,
         "marketCapUSD": 30860000000.00,
@@ -1502,9 +1502,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960517+00:00",
-            "decimal": "127.775",
+            "source_timestamp": "2026-12-17T19:35:16+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015305+00:00",
+            "decimal": "127.84",
             "currency": "USD",
             "verification_sources": []
           },
@@ -1512,8 +1512,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960517+00:00",
+            "source_timestamp": "2026-12-17T19:35:16+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015305+00:00",
             "decimal": "122.265",
             "currency": "USD",
             "verification_sources": []
@@ -1698,8 +1698,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960521+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015308+00:00",
             "decimal": "385.78",
             "currency": "USD",
             "verification_sources": []
@@ -1708,8 +1708,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960521+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015308+00:00",
             "decimal": "368.0",
             "currency": "USD",
             "verification_sources": []
@@ -1894,8 +1894,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960523+00:00",
+            "source_timestamp": "2026-12-17T19:35:25+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015311+00:00",
             "decimal": "125.83",
             "currency": "USD",
             "verification_sources": []
@@ -1904,8 +1904,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960523+00:00",
+            "source_timestamp": "2026-12-17T19:35:25+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015311+00:00",
             "decimal": "120.245",
             "currency": "USD",
             "verification_sources": []
@@ -2095,8 +2095,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960525+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015314+00:00",
             "decimal": "330.455",
             "currency": "USD",
             "verification_sources": []
@@ -2105,8 +2105,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960525+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015314+00:00",
             "decimal": "320.97",
             "currency": "USD",
             "verification_sources": []
@@ -2291,8 +2291,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:25+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960528+00:00",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015316+00:00",
             "decimal": "83.84",
             "currency": "USD",
             "verification_sources": []
@@ -2301,8 +2301,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:25+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960528+00:00",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015316+00:00",
             "decimal": "81.7168",
             "currency": "USD",
             "verification_sources": []
@@ -2487,8 +2487,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960530+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015318+00:00",
             "decimal": "58.215",
             "currency": "USD",
             "verification_sources": []
@@ -2497,8 +2497,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960530+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015318+00:00",
             "decimal": "54.87",
             "currency": "USD",
             "verification_sources": []
@@ -2683,8 +2683,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960533+00:00",
+            "source_timestamp": "2026-12-17T19:35:26+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015322+00:00",
             "decimal": "712.45",
             "currency": "USD",
             "verification_sources": []
@@ -2693,8 +2693,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960533+00:00",
+            "source_timestamp": "2026-12-17T19:35:26+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015322+00:00",
             "decimal": "687.5",
             "currency": "USD",
             "verification_sources": []
@@ -2879,8 +2879,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960538+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015326+00:00",
             "decimal": "844.63",
             "currency": "USD",
             "verification_sources": []
@@ -2889,8 +2889,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960538+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015326+00:00",
             "decimal": "811.67",
             "currency": "USD",
             "verification_sources": []
@@ -3075,8 +3075,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960540+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015329+00:00",
             "decimal": "441.9599",
             "currency": "USD",
             "verification_sources": []
@@ -3085,8 +3085,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960540+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015329+00:00",
             "decimal": "431.2",
             "currency": "USD",
             "verification_sources": []
@@ -3271,8 +3271,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960542+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015332+00:00",
             "decimal": "138.4",
             "currency": "USD",
             "verification_sources": []
@@ -3281,8 +3281,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960542+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015332+00:00",
             "decimal": "130.39",
             "currency": "USD",
             "verification_sources": []
@@ -3467,8 +3467,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960545+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015334+00:00",
             "decimal": "120.982",
             "currency": "USD",
             "verification_sources": []
@@ -3477,8 +3477,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960545+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015334+00:00",
             "decimal": "116.491",
             "currency": "USD",
             "verification_sources": []
@@ -3546,7 +3546,7 @@
         "indexValue": 156.80,
         "absoluteChange": -4.30,
         "previousClose": 161.1,
-        "dayHigh": 158.58,
+        "dayHigh": 158.66,
         "dayLow": 155.825,
         "volume": null,
         "marketCapUSD": 124680000000.00,
@@ -3663,9 +3663,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960547+00:00",
-            "decimal": "158.58",
+            "source_timestamp": "2026-12-17T19:35:23+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015336+00:00",
+            "decimal": "158.66",
             "currency": "USD",
             "verification_sources": []
           },
@@ -3673,8 +3673,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960547+00:00",
+            "source_timestamp": "2026-12-17T19:35:23+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015336+00:00",
             "decimal": "155.825",
             "currency": "USD",
             "verification_sources": []
@@ -3859,8 +3859,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960549+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015339+00:00",
             "decimal": "98.44",
             "currency": "USD",
             "verification_sources": []
@@ -3869,8 +3869,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960549+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015339+00:00",
             "decimal": "93.1",
             "currency": "USD",
             "verification_sources": []
@@ -4055,8 +4055,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:21+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960552+00:00",
+            "source_timestamp": "2026-12-17T19:34:32+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015342+00:00",
             "decimal": "196.55",
             "currency": "USD",
             "verification_sources": []
@@ -4065,8 +4065,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:21+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960552+00:00",
+            "source_timestamp": "2026-12-17T19:34:32+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015342+00:00",
             "decimal": "193.13",
             "currency": "USD",
             "verification_sources": []
@@ -4251,8 +4251,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960554+00:00",
+            "source_timestamp": "2026-12-17T19:35:20+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015344+00:00",
             "decimal": "166.7194",
             "currency": "USD",
             "verification_sources": []
@@ -4261,8 +4261,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:27+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960554+00:00",
+            "source_timestamp": "2026-12-17T19:35:20+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015344+00:00",
             "decimal": "155.88",
             "currency": "USD",
             "verification_sources": []
@@ -4447,8 +4447,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:03+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960557+00:00",
+            "source_timestamp": "2026-12-17T19:30:53+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015347+00:00",
             "decimal": "12.0947",
             "currency": "USD",
             "verification_sources": []
@@ -4457,8 +4457,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:03+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960557+00:00",
+            "source_timestamp": "2026-12-17T19:30:53+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015347+00:00",
             "decimal": "11.62",
             "currency": "USD",
             "verification_sources": []
@@ -4643,8 +4643,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:25+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960559+00:00",
+            "source_timestamp": "2026-12-17T19:35:26+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015350+00:00",
             "decimal": "291.11",
             "currency": "USD",
             "verification_sources": []
@@ -4653,8 +4653,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:25+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960559+00:00",
+            "source_timestamp": "2026-12-17T19:35:26+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015350+00:00",
             "decimal": "282.485",
             "currency": "USD",
             "verification_sources": []
@@ -4839,8 +4839,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960562+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015352+00:00",
             "decimal": "151.8",
             "currency": "USD",
             "verification_sources": []
@@ -4849,8 +4849,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960562+00:00",
+            "source_timestamp": "2026-12-17T19:35:29+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015352+00:00",
             "decimal": "145.71",
             "currency": "USD",
             "verification_sources": []
@@ -5035,8 +5035,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960567+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015354+00:00",
             "decimal": "381.11",
             "currency": "USD",
             "verification_sources": []
@@ -5045,8 +5045,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960567+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015354+00:00",
             "decimal": "371.08",
             "currency": "USD",
             "verification_sources": []
@@ -5122,7 +5122,7 @@
         "validationStatus": "STALE",
         "absoluteChange": 4.50,
         "previousClose": 129.22,
-        "dayHigh": 138.83,
+        "dayHigh": 139.2,
         "dayLow": 129.97,
         "volume": null,
         "marketCapUSD": 1750000000000.00,
@@ -5234,9 +5234,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960569+00:00",
-            "decimal": "138.83",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015357+00:00",
+            "decimal": "139.2",
             "currency": "USD",
             "verification_sources": []
           },
@@ -5244,8 +5244,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:29+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960569+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015357+00:00",
             "decimal": "129.97",
             "currency": "USD",
             "verification_sources": []
@@ -5429,8 +5429,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:17+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960572+00:00",
+            "source_timestamp": "2026-12-17T19:35:15+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015360+00:00",
             "decimal": "84.24",
             "currency": "USD",
             "verification_sources": []
@@ -5439,8 +5439,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:17+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960572+00:00",
+            "source_timestamp": "2026-12-17T19:35:15+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015360+00:00",
             "decimal": "83.3401",
             "currency": "USD",
             "verification_sources": []
@@ -5503,7 +5503,7 @@
         "name": "Samsung Electronics",
         "sector": "Memory chips",
         "currency": "USD",
-        "marketCap": 846838114127.6386330929887482943488,
+        "marketCap": 846749722278.1393753681212582105020,
         "changePercent": 1.3395457,
         "indexValue": 174000.00,
         "legacy_snapshot": {
@@ -5516,7 +5516,7 @@
         "dayHigh": null,
         "dayLow": null,
         "volume": null,
-        "marketCapUSD": 846838114127.6386330929887482943488,
+        "marketCapUSD": 846749722278.1393753681212582105020,
         "validation_status": "STALE",
         "source_timestamp": "2026-12-16T06:30:19+00:00",
         "market_status": "CLOSED",
@@ -5558,7 +5558,7 @@
             "source": "Google Finance",
             "source_timestamp": "2026-12-16T06:30:19+00:00",
             "retrieved_at": "2026-12-16T19:11:07.466906+00:00",
-            "decimal": "846838114127.6386330929887482943488",
+            "decimal": "846749722278.1393753681212582105020",
             "currency": "USD",
             "verification_sources": [],
             "display_resolution": 10000000000.00,
@@ -5568,7 +5568,7 @@
             "reference": "https://www.google.com/finance/quote/005930:KRX",
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE",
             "calculation": "FX conversion",
-            "fx_source_timestamp": "2026-12-17T19:30:22+00:00",
+            "fx_source_timestamp": "2026-12-17T19:35:21+00:00",
             "fx_source": "Yahoo Finance",
             "trading_session": {
               "date": "2026-12-16",
@@ -5644,7 +5644,7 @@
             "source": "Google Finance",
             "source_timestamp": "2026-12-16T06:30:19+00:00",
             "retrieved_at": "2026-12-16T19:11:07.466906+00:00",
-            "decimal": "846838114127.6386330929887482943488",
+            "decimal": "846749722278.1393753681212582105020",
             "currency": "USD",
             "verification_sources": [],
             "display_resolution": 10000000000.00,
@@ -5662,7 +5662,7 @@
               "source": "Google Finance"
             },
             "calculation": "FX conversion",
-            "fx_source_timestamp": "2026-12-17T19:30:22+00:00",
+            "fx_source_timestamp": "2026-12-17T19:35:21+00:00",
             "fx_source": "Yahoo Finance"
           }
         },
@@ -5715,16 +5715,16 @@
             "source": "Google Finance"
           }
         },
-        "fxRate": 1341.13,
-        "fxTimestamp": "2026-12-17T19:30:22+00:00",
+        "fxRate": 1341.27,
+        "fxTimestamp": "2026-12-17T19:35:21+00:00",
         "fxValidation": "STALE",
         "fx_metadata": {
           "base_currency": "USD",
           "quote_currency": "KRW",
-          "source_timestamp": "2026-12-17T19:30:22+00:00",
+          "source_timestamp": "2026-12-17T19:35:21+00:00",
           "source": "Yahoo Finance",
           "market_cap_source_timestamp": "2026-12-16T06:30:19+00:00",
-          "timestamp_skew_seconds": 133203.0,
+          "timestamp_skew_seconds": 133502.0,
           "calculation": "nativeMarketCap / units_of_native_currency_per_USD",
           "decimal_precision": 34
         }
@@ -5734,7 +5734,7 @@
         "name": "Tencent",
         "sector": "Gaming / AI",
         "currency": "USD",
-        "marketCap": 396994585044.9203840763046569634893,
+        "marketCap": 397002693490.9429771372403844926408,
         "changePercent": -0.8685582,
         "indexValue": 342.40,
         "legacy_snapshot": {
@@ -5747,7 +5747,7 @@
         "dayHigh": 343.4,
         "dayLow": 337.6,
         "volume": null,
-        "marketCapUSD": 396994585044.9203840763046569634893,
+        "marketCapUSD": 397002693490.9429771372403844926408,
         "validation_status": "STALE",
         "source_timestamp": "2026-12-16T08:08:24+00:00",
         "market_status": "CLOSED",
@@ -5791,7 +5791,7 @@
             "source": "Google Finance",
             "source_timestamp": "2026-12-16T08:08:24+00:00",
             "retrieved_at": "2026-12-16T19:21:08.452663+00:00",
-            "decimal": "396994585044.9203840763046569634893",
+            "decimal": "397002693490.9429771372403844926408",
             "currency": "USD",
             "verification_sources": [],
             "display_resolution": 10000000000.00,
@@ -5801,7 +5801,7 @@
             "reference": "https://www.google.com/finance/quote/0700:HKG",
             "retention_reason": "GOOGLE_QUOTE_UNAVAILABLE",
             "calculation": "FX conversion",
-            "fx_source_timestamp": "2026-12-17T19:30:28+00:00",
+            "fx_source_timestamp": "2026-12-17T19:35:28+00:00",
             "fx_source": "Yahoo Finance",
             "trading_session": {
               "date": "2026-12-16",
@@ -5867,7 +5867,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:09:08+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960577+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015365+00:00",
             "decimal": "343.4",
             "currency": "HKD",
             "verification_sources": []
@@ -5877,7 +5877,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:09:08+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960577+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015365+00:00",
             "decimal": "337.6",
             "currency": "HKD",
             "verification_sources": []
@@ -5891,7 +5891,7 @@
             "source": "Google Finance",
             "source_timestamp": "2026-12-16T08:08:24+00:00",
             "retrieved_at": "2026-12-16T19:21:08.452663+00:00",
-            "decimal": "396994585044.9203840763046569634893",
+            "decimal": "397002693490.9429771372403844926408",
             "currency": "USD",
             "verification_sources": [],
             "display_resolution": 10000000000.00,
@@ -5909,7 +5909,7 @@
               "source": "Google Finance"
             },
             "calculation": "FX conversion",
-            "fx_source_timestamp": "2026-12-17T19:30:28+00:00",
+            "fx_source_timestamp": "2026-12-17T19:35:28+00:00",
             "fx_source": "Yahoo Finance"
           }
         },
@@ -5960,16 +5960,16 @@
             "source": "Google Finance"
           }
         },
-        "fxRate": 7.83386,
-        "fxTimestamp": "2026-12-17T19:30:28+00:00",
+        "fxRate": 7.8337,
+        "fxTimestamp": "2026-12-17T19:35:28+00:00",
         "fxValidation": "STALE",
         "fx_metadata": {
           "base_currency": "USD",
           "quote_currency": "HKD",
-          "source_timestamp": "2026-12-17T19:30:28+00:00",
+          "source_timestamp": "2026-12-17T19:35:28+00:00",
           "source": "Yahoo Finance",
           "market_cap_source_timestamp": "2026-12-16T08:08:24+00:00",
-          "timestamp_skew_seconds": 127324.0,
+          "timestamp_skew_seconds": 127624.0,
           "calculation": "nativeMarketCap / units_of_native_currency_per_USD",
           "decimal_precision": 34
         }
@@ -6106,8 +6106,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960582+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015368+00:00",
             "decimal": "355.82",
             "currency": "USD",
             "verification_sources": []
@@ -6116,8 +6116,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960582+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015368+00:00",
             "decimal": "343.7",
             "currency": "USD",
             "verification_sources": []
@@ -6304,7 +6304,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960584+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015370+00:00",
             "decimal": "2429.6",
             "currency": "INR",
             "verification_sources": []
@@ -6314,7 +6314,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960584+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015370+00:00",
             "decimal": "2388.1",
             "currency": "INR",
             "verification_sources": []
@@ -6477,7 +6477,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960587+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015373+00:00",
             "decimal": "1135.4",
             "currency": "INR",
             "verification_sources": []
@@ -6487,7 +6487,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960587+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015373+00:00",
             "decimal": "1110.1",
             "currency": "INR",
             "verification_sources": []
@@ -6647,7 +6647,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960592+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015376+00:00",
             "decimal": "1842.0",
             "currency": "INR",
             "verification_sources": []
@@ -6657,7 +6657,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960592+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015376+00:00",
             "decimal": "1810.5",
             "currency": "INR",
             "verification_sources": []
@@ -6817,7 +6817,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960594+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015379+00:00",
             "decimal": "192.3",
             "currency": "INR",
             "verification_sources": []
@@ -6827,7 +6827,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960594+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015379+00:00",
             "decimal": "189.14",
             "currency": "INR",
             "verification_sources": []
@@ -6993,7 +6993,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:04+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960597+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015382+00:00",
             "decimal": "523.0",
             "currency": "INR",
             "verification_sources": []
@@ -7003,7 +7003,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:04+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960597+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015382+00:00",
             "decimal": "514.15",
             "currency": "INR",
             "verification_sources": []
@@ -7165,7 +7165,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960599+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015384+00:00",
             "decimal": "9669.0",
             "currency": "INR",
             "verification_sources": []
@@ -7175,7 +7175,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960599+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015384+00:00",
             "decimal": "9505.0",
             "currency": "INR",
             "verification_sources": []
@@ -7346,7 +7346,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960602+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015387+00:00",
             "decimal": "872.75",
             "currency": "INR",
             "verification_sources": []
@@ -7356,7 +7356,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960602+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015387+00:00",
             "decimal": "850.4",
             "currency": "INR",
             "verification_sources": []
@@ -7521,7 +7521,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960605+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015390+00:00",
             "decimal": "1924.8",
             "currency": "INR",
             "verification_sources": []
@@ -7531,7 +7531,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960605+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015390+00:00",
             "decimal": "1870.7",
             "currency": "INR",
             "verification_sources": []
@@ -7696,7 +7696,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960607+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015393+00:00",
             "decimal": "2040.0",
             "currency": "INR",
             "verification_sources": []
@@ -7706,7 +7706,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960607+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015393+00:00",
             "decimal": "1998.2",
             "currency": "INR",
             "verification_sources": []
@@ -7873,7 +7873,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960610+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015396+00:00",
             "decimal": "12790.0",
             "currency": "INR",
             "verification_sources": []
@@ -7883,7 +7883,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960610+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015396+00:00",
             "decimal": "12519.0",
             "currency": "INR",
             "verification_sources": []
@@ -8046,7 +8046,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960613+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015399+00:00",
             "decimal": "1398.5",
             "currency": "INR",
             "verification_sources": []
@@ -8056,7 +8056,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960613+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015399+00:00",
             "decimal": "1365.3",
             "currency": "INR",
             "verification_sources": []
@@ -8227,7 +8227,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:59+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960616+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015401+00:00",
             "decimal": "3405.0",
             "currency": "INR",
             "verification_sources": []
@@ -8237,7 +8237,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:59+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960616+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015401+00:00",
             "decimal": "3323.9",
             "currency": "INR",
             "verification_sources": []
@@ -8402,7 +8402,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960619+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015404+00:00",
             "decimal": "3309.0",
             "currency": "INR",
             "verification_sources": []
@@ -8412,7 +8412,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960619+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015404+00:00",
             "decimal": "3105.1",
             "currency": "INR",
             "verification_sources": []
@@ -8579,7 +8579,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960622+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015407+00:00",
             "decimal": "1463.4",
             "currency": "INR",
             "verification_sources": []
@@ -8589,7 +8589,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960622+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015407+00:00",
             "decimal": "1432.6",
             "currency": "INR",
             "verification_sources": []
@@ -8752,7 +8752,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960636+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015410+00:00",
             "decimal": "878.05",
             "currency": "INR",
             "verification_sources": []
@@ -8762,7 +8762,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960636+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015410+00:00",
             "decimal": "858.0",
             "currency": "INR",
             "verification_sources": []
@@ -8927,7 +8927,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960640+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015413+00:00",
             "decimal": "5293.0",
             "currency": "INR",
             "verification_sources": []
@@ -8937,7 +8937,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960640+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015413+00:00",
             "decimal": "5220.0",
             "currency": "INR",
             "verification_sources": []
@@ -9102,7 +9102,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960643+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015416+00:00",
             "decimal": "1117.5",
             "currency": "INR",
             "verification_sources": []
@@ -9112,7 +9112,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960643+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015416+00:00",
             "decimal": "1093.4",
             "currency": "INR",
             "verification_sources": []
@@ -9277,7 +9277,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960646+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015419+00:00",
             "decimal": "5739.0",
             "currency": "INR",
             "verification_sources": []
@@ -9287,7 +9287,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960646+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015419+00:00",
             "decimal": "5616.0",
             "currency": "INR",
             "verification_sources": []
@@ -9450,7 +9450,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960648+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015422+00:00",
             "decimal": "212.65",
             "currency": "INR",
             "verification_sources": []
@@ -9460,7 +9460,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:29.960648+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.015422+00:00",
             "decimal": "208.5",
             "currency": "INR",
             "verification_sources": []
@@ -9628,7 +9628,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082217+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129368+00:00",
             "decimal": "1457.0",
             "currency": "INR",
             "verification_sources": []
@@ -9638,7 +9638,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082217+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129368+00:00",
             "decimal": "1404.1",
             "currency": "INR",
             "verification_sources": []
@@ -9809,7 +9809,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:59+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082233+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129383+00:00",
             "decimal": "755.0",
             "currency": "INR",
             "verification_sources": []
@@ -9819,7 +9819,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:59+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082233+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129383+00:00",
             "decimal": "736.25",
             "currency": "INR",
             "verification_sources": []
@@ -9984,7 +9984,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082239+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129389+00:00",
             "decimal": "13615.0",
             "currency": "INR",
             "verification_sources": []
@@ -9994,7 +9994,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082239+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129389+00:00",
             "decimal": "13271.0",
             "currency": "INR",
             "verification_sources": []
@@ -10167,7 +10167,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:02+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082243+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129393+00:00",
             "decimal": "118.29",
             "currency": "INR",
             "verification_sources": []
@@ -10177,7 +10177,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:02+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082243+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129393+00:00",
             "decimal": "116.05",
             "currency": "INR",
             "verification_sources": []
@@ -10346,7 +10346,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:53+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082245+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129395+00:00",
             "decimal": "23060.0",
             "currency": "INR",
             "verification_sources": []
@@ -10356,7 +10356,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:53+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082245+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129395+00:00",
             "decimal": "22600.0",
             "currency": "INR",
             "verification_sources": []
@@ -10534,7 +10534,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:40+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082248+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129398+00:00",
             "decimal": "735.0",
             "currency": "INR",
             "verification_sources": []
@@ -10544,7 +10544,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:40+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082248+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129398+00:00",
             "decimal": "696.6",
             "currency": "INR",
             "verification_sources": []
@@ -10706,7 +10706,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:03+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082250+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129400+00:00",
             "decimal": "304.05",
             "currency": "INR",
             "verification_sources": []
@@ -10716,7 +10716,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:03+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082250+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129400+00:00",
             "decimal": "298.8",
             "currency": "INR",
             "verification_sources": []
@@ -10882,7 +10882,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:38+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082252+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129402+00:00",
             "decimal": "589.0",
             "currency": "INR",
             "verification_sources": []
@@ -10892,7 +10892,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T09:59:38+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082252+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129402+00:00",
             "decimal": "569.8",
             "currency": "INR",
             "verification_sources": []
@@ -11054,7 +11054,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082255+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129404+00:00",
             "decimal": "1247.2",
             "currency": "INR",
             "verification_sources": []
@@ -11064,7 +11064,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082255+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129404+00:00",
             "decimal": "1227.3",
             "currency": "INR",
             "verification_sources": []
@@ -11235,7 +11235,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:02+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082257+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129407+00:00",
             "decimal": "2168.7",
             "currency": "INR",
             "verification_sources": []
@@ -11245,7 +11245,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:02+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082257+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129407+00:00",
             "decimal": "2045.7",
             "currency": "INR",
             "verification_sources": []
@@ -11416,7 +11416,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:00+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082259+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129409+00:00",
             "decimal": "1011.0",
             "currency": "INR",
             "verification_sources": []
@@ -11426,7 +11426,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:00+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082259+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129409+00:00",
             "decimal": "959.0",
             "currency": "INR",
             "verification_sources": []
@@ -11591,7 +11591,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082262+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129411+00:00",
             "decimal": "1092.8",
             "currency": "INR",
             "verification_sources": []
@@ -11601,7 +11601,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082262+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129411+00:00",
             "decimal": "1070.7",
             "currency": "INR",
             "verification_sources": []
@@ -11766,7 +11766,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082265+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129415+00:00",
             "decimal": "220.18",
             "currency": "INR",
             "verification_sources": []
@@ -11776,7 +11776,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082265+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129415+00:00",
             "decimal": "204.62",
             "currency": "INR",
             "verification_sources": []
@@ -11945,7 +11945,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:02+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082268+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129417+00:00",
             "decimal": "604.25",
             "currency": "INR",
             "verification_sources": []
@@ -11955,7 +11955,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:02+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082268+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129417+00:00",
             "decimal": "581.05",
             "currency": "INR",
             "verification_sources": []
@@ -12117,7 +12117,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082270+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129420+00:00",
             "decimal": "2560.0",
             "currency": "INR",
             "verification_sources": []
@@ -12127,7 +12127,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082270+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129420+00:00",
             "decimal": "2482.0",
             "currency": "INR",
             "verification_sources": []
@@ -12292,7 +12292,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082272+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129422+00:00",
             "decimal": "952.9",
             "currency": "INR",
             "verification_sources": []
@@ -12302,7 +12302,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082272+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129422+00:00",
             "decimal": "917.0",
             "currency": "INR",
             "verification_sources": []
@@ -12471,7 +12471,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:02+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082275+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129425+00:00",
             "decimal": "766.25",
             "currency": "INR",
             "verification_sources": []
@@ -12481,7 +12481,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:00:02+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082275+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129425+00:00",
             "decimal": "754.25",
             "currency": "INR",
             "verification_sources": []
@@ -12643,7 +12643,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082278+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129427+00:00",
             "decimal": "190.17",
             "currency": "INR",
             "verification_sources": []
@@ -12653,7 +12653,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082278+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129427+00:00",
             "decimal": "183.73",
             "currency": "INR",
             "verification_sources": []
@@ -12818,7 +12818,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082280+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129430+00:00",
             "decimal": "413.4",
             "currency": "INR",
             "verification_sources": []
@@ -12828,7 +12828,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082280+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129430+00:00",
             "decimal": "401.5",
             "currency": "INR",
             "verification_sources": []
@@ -12893,7 +12893,7 @@
         "validationStatus": "INDICATIVE",
         "verification_version": 1,
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082283+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129433+00:00",
         "quote_currency": "INR",
         "exchange": "BSE",
         "market_timezone": "Asia/Kolkata",
@@ -12907,7 +12907,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:12:20+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082283+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129433+00:00",
             "decimal": "83527.41",
             "currency": "INR",
             "verification_sources": []
@@ -12920,7 +12920,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:12:20+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082283+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129433+00:00",
             "decimal": "-1.270754",
             "currency": "INR",
             "verification_sources": [],
@@ -12933,7 +12933,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:12:20+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082283+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129433+00:00",
             "decimal": "-1075.09",
             "currency": "INR",
             "verification_sources": [],
@@ -12946,7 +12946,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:12:20+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082283+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129433+00:00",
             "decimal": "84602.5",
             "currency": "INR",
             "verification_sources": []
@@ -12956,7 +12956,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:12:20+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082283+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129433+00:00",
             "decimal": "83669.79",
             "currency": "INR",
             "verification_sources": []
@@ -12966,7 +12966,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T10:12:20+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082283+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129433+00:00",
             "decimal": "82946.72",
             "currency": "INR",
             "verification_sources": []
@@ -12981,7 +12981,7 @@
         "sourceTimestamp": "2026-12-17T10:12:20+00:00",
         "marketStatus": "CLOSED",
         "marketTimezone": "Asia/Kolkata",
-        "retrievedAt": "2026-12-17T19:30:30.082283+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129433+00:00",
         "country": "IN",
         "country_basis": "listing exchange; not issuer domicile",
         "value_unit": "index points",
@@ -13026,7 +13026,7 @@
         "validationStatus": "INDICATIVE",
         "verification_version": 1,
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082285+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129435+00:00",
         "quote_currency": "HKD",
         "exchange": "HKG",
         "market_timezone": "Asia/Hong_Kong",
@@ -13042,7 +13042,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082285+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129435+00:00",
             "decimal": "21872.67",
             "currency": "HKD",
             "verification_sources": []
@@ -13055,7 +13055,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082285+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129435+00:00",
             "decimal": "-2.058579",
             "currency": "HKD",
             "verification_sources": [],
@@ -13068,7 +13068,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082285+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129435+00:00",
             "decimal": "-459.73",
             "currency": "HKD",
             "verification_sources": [],
@@ -13081,7 +13081,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082285+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129435+00:00",
             "decimal": "22332.4",
             "currency": "HKD",
             "verification_sources": []
@@ -13091,7 +13091,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082285+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129435+00:00",
             "decimal": "21928.18",
             "currency": "HKD",
             "verification_sources": []
@@ -13101,7 +13101,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:09:34+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082285+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129435+00:00",
             "decimal": "21757.25",
             "currency": "HKD",
             "verification_sources": []
@@ -13116,7 +13116,7 @@
         "sourceTimestamp": "2026-12-17T08:09:34+00:00",
         "marketStatus": "CLOSED",
         "marketTimezone": "Asia/Hong_Kong",
-        "retrievedAt": "2026-12-17T19:30:30.082285+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129435+00:00",
         "country": "HK",
         "country_basis": "listing exchange; not issuer domicile",
         "value_unit": "index points",
@@ -13140,26 +13140,26 @@
         "sector": "Index / US Equities",
         "currency": "USD",
         "marketCap": null,
-        "changePercent": 3.771841,
-        "indexValue": 24332.938,
+        "changePercent": 3.770941,
+        "indexValue": 24332.727,
         "legacy_snapshot": {
           "indexValue": 26506.99,
           "marketCap": null,
           "changePercent": -0.29005826
         },
-        "absoluteChange": 884.440,
+        "absoluteChange": 884.229,
         "previousClose": 23448.498,
         "dayHigh": 24387.111,
         "dayLow": 23860.512,
         "volume": null,
         "marketCapUSD": null,
         "validation_status": "INDICATIVE",
-        "source_timestamp": "2026-12-17T19:30:28+00:00",
+        "source_timestamp": "2026-12-17T19:35:27+00:00",
         "market_status": "OPEN",
         "validationStatus": "INDICATIVE",
         "verification_version": 1,
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082287+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129437+00:00",
         "quote_currency": "USD",
         "exchange": "NIM",
         "market_timezone": "America/New_York",
@@ -13172,9 +13172,9 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082287+00:00",
-            "decimal": "24332.938",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129437+00:00",
+            "decimal": "24332.727",
             "currency": "USD",
             "verification_sources": []
           },
@@ -13185,34 +13185,34 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082287+00:00",
-            "decimal": "3.771841",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129437+00:00",
+            "decimal": "3.770941",
             "currency": "USD",
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
-            "input_price": 24332.938,
+            "input_price": 24332.727,
             "input_previous_close": 23448.498
           },
           "absoluteChange": {
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082287+00:00",
-            "decimal": "884.440",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129437+00:00",
+            "decimal": "884.229",
             "currency": "USD",
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
-            "input_price": 24332.938,
+            "input_price": 24332.727,
             "input_previous_close": 23448.498
           },
           "previousClose": {
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082287+00:00",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129437+00:00",
             "decimal": "23448.498",
             "currency": "USD",
             "verification_sources": []
@@ -13221,8 +13221,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082287+00:00",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129437+00:00",
             "decimal": "24387.111",
             "currency": "USD",
             "verification_sources": []
@@ -13231,8 +13231,8 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082287+00:00",
+            "source_timestamp": "2026-12-17T19:35:27+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129437+00:00",
             "decimal": "23860.512",
             "currency": "USD",
             "verification_sources": []
@@ -13244,10 +13244,10 @@
             "validation_status": "DATA_UNAVAILABLE"
           }
         },
-        "sourceTimestamp": "2026-12-17T19:30:28+00:00",
+        "sourceTimestamp": "2026-12-17T19:35:27+00:00",
         "marketStatus": "OPEN",
         "marketTimezone": "America/New_York",
-        "retrievedAt": "2026-12-17T19:30:30.082287+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129437+00:00",
         "country": "US",
         "country_basis": "listing exchange; not issuer domicile",
         "value_unit": "index points",
@@ -13402,7 +13402,7 @@
         "rejected_observation": {
           "source": "Yahoo Finance",
           "source_timestamp": "2026-12-17T07:00:24+00:00",
-          "retrieved_at": "2026-12-17T19:30:30.082290+00:00"
+          "retrieved_at": "2026-12-17T19:35:30.129440+00:00"
         },
         "quote_quality": "INDICATIVE",
         "error": {
@@ -13435,7 +13435,7 @@
         "validationStatus": "INDICATIVE",
         "verification_version": 1,
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082292+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129442+00:00",
         "quote_currency": "CNY",
         "exchange": "SHZ",
         "market_timezone": "Asia/Shanghai",
@@ -13449,7 +13449,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:29:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082292+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129442+00:00",
             "decimal": "10813.229",
             "currency": "CNY",
             "verification_sources": []
@@ -13462,7 +13462,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:29:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082292+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129442+00:00",
             "decimal": "0.598471",
             "currency": "CNY",
             "verification_sources": [],
@@ -13475,7 +13475,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:29:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082292+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129442+00:00",
             "decimal": "64.329",
             "currency": "CNY",
             "verification_sources": [],
@@ -13488,7 +13488,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:29:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082292+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129442+00:00",
             "decimal": "10748.9",
             "currency": "CNY",
             "verification_sources": []
@@ -13498,7 +13498,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:29:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082292+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129442+00:00",
             "decimal": "10930.454",
             "currency": "CNY",
             "verification_sources": []
@@ -13508,7 +13508,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T08:29:01+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082292+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129442+00:00",
             "decimal": "10800.969",
             "currency": "CNY",
             "verification_sources": []
@@ -13523,7 +13523,7 @@
         "sourceTimestamp": "2026-12-17T08:29:01+00:00",
         "marketStatus": "CLOSED",
         "marketTimezone": "Asia/Shanghai",
-        "retrievedAt": "2026-12-17T19:30:30.082292+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129442+00:00",
         "country": "CN",
         "country_basis": "listing exchange; not issuer domicile",
         "value_unit": "index points",
@@ -13660,7 +13660,7 @@
         },
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T19:31:08.738538+00:00",
+          "checked_at": "2026-12-17T19:36:08.474286+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -13788,7 +13788,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T19:31:08.738641+00:00",
+          "checked_at": "2026-12-17T19:36:08.474373+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -13912,7 +13912,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T19:31:08.738728+00:00",
+          "checked_at": "2026-12-17T19:36:08.474456+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14036,7 +14036,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T19:31:08.738805+00:00",
+          "checked_at": "2026-12-17T19:36:08.474536+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14088,7 +14088,7 @@
         "source_date": "2026-12-18",
         "source_timestamp": "2026-12-18T00:00:00+05:30",
         "timestamp_scope": "Source publishes date only",
-        "retrieved_at": "2026-12-17T19:31:08.738813+00:00"
+        "retrieved_at": "2026-12-17T19:36:08.474544+00:00"
       },
       {
         "ticker": "NG=F",
@@ -14205,7 +14205,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T19:31:15.913329+00:00",
+          "checked_at": "2026-12-17T19:36:09.137900+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14329,7 +14329,7 @@
         },
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T19:31:15.913420+00:00",
+          "checked_at": "2026-12-17T19:36:09.137991+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14453,7 +14453,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T19:31:15.913507+00:00",
+          "checked_at": "2026-12-17T19:36:09.138090+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14466,7 +14466,7 @@
           "decimal": "1257.5",
           "source": "Yahoo Finance",
           "source_timestamp": "2026-12-17T19:19:52+00:00",
-          "retrieved_at": "2026-12-17T19:30:30.082308+00:00",
+          "retrieved_at": "2026-12-17T19:35:30.129459+00:00",
           "max_quote_age_seconds": 1800
         }
       },
@@ -14585,7 +14585,7 @@
         "market_status_basis": "Current session unavailable",
         "futures_source_check": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-17T19:31:15.913817+00:00",
+          "checked_at": "2026-12-17T19:36:09.138358+00:00",
           "reason": "GOOGLE_IDENTITY_MISMATCH",
           "provider": "Google Finance"
         },
@@ -14627,7 +14627,7 @@
         "quote_quality": "INDICATIVE",
         "validation_scope": "Yahoo Finance observation; not independently verified",
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082313+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129464+00:00",
         "source_symbol": "INR=X",
         "base_currency": "USD",
         "quote_currency": "INR",
@@ -14641,7 +14641,7 @@
             "validation_status": "STALE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T16:09:05+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082313+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129464+00:00",
             "decimal": "92.283",
             "currency": "INR",
             "verification_sources": []
@@ -14654,7 +14654,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T16:09:05+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082313+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129464+00:00",
             "decimal": "0.220460",
             "currency": "INR",
             "verification_sources": [],
@@ -14667,7 +14667,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T16:09:05+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082313+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129464+00:00",
             "decimal": "0.203",
             "currency": "INR",
             "verification_sources": [],
@@ -14680,7 +14680,7 @@
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
             "source_timestamp": "2026-12-17T16:09:05+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082313+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129464+00:00",
             "decimal": "92.08",
             "currency": "INR",
             "verification_sources": []
@@ -14699,7 +14699,7 @@
           }
         },
         "sourceTimestamp": "2026-12-17T16:09:05+00:00",
-        "retrievedAt": "2026-12-17T19:30:30.082313+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129464+00:00",
         "marketStatus": "UNKNOWN",
         "marketTimezone": "UTC",
         "rejected_observation": {
@@ -14716,21 +14716,21 @@
         "sector": "EUR to USD",
         "currency": "USD",
         "marketCap": null,
-        "changePercent": 0.428811,
-        "indexValue": 1.0720412,
+        "changePercent": 0.439575,
+        "indexValue": 1.0721561,
         "legacy_snapshot": {
           "indexValue": 1.1627907,
           "marketCap": null,
           "changePercent": 0.023252742
         },
-        "absoluteChange": 0.0045774,
+        "absoluteChange": 0.0046923,
         "previousClose": 1.0674638,
         "dayHigh": null,
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
         "validation_status": "INDICATIVE",
-        "source_timestamp": "2026-12-17T19:29:42+00:00",
+        "source_timestamp": "2026-12-17T19:34:42+00:00",
         "market_status": "UNKNOWN",
         "validationStatus": "INDICATIVE",
         "quote_policy": {
@@ -14741,7 +14741,7 @@
         "quote_quality": "INDICATIVE",
         "validation_scope": "Yahoo Finance observation; not independently verified",
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082315+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129466+00:00",
         "source_symbol": "EURUSD=X",
         "base_currency": "EUR",
         "quote_currency": "USD",
@@ -14754,9 +14754,9 @@
           "indexValue": {
             "validation_status": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:29:42+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082315+00:00",
-            "decimal": "1.0720412",
+            "source_timestamp": "2026-12-17T19:34:42+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129466+00:00",
+            "decimal": "1.0721561",
             "currency": "USD",
             "verification_sources": []
           },
@@ -14767,34 +14767,34 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:29:42+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082315+00:00",
-            "decimal": "0.428811",
+            "source_timestamp": "2026-12-17T19:34:42+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129466+00:00",
+            "decimal": "0.439575",
             "currency": "USD",
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
-            "input_price": 1.0720412,
+            "input_price": 1.0721561,
             "input_previous_close": 1.0674638
           },
           "absoluteChange": {
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:29:42+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082315+00:00",
-            "decimal": "0.0045774",
+            "source_timestamp": "2026-12-17T19:34:42+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129466+00:00",
+            "decimal": "0.0046923",
             "currency": "USD",
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
-            "input_price": 1.0720412,
+            "input_price": 1.0721561,
             "input_previous_close": 1.0674638
           },
           "previousClose": {
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:29:42+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082315+00:00",
+            "source_timestamp": "2026-12-17T19:34:42+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129466+00:00",
             "decimal": "1.0674638",
             "currency": "USD",
             "verification_sources": []
@@ -14812,8 +14812,8 @@
             "validation_status": "DATA_UNAVAILABLE"
           }
         },
-        "sourceTimestamp": "2026-12-17T19:29:42+00:00",
-        "retrievedAt": "2026-12-17T19:30:30.082315+00:00",
+        "sourceTimestamp": "2026-12-17T19:34:42+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129466+00:00",
         "marketStatus": "UNKNOWN",
         "marketTimezone": "UTC",
         "rejected_observation": {
@@ -14830,21 +14830,21 @@
         "sector": "GBP to USD",
         "currency": "USD",
         "marketCap": null,
-        "changePercent": 0.181493,
-        "indexValue": 1.2780696,
+        "changePercent": 0.204546,
+        "indexValue": 1.2783637,
         "legacy_snapshot": {
           "indexValue": 1.353528,
           "marketCap": null,
           "changePercent": -0.060910795
         },
-        "absoluteChange": 0.0023154,
+        "absoluteChange": 0.0026095,
         "previousClose": 1.2757542,
         "dayHigh": null,
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
         "validation_status": "INDICATIVE",
-        "source_timestamp": "2026-12-17T19:29:42+00:00",
+        "source_timestamp": "2026-12-17T19:34:42+00:00",
         "market_status": "UNKNOWN",
         "validationStatus": "INDICATIVE",
         "quote_policy": {
@@ -14855,7 +14855,7 @@
         "quote_quality": "INDICATIVE",
         "validation_scope": "Yahoo Finance observation; not independently verified",
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082317+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129469+00:00",
         "source_symbol": "GBPUSD=X",
         "base_currency": "GBP",
         "quote_currency": "USD",
@@ -14868,9 +14868,9 @@
           "indexValue": {
             "validation_status": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:29:42+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082317+00:00",
-            "decimal": "1.2780696",
+            "source_timestamp": "2026-12-17T19:34:42+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129469+00:00",
+            "decimal": "1.2783637",
             "currency": "USD",
             "verification_sources": []
           },
@@ -14881,34 +14881,34 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:29:42+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082317+00:00",
-            "decimal": "0.181493",
+            "source_timestamp": "2026-12-17T19:34:42+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129469+00:00",
+            "decimal": "0.204546",
             "currency": "USD",
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
-            "input_price": 1.2780696,
+            "input_price": 1.2783637,
             "input_previous_close": 1.2757542
           },
           "absoluteChange": {
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:29:42+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082317+00:00",
-            "decimal": "0.0023154",
+            "source_timestamp": "2026-12-17T19:34:42+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129469+00:00",
+            "decimal": "0.0026095",
             "currency": "USD",
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
-            "input_price": 1.2780696,
+            "input_price": 1.2783637,
             "input_previous_close": 1.2757542
           },
           "previousClose": {
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:29:42+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082317+00:00",
+            "source_timestamp": "2026-12-17T19:34:42+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129469+00:00",
             "decimal": "1.2757542",
             "currency": "USD",
             "verification_sources": []
@@ -14926,8 +14926,8 @@
             "validation_status": "DATA_UNAVAILABLE"
           }
         },
-        "sourceTimestamp": "2026-12-17T19:29:42+00:00",
-        "retrievedAt": "2026-12-17T19:30:30.082317+00:00",
+        "sourceTimestamp": "2026-12-17T19:34:42+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129469+00:00",
         "marketStatus": "UNKNOWN",
         "marketTimezone": "UTC",
         "rejected_observation": {
@@ -14944,21 +14944,21 @@
         "sector": "USD to JPY",
         "currency": "JPY",
         "marketCap": null,
-        "changePercent": -0.427387,
-        "indexValue": 161.455,
+        "changePercent": -0.433555,
+        "indexValue": 161.445,
         "legacy_snapshot": {
           "indexValue": 153.348,
           "marketCap": null,
           "changePercent": -0.6459684
         },
-        "absoluteChange": -0.693,
+        "absoluteChange": -0.703,
         "previousClose": 162.148,
         "dayHigh": null,
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
         "validation_status": "INDICATIVE",
-        "source_timestamp": "2026-12-17T19:30:28+00:00",
+        "source_timestamp": "2026-12-17T19:35:28+00:00",
         "market_status": "UNKNOWN",
         "validationStatus": "INDICATIVE",
         "quote_policy": {
@@ -14969,7 +14969,7 @@
         "quote_quality": "INDICATIVE",
         "validation_scope": "Yahoo Finance observation; not independently verified",
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082320+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129471+00:00",
         "source_symbol": "JPY=X",
         "base_currency": "USD",
         "quote_currency": "JPY",
@@ -14982,9 +14982,9 @@
           "indexValue": {
             "validation_status": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082320+00:00",
-            "decimal": "161.455",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129471+00:00",
+            "decimal": "161.445",
             "currency": "JPY",
             "verification_sources": []
           },
@@ -14995,34 +14995,34 @@
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082320+00:00",
-            "decimal": "-0.427387",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129471+00:00",
+            "decimal": "-0.433555",
             "currency": "JPY",
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
-            "input_price": 161.455,
+            "input_price": 161.445,
             "input_previous_close": 162.148
           },
           "absoluteChange": {
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082320+00:00",
-            "decimal": "-0.693",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129471+00:00",
+            "decimal": "-0.703",
             "currency": "JPY",
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
-            "input_price": 161.455,
+            "input_price": 161.445,
             "input_previous_close": 162.148
           },
           "previousClose": {
             "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T19:30:28+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082320+00:00",
+            "source_timestamp": "2026-12-17T19:35:28+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129471+00:00",
             "decimal": "162.148",
             "currency": "JPY",
             "verification_sources": []
@@ -15040,8 +15040,8 @@
             "validation_status": "DATA_UNAVAILABLE"
           }
         },
-        "sourceTimestamp": "2026-12-17T19:30:28+00:00",
-        "retrievedAt": "2026-12-17T19:30:30.082320+00:00",
+        "sourceTimestamp": "2026-12-17T19:35:28+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129471+00:00",
         "marketStatus": "UNKNOWN",
         "marketTimezone": "UTC",
         "rejected_observation": {
@@ -15058,23 +15058,23 @@
         "sector": "USD to CNY",
         "currency": "CNY",
         "marketCap": null,
-        "changePercent": -0.193726,
-        "indexValue": 6.6975,
+        "changePercent": -0.078981,
+        "indexValue": 6.7052,
         "legacy_snapshot": {
           "indexValue": 6.6989,
           "marketCap": null,
           "changePercent": -0.017875887
         },
-        "absoluteChange": -0.0130,
+        "absoluteChange": -0.0053,
         "previousClose": 6.7105,
         "dayHigh": null,
         "dayLow": null,
         "volume": null,
         "marketCapUSD": null,
-        "validation_status": "STALE",
-        "source_timestamp": "2026-12-17T18:52:18+00:00",
+        "validation_status": "INDICATIVE",
+        "source_timestamp": "2026-12-17T19:32:31+00:00",
         "market_status": "UNKNOWN",
-        "validationStatus": "STALE",
+        "validationStatus": "INDICATIVE",
         "quote_policy": {
           "policy_version": 3,
           "max_quote_age_seconds": 480
@@ -15083,7 +15083,7 @@
         "quote_quality": "INDICATIVE",
         "validation_scope": "Yahoo Finance observation; not independently verified",
         "source": "Yahoo Finance",
-        "retrieved_at": "2026-12-17T19:30:30.082323+00:00",
+        "retrieved_at": "2026-12-17T19:35:30.129475+00:00",
         "source_symbol": "CNY=X",
         "base_currency": "USD",
         "quote_currency": "CNY",
@@ -15094,11 +15094,11 @@
         "market_status_basis": "Source quote does not establish current market session",
         "field_metadata": {
           "indexValue": {
-            "validation_status": "STALE",
+            "validation_status": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T18:52:18+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082323+00:00",
-            "decimal": "6.6975",
+            "source_timestamp": "2026-12-17T19:32:31+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129475+00:00",
+            "decimal": "6.7052",
             "currency": "CNY",
             "verification_sources": []
           },
@@ -15106,37 +15106,37 @@
             "validation_status": "DATA_UNAVAILABLE"
           },
           "changePercent": {
-            "validation_status": "STALE",
+            "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T18:52:18+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082323+00:00",
-            "decimal": "-0.193726",
+            "source_timestamp": "2026-12-17T19:32:31+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129475+00:00",
+            "decimal": "-0.078981",
             "currency": "CNY",
             "verification_sources": [],
             "calculation": "(Yahoo Finance quote / same-source previous close - 1) * 100; rounded to 6 decimal places",
-            "input_price": 6.6975,
+            "input_price": 6.7052,
             "input_previous_close": 6.7105
           },
           "absoluteChange": {
-            "validation_status": "STALE",
+            "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T18:52:18+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082323+00:00",
-            "decimal": "-0.0130",
+            "source_timestamp": "2026-12-17T19:32:31+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129475+00:00",
+            "decimal": "-0.0053",
             "currency": "CNY",
             "verification_sources": [],
             "calculation": "Yahoo Finance quote minus same-source previous close",
-            "input_price": 6.6975,
+            "input_price": 6.7052,
             "input_previous_close": 6.7105
           },
           "previousClose": {
-            "validation_status": "STALE",
+            "validation_status": "INDICATIVE",
             "quality": "INDICATIVE",
             "source": "Yahoo Finance",
-            "source_timestamp": "2026-12-17T18:52:18+00:00",
-            "retrieved_at": "2026-12-17T19:30:30.082323+00:00",
+            "source_timestamp": "2026-12-17T19:32:31+00:00",
+            "retrieved_at": "2026-12-17T19:35:30.129475+00:00",
             "decimal": "6.7105",
             "currency": "CNY",
             "verification_sources": []
@@ -15154,8 +15154,8 @@
             "validation_status": "DATA_UNAVAILABLE"
           }
         },
-        "sourceTimestamp": "2026-12-17T18:52:18+00:00",
-        "retrievedAt": "2026-12-17T19:30:30.082323+00:00",
+        "sourceTimestamp": "2026-12-17T19:32:31+00:00",
+        "retrievedAt": "2026-12-17T19:35:30.129475+00:00",
         "marketStatus": "UNKNOWN",
         "marketTimezone": "UTC",
         "rejected_observation": {
@@ -15175,9 +15175,9 @@
   },
   "refresh_interval_seconds": 300,
   "refresh": {
-    "completed_at": "2026-12-17T19:31:15.922053+00:00",
+    "completed_at": "2026-12-17T19:36:09.146816+00:00",
     "interval_seconds": 300,
-    "stale_count": 80,
+    "stale_count": 79,
     "unavailable_count": 0
   }
 }
