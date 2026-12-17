@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-17T17:30:02.747334+00:00",
+  "updated": "2026-12-17T17:35:07.103071+00:00",
   "items": [
+    {
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts",
+      "source": "TechCrunch",
+      "published": "2026-12-17T17:30:00+00:00",
+      "retrieved_at": "2026-12-17T17:34:59.054030+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "092a2bb1aa74d150fb84f643"
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "published": "2026-12-17T17:00:00+00:00",
+      "retrieved_at": "2026-12-17T17:34:59.008205+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "8c056f4b9ebe0d4d7427726f"
+    },
     {
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
@@ -1872,23 +1906,6 @@
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e38f2444300d814e7e5d93d0"
-    },
-    {
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
@@ -1904,6 +1921,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "871685fd18750e507bc6b169"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e38f2444300d814e7e5d93d0"
     },
     {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8183c665817dbefc39f29f48"
-    },
-    {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
-      "source": "TechCrunch",
-      "published": "2026-12-08T16:00:00+00:00",
-      "retrieved_at": "2026-12-08T16:01:53.156372+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9b6d9063bb2a2c0c63dee952"
-    },
-    {
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T15:47:40+00:00",
-      "retrieved_at": "2026-12-08T15:51:54.157484+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d33951b000e480adf17a45d8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T17:29:57.626640+00:00",
+    "checked_at": "2026-12-17T17:34:57.952017+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
