@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T15:20:13.617581+00:00",
+  "updated": "2026-12-17T15:25:14.946241+00:00",
   "items": [
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T15:21:16+00:00",
+      "retrieved_at": "2026-12-17T15:25:04.893489+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "1f58e76bfbf3f0930395f257"
+    },
     {
       "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
       "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout",
@@ -121,11 +138,11 @@
       "story_fingerprint": "539edc6a5aa5e8c7a730e128"
     },
     {
-      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
       "url": "https://wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
       "source": "Wired",
       "published": "2026-12-17T10:00:00+00:00",
-      "retrieved_at": "2026-12-17T10:04:25.625658+00:00",
+      "retrieved_at": "2026-12-17T15:25:05.766619+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
       "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
       "isAI": true,
@@ -135,7 +152,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "79b98d0aaa50fe6e938d3edd"
+      "story_fingerprint": "c20f5194b9272f880a4cc20e"
     },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "7cedb316fb3abcf3ad2e6eff"
-    },
-    {
-      "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
-      "url": "https://wired.com/review/commodore-callback-8020",
-      "source": "Wired",
-      "published": "2026-12-08T13:00:00+00:00",
-      "retrieved_at": "2026-12-08T13:05:38.571316+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cbd81f1153e4196d4f54f012"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T15:20:02.068547+00:00",
+    "checked_at": "2026-12-17T15:25:04.591763+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
