@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T11:59:37.142139+00:00",
+  "updated": "2026-12-17T12:04:28.765502+00:00",
   "items": [
+    {
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+      "source": "Ars Technica AI",
+      "published": "2026-12-17T12:00:05+00:00",
+      "retrieved_at": "2026-12-17T12:04:25.423078+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "539edc6a5aa5e8c7a730e128"
+    },
     {
       "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
       "url": "https://wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "7a7a81099cbbf067d07e766f"
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "published": "2026-12-08T05:00:00+00:00",
-      "retrieved_at": "2026-12-08T13:31:36.777033+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "031373f3da13bd3389a87a9a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T11:59:33.133352+00:00",
+    "checked_at": "2026-12-17T12:04:24.709389+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
