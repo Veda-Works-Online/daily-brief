@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:35:04.278226+00:00",
+  "updated": "2026-12-17T15:40:03.168895+00:00",
   "items": [
     {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -206,23 +206,6 @@
       "story_fingerprint": "5bab85652125756d2f5bf043"
     },
     {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face",
-      "published": "2026-12-17T00:00:00+00:00",
-      "retrieved_at": "2026-12-17T15:34:58.553758+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "dff8309cc465c468bf69ff2b"
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI",
@@ -238,6 +221,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "bf7d916f9698e236bac1a2b1"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "published": "2026-12-17T00:00:00+00:00",
+      "retrieved_at": "2026-12-17T15:34:58.553758+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "dff8309cc465c468bf69ff2b"
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T15:34:58.081350+00:00",
+    "checked_at": "2026-12-17T15:39:57.824020+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
