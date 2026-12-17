@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T17:50:05.539057+00:00",
+  "updated": "2026-12-17T17:55:03.125891+00:00",
   "items": [
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "published": "2026-12-17T17:52:43+00:00",
+      "retrieved_at": "2026-12-17T17:54:58.543999+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "63d39bbdf35815465c7a869e"
+    },
     {
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "82e7693355fbb6eeb01703d9"
-    },
-    {
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
-      "source": "TechCrunch",
-      "published": "2026-12-08T16:41:00+00:00",
-      "retrieved_at": "2026-12-08T18:27:41.922901+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f909c552c8ec280247406232"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T17:49:57.739735+00:00",
+    "checked_at": "2026-12-17T17:54:58.047601+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
