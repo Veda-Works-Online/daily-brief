@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T14:59:58.197216+00:00",
+  "updated": "2026-12-17T15:05:03.454014+00:00",
   "items": [
+    {
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout",
+      "source": "TechCrunch",
+      "published": "2026-12-17T15:00:00+00:00",
+      "retrieved_at": "2026-12-17T15:04:59.410280+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "7ec173f40bac8a664963bb42"
+    },
     {
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
       "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cbd81f1153e4196d4f54f012"
-    },
-    {
-      "title": "The Best Laptop Backpacks for Work, Travel, and More (2026)",
-      "url": "https://wired.com/story/best-laptop-backpacks",
-      "source": "Wired",
-      "published": "2026-12-08T11:45:00+00:00",
-      "retrieved_at": "2026-12-08T11:50:32.020851+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The wrong bag can aggravate you every single day. These WIRED-tested picks get comfort, capacity, and organization just right.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d9bee488de8bc52dd4d0c320"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T14:59:51.792517+00:00",
+    "checked_at": "2026-12-17T15:04:57.989820+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
