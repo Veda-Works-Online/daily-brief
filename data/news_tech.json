@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T20:56:21.000422+00:00",
+  "updated": "2026-12-17T21:01:17.817160+00:00",
   "items": [
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T20:58:38+00:00",
+      "retrieved_at": "2026-12-17T21:01:09.250344+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "bd491108887d0ed99e73c209"
+    },
     {
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "578672c71109aa424313b70e"
-    },
-    {
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
-      "source": "Ars Technica AI",
-      "published": "2026-12-08T19:53:50+00:00",
-      "retrieved_at": "2026-12-08T19:57:43.538929+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7edb89a52e0c0362f993f485"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T20:56:15.713691+00:00",
+    "checked_at": "2026-12-17T21:01:08.771037+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
