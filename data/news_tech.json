@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T20:51:22.509422+00:00",
+  "updated": "2026-12-17T20:56:21.000422+00:00",
   "items": [
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T20:52:29+00:00",
+      "retrieved_at": "2026-12-17T20:56:16.182832+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "430383504a629b488d8adc27"
+    },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "7edb89a52e0c0362f993f485"
-    },
-    {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T19:45:07+00:00",
-      "retrieved_at": "2026-12-08T19:47:42.429304+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f4737a1d37edb2d91c2bbffe"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T20:51:15.135699+00:00",
+    "checked_at": "2026-12-17T20:56:15.713691+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
