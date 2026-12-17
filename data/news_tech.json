@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-17T19:21:22.634157+00:00",
+  "updated": "2026-12-17T19:26:21.893513+00:00",
   "items": [
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "published": "2026-12-17T19:24:18+00:00",
+      "retrieved_at": "2026-12-17T19:26:16.188222+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "b6db6c9b72b19bca99eaf908"
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "source": "Ars Technica AI",
+      "published": "2026-12-17T19:18:22+00:00",
+      "retrieved_at": "2026-12-17T19:26:16.638609+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "057abc1c5cca35d11996c211"
+    },
     {
       "title": "Google Finance lands on iPhone with a dedicated iOS app",
       "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6c10103d5421db108865e756"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "published": "2026-12-08T18:00:00+00:00",
-      "retrieved_at": "2026-12-08T21:12:42.447954+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "9f42ab7deca88c6267ecb4fb"
-    },
-    {
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T18:00:00+00:00",
-      "retrieved_at": "2026-12-08T18:01:37.799207+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "05b780fa1a3d8714e0894ed9"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T19:21:16.298309+00:00",
+    "checked_at": "2026-12-17T19:26:15.421206+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
