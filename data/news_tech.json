@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:56:24.923284+00:00",
+  "updated": "2026-12-17T20:01:21.598613+00:00",
   "items": [
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -510,6 +510,23 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "539edc6a5aa5e8c7a730e128"
+    },
+    {
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "url": "https://wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
+      "source": "Wired",
+      "published": "2026-12-17T11:45:00+00:00",
+      "retrieved_at": "2026-12-17T20:01:16.750887+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f89615c2dee55acc4b3e04b2"
     },
     {
       "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f4737a1d37edb2d91c2bbffe"
-    },
-    {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "source": "Ars Technica AI",
-      "published": "2026-12-08T19:44:47+00:00",
-      "retrieved_at": "2026-12-08T19:47:42.857483+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a11b837219ef0f83de3a452e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-17T19:56:17.478546+00:00",
+    "checked_at": "2026-12-17T20:01:15.166889+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
