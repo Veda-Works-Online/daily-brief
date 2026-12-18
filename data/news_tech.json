@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T04:57:12.410510+00:00",
+  "updated": "2026-12-18T05:02:19.077624+00:00",
   "items": [
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "published": "2026-12-18T05:00:13+00:00",
+      "retrieved_at": "2026-12-18T05:02:11.845361+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "0208ae1ef2b06cd4ecdd589c"
+    },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "51a76c55fcc8ed4dd8bac269"
-    },
-    {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T23:54:44+00:00",
-      "retrieved_at": "2026-12-08T23:58:20.558813+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "11ca80fd8ee2f2d52c0ff0c2"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T04:57:07.675546+00:00",
+    "checked_at": "2026-12-18T05:02:11.408276+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
