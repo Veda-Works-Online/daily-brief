@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:27:18.327598+00:00",
+  "updated": "2026-12-18T02:32:20.206889+00:00",
   "items": [
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -1498,23 +1498,6 @@
       "story_fingerprint": "069397d3d10212816c82b656"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "retrieved_at": "2026-12-15T18:22:24.904558+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "f4421bd97213443470c89203"
-    },
-    {
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI",
@@ -1530,6 +1513,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "retrieved_at": "2026-12-15T18:22:24.904558+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "f4421bd97213443470c89203"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -2297,23 +2297,6 @@
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "871685fd18750e507bc6b169"
-    },
-    {
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI",
@@ -2329,6 +2312,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "e38f2444300d814e7e5d93d0"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "871685fd18750e507bc6b169"
     },
     {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T02:27:14.471734+00:00",
+    "checked_at": "2026-12-18T02:32:14.275840+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
