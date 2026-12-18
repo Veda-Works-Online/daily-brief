@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T10:34:10.836859+00:00",
+  "updated": "2026-12-18T10:39:19.812425+00:00",
   "items": [
+    {
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "url": "https://wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
+      "source": "Wired",
+      "published": "2026-12-18T10:30:00+00:00",
+      "retrieved_at": "2026-12-18T10:39:12.622042+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6515ff9682c2f396cb6c73a2"
+    },
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "451dce3c2f08d587ac75c21a"
-    },
-    {
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face",
-      "published": "2026-12-09T00:00:00+00:00",
-      "retrieved_at": "2026-12-09T14:21:21.937532+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "51a76c55fcc8ed4dd8bac269"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T10:34:05.378666+00:00",
+    "checked_at": "2026-12-18T10:39:11.204147+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
