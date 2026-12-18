@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:46:23.357331+00:00",
+  "updated": "2026-12-18T22:51:28.002763+00:00",
   "items": [
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -223,13 +223,13 @@
       "story_fingerprint": "0143a67f0cc9f1e919b97d9f"
     },
     {
-      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T22:46:18.599639+00:00",
+      "retrieved_at": "2026-12-18T22:51:24.405545+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -237,7 +237,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "2a21a853e507ac858619f9c5"
+      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -357,6 +357,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8b98766c4d6213787b3aa900"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
     },
     {
       "title": "Market beyond your means",
@@ -2654,23 +2671,6 @@
       "story_fingerprint": "871685fd18750e507bc6b169"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e38f2444300d814e7e5d93d0"
-    },
-    {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
@@ -2686,6 +2686,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "15180ad038c44a3009c4cde0"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e38f2444300d814e7e5d93d0"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "028a471a7bc02b9cd0bd39b5"
-    },
-    {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
-      "source": "TechCrunch AI",
-      "published": "2026-12-09T17:50:19+00:00",
-      "retrieved_at": "2026-12-09T19:37:03.280935+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "e01cd8cfe668baee4591cc56"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T22:46:17.377153+00:00",
+    "checked_at": "2026-12-18T22:51:23.348619+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
