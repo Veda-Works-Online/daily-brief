@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18T16:46:32.992718+00:00",
+  "updated": "2026-12-18T16:51:27.687290+00:00",
   "items": [
     {
-      "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
       "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
       "source": "Ars Technica AI",
       "published": "2026-12-18T16:33:45+00:00",
-      "retrieved_at": "2026-12-18T16:41:30.027902+00:00",
+      "retrieved_at": "2026-12-18T16:51:24.751182+00:00",
       "feed_url": "https://arstechnica.com/ai/feed/",
       "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
       "isAI": true,
@@ -16,7 +16,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "114d1ddaaac9f1097ef821fe"
+      "story_fingerprint": "a0945b9ecb6e5b9416d6863f"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -70,13 +70,13 @@
       "story_fingerprint": "f836c236b9028eac7f02aa45"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T16:46:29.172566+00:00",
+      "retrieved_at": "2026-12-18T16:51:24.891119+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -84,7 +84,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
+      "story_fingerprint": "2a21a853e507ac858619f9c5"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T16:46:28.308811+00:00",
+    "checked_at": "2026-12-18T16:51:24.064217+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
