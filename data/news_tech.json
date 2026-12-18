@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:58:08.217020+00:00",
+  "updated": "2026-12-18T07:03:09.973656+00:00",
   "items": [
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -410,6 +410,23 @@
       "story_fingerprint": "092a2bb1aa74d150fb84f643"
     },
     {
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T17:00:00+00:00",
+      "retrieved_at": "2026-12-18T07:03:05.251209+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6d3d1a5c93c611e0a186b9af"
+    },
+    {
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
       "source": "OpenAI",
@@ -442,23 +459,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "86b7f020b397d7f04299dda3"
-    },
-    {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "source": "TechCrunch AI",
-      "published": "2026-12-17T17:00:00+00:00",
-      "retrieved_at": "2026-12-17T17:04:57.912924+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "6d3d1a5c93c611e0a186b9af"
     },
     {
       "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T06:58:04.156095+00:00",
+    "checked_at": "2026-12-18T07:03:04.795483+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
