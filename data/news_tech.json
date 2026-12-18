@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T23:41:31.683722+00:00",
+  "updated": "2026-12-18T23:46:22.519711+00:00",
   "items": [
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T23:43:27+00:00",
+      "retrieved_at": "2026-12-18T23:46:19.408673+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "3e4db7b7a3269fd0361c8a80"
+    },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
@@ -240,13 +257,13 @@
       "story_fingerprint": "0143a67f0cc9f1e919b97d9f"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T23:41:29.203631+00:00",
+      "retrieved_at": "2026-12-18T23:46:19.984202+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -254,7 +271,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
+      "story_fingerprint": "2a21a853e507ac858619f9c5"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -3555,23 +3572,6 @@
       "story_fingerprint": "9c1f8adf6afdc245ece21622"
     },
     {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "source": "Google AI",
-      "published": "2026-12-10T17:00:00+00:00",
-      "retrieved_at": "2026-12-18T23:11:17.883109+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "cec52b1e9d287dec310689af"
-    },
-    {
       "title": "Playground is expanding to more countries and languages around the world.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
       "source": "Google AI",
@@ -3587,6 +3587,23 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "1f92d790a8690bbec3293f49"
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "source": "Google AI",
+      "published": "2026-12-10T17:00:00+00:00",
+      "retrieved_at": "2026-12-18T23:11:17.883109+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "cec52b1e9d287dec310689af"
     },
     {
       "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9eeb8dddab86039386c6a877"
-    },
-    {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
-      "source": "TechCrunch AI",
-      "published": "2026-12-09T19:00:00+00:00",
-      "retrieved_at": "2026-12-09T19:27:00.768027+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Anthropic is also releasing a curated page of public artifacts.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c8676905f81485c8fe0c3f74"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T23:41:28.105727+00:00",
+    "checked_at": "2026-12-18T23:46:18.981387+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
