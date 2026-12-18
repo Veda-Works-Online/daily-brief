@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T22:01:26.877793+00:00",
+  "updated": "2026-12-18T22:06:19.307328+00:00",
   "items": [
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "source": "Ars Technica AI",
+      "published": "2026-12-18T21:59:31+00:00",
+      "retrieved_at": "2026-12-18T22:06:15.935119+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "fe8199ead98db195407bb537"
+    },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
@@ -189,13 +206,13 @@
       "story_fingerprint": "0143a67f0cc9f1e919b97d9f"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T22:01:22.566312+00:00",
+      "retrieved_at": "2026-12-18T22:06:16.038234+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -203,7 +220,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
+      "story_fingerprint": "2a21a853e507ac858619f9c5"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d5772397f8ff742635b6e912"
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face",
-      "published": "2026-12-09T17:04:49+00:00",
-      "retrieved_at": "2026-12-09T17:06:21.703910+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "534f72786a9f8b41dbcc0cbe"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T22:01:21.596806+00:00",
+    "checked_at": "2026-12-18T22:06:14.975218+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
