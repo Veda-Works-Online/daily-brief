@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:06:30.487474+00:00",
+  "updated": "2026-12-18T20:12:43.999504+00:00",
   "items": [
     {
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -155,13 +155,30 @@
       "story_fingerprint": "f836c236b9028eac7f02aa45"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "published": "2026-12-18T11:30:00+00:00",
+      "retrieved_at": "2026-12-18T20:12:40.851419+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "0143a67f0cc9f1e919b97d9f"
+    },
+    {
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T20:06:27.501046+00:00",
+      "retrieved_at": "2026-12-18T20:12:41.267835+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -169,7 +186,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
+      "story_fingerprint": "2a21a853e507ac858619f9c5"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -1770,23 +1787,6 @@
       "story_fingerprint": "069397d3d10212816c82b656"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "retrieved_at": "2026-12-15T18:22:24.904533+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
-    },
-    {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
@@ -1802,6 +1802,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "f4421bd97213443470c89203"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "retrieved_at": "2026-12-15T18:22:24.904533+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -2569,13 +2586,13 @@
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
+      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -2583,7 +2600,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "15180ad038c44a3009c4cde0"
+      "story_fingerprint": "871685fd18750e507bc6b169"
     },
     {
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -2603,13 +2620,13 @@
       "story_fingerprint": "e38f2444300d814e7e5d93d0"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
+      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -2617,7 +2634,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "871685fd18750e507bc6b169"
+      "story_fingerprint": "15180ad038c44a3009c4cde0"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -3130,23 +3147,6 @@
       "story_fingerprint": "1c1999a8b56ac1fd83b1496e"
     },
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "published": "2026-12-11T00:00:00+00:00",
-      "retrieved_at": "2026-12-11T17:39:46.803691+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "8227911cda48396001e5a7da"
-    },
-    {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face",
@@ -3179,6 +3179,23 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "b5343282c162c6f3cbe8b1da"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "published": "2026-12-11T00:00:00+00:00",
+      "retrieved_at": "2026-12-11T17:39:46.803691+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "8227911cda48396001e5a7da"
     },
     {
       "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "cec52b1e9d287dec310689af"
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "source": "Google AI",
-      "published": "2026-12-09T17:00:00+00:00",
-      "retrieved_at": "2026-12-09T17:01:18.808105+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "87c3de222a1620fb4c2e11c9"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T20:06:26.750028+00:00",
+    "checked_at": "2026-12-18T20:12:40.288065+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
