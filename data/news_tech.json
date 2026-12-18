@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-18T11:04:14.191900+00:00",
+  "updated": "2026-12-18T11:09:14.910890+00:00",
   "items": [
+    {
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
+      "source": "Wired",
+      "published": "2026-12-18T11:00:00+00:00",
+      "retrieved_at": "2026-12-18T11:09:10.734357+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "2a21a853e507ac858619f9c5"
+    },
+    {
+      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+      "url": "https://wired.com/story/the-20-most-wired-movies-of-all-time",
+      "source": "Wired",
+      "published": "2026-12-18T11:00:00+00:00",
+      "retrieved_at": "2026-12-18T11:09:10.734423+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c70be2b45953d27d4f3ec425"
+    },
     {
       "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
       "url": "https://wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c80a1fa4b108657995bcf1a9"
-    },
-    {
-      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-      "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant",
-      "source": "TechCrunch",
-      "published": "2026-12-09T10:00:00+00:00",
-      "retrieved_at": "2026-12-09T10:00:12.320567+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "51ad498525ae8c9f6e09a9b9"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "published": "2026-12-09T09:00:00+00:00",
-      "retrieved_at": "2026-12-09T21:21:52.954637+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "451dce3c2f08d587ac75c21a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T11:04:08.672144+00:00",
+    "checked_at": "2026-12-18T11:09:09.289258+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
