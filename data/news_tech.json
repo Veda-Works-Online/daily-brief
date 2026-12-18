@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:11:27.574040+00:00",
+  "updated": "2026-12-18T16:16:29.120912+00:00",
   "items": [
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -53,13 +53,13 @@
       "story_fingerprint": "f836c236b9028eac7f02aa45"
     },
     {
-      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T16:11:24.828113+00:00",
+      "retrieved_at": "2026-12-18T16:16:22.231897+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -67,7 +67,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "2a21a853e507ac858619f9c5"
+      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -102,6 +102,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6515ff9682c2f396cb6c73a2"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "retrieved_at": "2026-12-18T16:16:22.019347+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "bd4045598b8ded6c75879593"
     },
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -2433,13 +2450,13 @@
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
+      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -2447,7 +2464,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "871685fd18750e507bc6b169"
+      "story_fingerprint": "e38f2444300d814e7e5d93d0"
     },
     {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -2467,13 +2484,13 @@
       "story_fingerprint": "15180ad038c44a3009c4cde0"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
+      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -2481,7 +2498,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "e38f2444300d814e7e5d93d0"
+      "story_fingerprint": "871685fd18750e507bc6b169"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "76f1950f91dee07179bf695b"
-    },
-    {
-      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
-      "url": "https://wired.com/review/amazon-bee-eclipse",
-      "source": "Wired",
-      "published": "2026-12-09T14:00:00+00:00",
-      "retrieved_at": "2026-12-09T14:05:36.930743+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ffcc06b681671ad02b4d2731"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T16:11:24.056047+00:00",
+    "checked_at": "2026-12-18T16:16:21.341028+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
