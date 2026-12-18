@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T01:02:14.910893+00:00",
+  "updated": "2026-12-18T01:07:11.460955+00:00",
   "items": [
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T01:02:00+00:00",
+      "retrieved_at": "2026-12-18T01:07:08.035174+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8b98766c4d6213787b3aa900"
+    },
     {
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -410,23 +427,6 @@
       "story_fingerprint": "6d3d1a5c93c611e0a186b9af"
     },
     {
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
-      "source": "TechCrunch",
-      "published": "2026-12-17T17:00:00+00:00",
-      "retrieved_at": "2026-12-17T17:04:58.819710+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "93f3077fde19332ac656f503"
-    },
-    {
       "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
       "url": "https://wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
       "source": "Wired",
@@ -442,6 +442,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d8139feaa225fcae91c9f369"
+    },
+    {
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
+      "source": "TechCrunch",
+      "published": "2026-12-17T17:00:00+00:00",
+      "retrieved_at": "2026-12-17T17:04:58.819710+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "93f3077fde19332ac656f503"
     },
     {
       "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "85ff98556fad46ed1d1eb702"
-    },
-    {
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
-      "source": "TechCrunch",
-      "published": "2026-12-08T22:54:27+00:00",
-      "retrieved_at": "2026-12-08T22:57:42.189769+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "e355cc73d72f2ef770de6f20"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T01:02:07.896344+00:00",
+    "checked_at": "2026-12-18T01:07:07.770523+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
