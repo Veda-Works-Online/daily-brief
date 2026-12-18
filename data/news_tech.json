@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-18T15:56:34.329032+00:00",
+  "updated": "2026-12-18T16:01:35.067859+00:00",
   "items": [
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T16:00:00+00:00",
+      "retrieved_at": "2026-12-18T16:01:29.544394+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The feature is powered by a new model called GPT-Live-1.2",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "25ef21e79b82932929ae7363"
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "source": "Wired",
+      "published": "2026-12-18T16:00:00+00:00",
+      "retrieved_at": "2026-12-18T16:01:30.117604+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e16ab55107a2ff30cccb1b00"
+    },
     {
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "url": "https://wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting",
@@ -19,13 +53,13 @@
       "story_fingerprint": "f836c236b9028eac7f02aa45"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T15:56:27.611903+00:00",
+      "retrieved_at": "2026-12-18T16:01:30.117683+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -33,7 +67,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
+      "story_fingerprint": "2a21a853e507ac858619f9c5"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ffcc06b681671ad02b4d2731"
-    },
-    {
-      "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
-      "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber",
-      "source": "TechCrunch",
-      "published": "2026-12-09T14:00:00+00:00",
-      "retrieved_at": "2026-12-09T14:36:12.535139+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "02425a9e23abb97110310db8"
-    },
-    {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "url": "https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
-      "source": "Wired",
-      "published": "2026-12-09T13:00:00+00:00",
-      "retrieved_at": "2026-12-09T13:05:25.525118+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "11bde35abe90a60523f318ec"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T15:56:26.856520+00:00",
+    "checked_at": "2026-12-18T16:01:29.230787+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
