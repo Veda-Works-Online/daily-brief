@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T16:36:27.621800+00:00",
+  "updated": "2026-12-18T16:41:33.008566+00:00",
   "items": [
+    {
+      "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+      "source": "Ars Technica AI",
+      "published": "2026-12-18T16:33:45+00:00",
+      "retrieved_at": "2026-12-18T16:41:30.027902+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "114d1ddaaac9f1097ef821fe"
+    },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
@@ -53,13 +70,13 @@
       "story_fingerprint": "f836c236b9028eac7f02aa45"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T16:36:24.899580+00:00",
+      "retrieved_at": "2026-12-18T16:41:30.279807+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -67,7 +84,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
+      "story_fingerprint": "2a21a853e507ac858619f9c5"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "8b919a7703b74e95583b280c"
-    },
-    {
-      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
-      "source": "TechCrunch AI",
-      "published": "2026-12-09T14:00:00+00:00",
-      "retrieved_at": "2026-12-10T01:52:47.559130+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "76f1950f91dee07179bf695b"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T16:36:24.106923+00:00",
+    "checked_at": "2026-12-18T16:41:29.382683+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
