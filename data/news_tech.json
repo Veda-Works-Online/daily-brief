@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T18:01:29.136738+00:00",
+  "updated": "2026-12-18T18:06:25.336073+00:00",
   "items": [
+    {
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+      "source": "Ars Technica AI",
+      "published": "2026-12-18T17:59:32+00:00",
+      "retrieved_at": "2026-12-18T18:06:22.246027+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0dec25f439fb083bde7c5ed0"
+    },
     {
       "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
       "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern",
@@ -121,13 +138,13 @@
       "story_fingerprint": "f836c236b9028eac7f02aa45"
     },
     {
-      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-18T18:01:22.502645+00:00",
+      "retrieved_at": "2026-12-18T18:06:22.308501+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -135,7 +152,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "2a21a853e507ac858619f9c5"
+      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e230cb1224daa87bf4ec0b1e"
-    },
-    {
-      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals",
-      "source": "TechCrunch",
-      "published": "2026-12-09T16:33:45+00:00",
-      "retrieved_at": "2026-12-09T16:36:11.544562+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "00ae69641b1e17b7fbd461a6"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T18:01:21.768151+00:00",
+    "checked_at": "2026-12-18T18:06:21.554903+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
