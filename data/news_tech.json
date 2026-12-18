@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:22:19.078748+00:00",
+  "updated": "2026-12-18T01:27:15.700813+00:00",
   "items": [
     {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -2280,13 +2280,13 @@
       "story_fingerprint": "1b21b909da0bdbfa61569aa4"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
+      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -2294,7 +2294,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "871685fd18750e507bc6b169"
+      "story_fingerprint": "15180ad038c44a3009c4cde0"
     },
     {
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -2314,13 +2314,13 @@
       "story_fingerprint": "e38f2444300d814e7e5d93d0"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
+      "retrieved_at": "2026-12-15T00:04:36.223561+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -2328,7 +2328,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "15180ad038c44a3009c4cde0"
+      "story_fingerprint": "871685fd18750e507bc6b169"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-18T01:22:14.104854+00:00",
+    "checked_at": "2026-12-18T01:27:08.061348+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
