@@ -330,11 +330,15 @@ def fetch_google(identifier):
     # Google serves both legacy and beta pages during its rollout. Retry a
     # failed identity/schema check on the direct beta route, without weakening
     # canonical URL, payload identity or currency-direction validation.
+    equity = identifier.rsplit(':', 1)[-1] in {'NASDAQ','NYSE','NYSEAMERICAN','NSE','BOM','HKG','KRX'}
+    headers = {'Cache-Control': 'no-cache'}
+    if not equity:
+        headers['User-Agent'] = 'Mozilla/5.0'
     best, error, conflict_time = None, None, None
     for route in ('quote/', 'beta/quote/'):
         try:
             response = requests.get('https://www.google.com/finance/' + route + identifier,
-                                    headers={'User-Agent': 'Mozilla/5.0', 'Cache-Control': 'no-cache'},
+                                    headers=headers,
                                     params={'hl': 'en'}, timeout=(4, 10))
             response.raise_for_status()
             quote = parse_google(response.text, identifier)
@@ -353,7 +357,6 @@ def fetch_google(identifier):
             # with an older response or turn its retrieval time into quote time.
             fx = identifier in {'-'.join(pair) for pair in PAIRS.values()}
             retry_age = 480 if fx else 1800 if identifier.endswith(':NSE') else None
-            equity = identifier.rsplit(':', 1)[-1] in {'NASDAQ','NYSE','NYSEAMERICAN','NSE','BOM','HKG','KRX'}
             future = identifier in GOOGLE_FUTURES.values()
             if not equity and not fx and not future and identifier not in INDEX_CURRENCIES and (retry_age is None or (datetime.now(timezone.utc)-timestamp(best['timestamp'])).total_seconds() <= retry_age):
                 return best
