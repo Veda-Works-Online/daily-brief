@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-19T20:01:42.185424+00:00",
+  "updated": "2026-12-19T20:06:42.412116+00:00",
   "items": [
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "source": "TechCrunch AI",
+      "published": "2026-12-19T20:05:57+00:00",
+      "retrieved_at": "2026-12-19T20:06:38.821224+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "99d63dfd4ca558088d470cdc"
+    },
     {
       "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
       "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e7ddca7e64b084961e7b9724"
-    },
-    {
-      "title": "Google will spin up quantum computer at MIT in 2028",
-      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028",
-      "source": "Ars Technica",
-      "published": "2026-12-09T20:36:12+00:00",
-      "retrieved_at": "2026-12-09T20:42:05.754264+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "774ec696948bc717bd7c532c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-19T20:01:38.105837+00:00",
+    "checked_at": "2026-12-19T20:06:38.414710+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
