@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:28:44.528101+00:00",
+  "updated": "2026-12-19T00:33:40.947501+00:00",
   "items": [
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -257,13 +257,13 @@
       "story_fingerprint": "0143a67f0cc9f1e919b97d9f"
     },
     {
-      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-19T00:28:40.737751+00:00",
+      "retrieved_at": "2026-12-19T00:33:37.274635+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -271,7 +271,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "2a21a853e507ac858619f9c5"
+      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -393,13 +393,13 @@
       "story_fingerprint": "8b98766c4d6213787b3aa900"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
+      "retrieved_at": "2026-12-19T00:33:37.091695+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -407,7 +407,24 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
+      "story_fingerprint": "327aed75cae0bb3574bec97e"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "retrieved_at": "2026-12-18T23:51:23.634776+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "a98cd36fefc2565c4c32c525"
     },
     {
       "title": "Market beyond your means",
@@ -427,13 +444,13 @@
       "story_fingerprint": "171ce4faa5e97c2e591fb3d4"
     },
     {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-18T23:51:23.634776+00:00",
+      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -441,7 +458,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "a98cd36fefc2565c4c32c525"
+      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
     },
     {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -1906,23 +1923,6 @@
       "story_fingerprint": "069397d3d10212816c82b656"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "retrieved_at": "2026-12-15T18:22:24.904533+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
-    },
-    {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
@@ -1938,6 +1938,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "f4421bd97213443470c89203"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "retrieved_at": "2026-12-15T18:22:24.904533+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b4239dcf0e50c1fe3c10cb98"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face",
-      "published": "2026-12-09T19:14:53+00:00",
-      "retrieved_at": "2026-12-09T19:17:03.515091+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "4bd2d5d828393ded30e4b2d4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-19T00:28:39.457423+00:00",
+    "checked_at": "2026-12-19T00:33:36.030391+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
