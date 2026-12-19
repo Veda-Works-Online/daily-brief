@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-19T17:56:38.347380+00:00",
+  "updated": "2026-12-19T18:01:43.716813+00:00",
   "items": [
+    {
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free",
+      "source": "TechCrunch",
+      "published": "2026-12-19T18:00:00+00:00",
+      "retrieved_at": "2026-12-19T18:01:40.764308+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "dd75a303427964ebabf1e647"
+    },
     {
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
       "url": "https://wired.com/story/dune-ai-weapons-warfare",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "774ec696948bc717bd7c532c"
-    },
-    {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
-      "source": "TechCrunch AI",
-      "published": "2026-12-09T20:04:30+00:00",
-      "retrieved_at": "2026-12-09T20:07:01.249236+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "94cd5cd87dc132cbd148255f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-19T17:56:34.506063+00:00",
+    "checked_at": "2026-12-19T18:01:39.265046+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
