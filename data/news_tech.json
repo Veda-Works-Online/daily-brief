@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-19T02:43:40.871076+00:00",
+  "updated": "2026-12-19T02:48:35.722656+00:00",
   "items": [
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+      "source": "TechCrunch",
+      "published": "2026-12-19T02:45:00+00:00",
+      "retrieved_at": "2026-12-19T02:48:30.961432+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "322ea5bc6c96b730b092c87a"
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
@@ -257,13 +274,13 @@
       "story_fingerprint": "0143a67f0cc9f1e919b97d9f"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-tv-shows-of-all-time",
       "source": "Wired",
       "published": "2026-12-18T11:00:00+00:00",
-      "retrieved_at": "2026-12-19T02:43:37.185029+00:00",
+      "retrieved_at": "2026-12-19T02:48:31.017195+00:00",
       "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -271,7 +288,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "b5d79d5408ca9e555f6874c9"
+      "story_fingerprint": "2a21a853e507ac858619f9c5"
     },
     {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -1020,23 +1037,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "e41601823b19570c72d7e005"
-    },
-    {
-      "title": "Cybersecurity leaders are not alright",
-      "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright",
-      "source": "TechCrunch",
-      "published": "2026-12-17T13:45:00+00:00",
-      "retrieved_at": "2026-12-17T13:49:32.802146+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "322ea5bc6c96b730b092c87a"
     },
     {
       "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-19T02:43:36.002435+00:00",
+    "checked_at": "2026-12-19T02:48:29.814902+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
