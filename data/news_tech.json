@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-20T12:01:01.096325+00:00",
+  "updated": "2026-12-20T12:06:01.748306+00:00",
   "items": [
+    {
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "url": "https://wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+      "source": "Wired",
+      "published": "2026-12-20T12:00:00+00:00",
+      "retrieved_at": "2026-12-20T12:05:57.807151+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "35069bb18b3a8aa509565cf3"
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c12f0a2f233e19f53f692a93"
-    },
-    {
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
-      "source": "Ars Technica AI",
-      "published": "2026-12-09T21:15:28+00:00",
-      "retrieved_at": "2026-12-09T21:21:53.066640+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "356da64481065aa63058a3c7"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-20T12:00:53.448420+00:00",
+    "checked_at": "2026-12-20T12:05:56.884281+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
