@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-20T16:05:55.305954+00:00",
+  "updated": "2026-12-20T16:10:59.785524+00:00",
   "items": [
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T16:10:00+00:00",
+      "retrieved_at": "2026-12-20T16:10:56.327203+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0d96001b528ae62a07b6c59c"
+    },
     {
       "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
       "url": "https://wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "fef66a4ed0422cb07ef55db0"
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
-      "source": "TechCrunch AI",
-      "published": "2026-12-09T21:17:22+00:00",
-      "retrieved_at": "2026-12-09T21:46:43.422195+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c12f0a2f233e19f53f692a93"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-20T16:05:51.462027+00:00",
+    "checked_at": "2026-12-20T16:10:55.855386+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
