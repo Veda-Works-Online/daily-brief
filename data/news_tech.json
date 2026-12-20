@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:53:11.075013+00:00",
+  "updated": "2026-12-20T22:58:24.112880+00:00",
   "items": [
     {
       "title": "US Senate passes new chip export controls",
@@ -342,23 +342,6 @@
       "story_fingerprint": "a0945b9ecb6e5b9416d6863f"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI",
-      "published": "2026-12-18T16:00:00+00:00",
-      "retrieved_at": "2026-12-18T20:01:30.238204+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "5e7f080080fe638ce81ebd57"
-    },
-    {
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
       "source": "TechCrunch AI",
@@ -374,6 +357,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "25ef21e79b82932929ae7363"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google AI",
+      "published": "2026-12-18T16:00:00+00:00",
+      "retrieved_at": "2026-12-18T20:01:30.238204+00:00",
+      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "5e7f080080fe638ce81ebd57"
     },
     {
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-20T22:53:07.854345+00:00",
+    "checked_at": "2026-12-20T22:58:09.165907+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
