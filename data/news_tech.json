@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T21:32:14.480312+00:00",
+  "updated": "2026-12-21T21:37:11.598408+00:00",
   "items": [
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T21:35:40+00:00",
+      "retrieved_at": "2026-12-21T21:37:07.650506+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "493b6077bd5abab1b3ad4f5d"
+    },
     {
       "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
       "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "9c1f8adf6afdc245ece21622"
-    },
-    {
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
-      "source": "Google AI",
-      "published": "2026-12-10T17:00:00+00:00",
-      "retrieved_at": "2026-12-10T17:05:22.024665+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "1f92d790a8690bbec3293f49"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T21:32:09.932957+00:00",
+    "checked_at": "2026-12-21T21:37:07.077029+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
