@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T21:07:18.572600+00:00",
+  "updated": "2026-12-21T21:12:18.801693+00:00",
   "items": [
+    {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+      "source": "Ars Technica AI",
+      "published": "2026-12-21T21:08:03+00:00",
+      "retrieved_at": "2026-12-21T21:12:16.509681+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "5fa3836da7fd1899845adf77"
+    },
     {
       "title": "Robots build solar farms as US solar power growth faces labor shortage",
       "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "cec52b1e9d287dec310689af"
-    },
-    {
-      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads",
-      "source": "TechCrunch",
-      "published": "2026-12-10T17:00:00+00:00",
-      "retrieved_at": "2026-12-10T17:50:27.024123+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "99449f3aff519db8aab76c47"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T21:07:14.997390+00:00",
+    "checked_at": "2026-12-21T21:12:15.265661+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
