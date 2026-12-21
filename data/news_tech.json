@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T21:27:12.635978+00:00",
+  "updated": "2026-12-21T21:32:14.480312+00:00",
   "items": [
+    {
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:31:09+00:00",
+      "retrieved_at": "2026-12-21T21:32:11.257250+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Production is rolling. Next up: your turn to […]",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "a2667a95e57eb7d4f2cd9e61"
+    },
     {
       "title": "When AI can outthink us, what still makes humans special?",
       "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
@@ -325,6 +342,23 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4a7094191271f2b2716c12aa"
+    },
+    {
       "title": "Rich People Can’t Buy Elections Like They Used To",
       "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
       "source": "Wired",
@@ -357,23 +391,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "aa59f777405237f113ed205c"
-    },
-    {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4a7094191271f2b2716c12aa"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "source_type": "PRIMARY",
       "story_fingerprint": "1f92d790a8690bbec3293f49"
-    },
-    {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "source": "Google AI",
-      "published": "2026-12-10T17:00:00+00:00",
-      "retrieved_at": "2026-12-18T23:11:17.883109+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "cec52b1e9d287dec310689af"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T21:27:05.498628+00:00",
+    "checked_at": "2026-12-21T21:32:09.932957+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
