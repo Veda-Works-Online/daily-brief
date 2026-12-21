@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-21T21:52:20.421705+00:00",
+  "updated": "2026-12-21T21:57:22.436809+00:00",
   "items": [
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T21:55:48+00:00",
+      "retrieved_at": "2026-12-21T21:57:15.907534+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "766eb8580b544e1317b421ed"
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+      "source": "Wired",
+      "published": "2026-12-21T21:52:38+00:00",
+      "retrieved_at": "2026-12-21T21:57:16.635058+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b032da72f4e666b1f4765509"
+    },
     {
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
@@ -376,23 +410,6 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576950+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9113518330c3dd5bb3ba1d69"
-    },
-    {
       "title": "Why People Hate Data Centers This Time Around",
       "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
       "source": "Wired",
@@ -425,6 +442,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4a7094191271f2b2716c12aa"
+    },
+    {
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576950+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9113518330c3dd5bb3ba1d69"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "7b3b83c8a87c9127a068e10c"
-    },
-    {
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
-      "source": "Ars Technica AI",
-      "published": "2026-12-10T17:25:57+00:00",
-      "retrieved_at": "2026-12-10T17:30:18.366197+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "369ac874909d8976eee05ed8"
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "source": "Google DeepMind",
-      "published": "2026-12-10T17:06:40+00:00",
-      "retrieved_at": "2026-12-10T17:15:22.359818+00:00",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://deepmind.google/blog/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "feefa57fd30d8272d0d11bf4"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T21:52:13.808637+00:00",
+    "checked_at": "2026-12-21T21:57:15.184163+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
