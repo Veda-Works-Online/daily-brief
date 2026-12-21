@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:02:21.417905+00:00",
+  "updated": "2026-12-21T19:07:26.189635+00:00",
   "items": [
     {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -87,19 +87,19 @@
       "story_fingerprint": "9d43e582cdcc199f5c293c15"
     },
     {
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "published": "2026-12-21T17:00:00+00:00",
-      "retrieved_at": "2026-12-21T17:01:30.895783+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
+      "retrieved_at": "2026-12-21T19:07:22.806723+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
       "verification_status": "SOURCE_CONFIRMED",
       "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c1124a4d47afa2c418da4232"
     },
@@ -206,23 +206,6 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4a7094191271f2b2716c12aa"
-    },
-    {
       "title": "Rich People Can’t Buy Elections Like They Used To",
       "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
       "source": "Wired",
@@ -255,6 +238,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "aa59f777405237f113ed205c"
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4a7094191271f2b2716c12aa"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T19:02:17.578888+00:00",
+    "checked_at": "2026-12-21T19:07:22.199461+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
