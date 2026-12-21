@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T17:42:17.477854+00:00",
+  "updated": "2026-12-21T17:47:21.393950+00:00",
   "items": [
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T17:42:29+00:00",
+      "retrieved_at": "2026-12-21T17:47:17.218878+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e1be009d73e10680cbe91dc8"
+    },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -138,23 +155,6 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4a7094191271f2b2716c12aa"
-    },
-    {
       "title": "Rich People Can’t Buy Elections Like They Used To",
       "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
       "source": "Wired",
@@ -187,6 +187,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "aa59f777405237f113ed205c"
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4a7094191271f2b2716c12aa"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "21a9bae393f77a3ba6482750"
-    },
-    {
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "url": "https://wired.com/story/flora-ai-ivy-agent",
-      "source": "Wired",
-      "published": "2026-12-10T14:00:00+00:00",
-      "retrieved_at": "2026-12-10T14:04:43.252062+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "e1bb9822b512fa75a7ad1a08"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T17:42:13.588979+00:00",
+    "checked_at": "2026-12-21T17:47:16.595058+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
