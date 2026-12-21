@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21T19:22:22.873405+00:00",
+  "updated": "2026-12-21T19:27:18.186359+00:00",
   "items": [
     {
-      "title": "Insiders say Trump rushed deals taking US stakes in untested tech firms",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
       "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms",
       "source": "Ars Technica",
       "published": "2026-12-21T19:08:04+00:00",
-      "retrieved_at": "2026-12-21T19:12:24.959402+00:00",
+      "retrieved_at": "2026-12-21T19:27:15.010148+00:00",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
       "isAI": false,
@@ -16,7 +16,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "8bdc3311cb486e1ee2ec7db0"
+      "story_fingerprint": "edbca8977c8f402e71f8e183"
     },
     {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -223,23 +223,6 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4a7094191271f2b2716c12aa"
-    },
-    {
       "title": "Rich People Can’t Buy Elections Like They Used To",
       "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
       "source": "Wired",
@@ -272,6 +255,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "aa59f777405237f113ed205c"
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4a7094191271f2b2716c12aa"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T19:22:18.358292+00:00",
+    "checked_at": "2026-12-21T19:27:13.702974+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
