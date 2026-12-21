@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:58:32.088873+00:00",
+  "updated": "2026-12-21T23:03:26.829874+00:00",
   "items": [
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -427,6 +427,23 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576950+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9113518330c3dd5bb3ba1d69"
+    },
+    {
       "title": "Why People Hate Data Centers This Time Around",
       "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
       "source": "Wired",
@@ -459,23 +476,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4a7094191271f2b2716c12aa"
-    },
-    {
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576950+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9113518330c3dd5bb3ba1d69"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -1124,23 +1124,6 @@
       "story_fingerprint": "8b98766c4d6213787b3aa900"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
-    },
-    {
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
@@ -1158,23 +1141,6 @@
       "story_fingerprint": "171ce4faa5e97c2e591fb3d4"
     },
     {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-19T00:33:37.091695+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "327aed75cae0bb3574bec97e"
-    },
-    {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
@@ -1190,6 +1156,40 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "a98cd36fefc2565c4c32c525"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "retrieved_at": "2026-12-19T00:33:37.091695+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "327aed75cae0bb3574bec97e"
     },
     {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T22:58:26.987317+00:00",
+    "checked_at": "2026-12-21T23:03:20.700220+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
