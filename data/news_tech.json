@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:38:30.051297+00:00",
+  "updated": "2026-12-21T22:43:31.288203+00:00",
   "items": [
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -19,11 +19,11 @@
       "story_fingerprint": "5fe9eeed7a0b967898b22f6f"
     },
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
       "source": "TechCrunch AI",
       "published": "2026-12-21T21:55:48+00:00",
-      "retrieved_at": "2026-12-21T21:57:15.907534+00:00",
+      "retrieved_at": "2026-12-21T22:43:26.592329+00:00",
       "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "isAI": true,
@@ -33,7 +33,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "766eb8580b544e1317b421ed"
+      "story_fingerprint": "85d2ed0fcebb8253ff5370ec"
     },
     {
       "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
@@ -427,6 +427,23 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576906+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "aa59f777405237f113ed205c"
+    },
+    {
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
       "source": "Wired",
@@ -459,23 +476,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9113518330c3dd5bb3ba1d69"
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576906+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "aa59f777405237f113ed205c"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T22:38:22.686226+00:00",
+    "checked_at": "2026-12-21T22:43:26.082402+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
