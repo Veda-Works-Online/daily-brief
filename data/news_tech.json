@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T00:58:14.187625+00:00",
+  "updated": "2026-12-21T01:03:08.673626+00:00",
   "items": [
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "source": "TechCrunch",
+      "published": "2026-12-21T01:00:00+00:00",
+      "retrieved_at": "2026-12-21T01:03:05.424077+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6f9d778e9b7c90736aba918f"
+    },
     {
       "title": "US Senate passes new chip export controls",
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "76aa4a20c2058c74d7dc3209"
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "source": "Google AI",
-      "published": "2026-12-09T22:30:00+00:00",
-      "retrieved_at": "2026-12-09T22:36:41.424752+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "3617c6864d3867c540babc15"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T00:58:10.952938+00:00",
+    "checked_at": "2026-12-21T01:03:04.429125+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
