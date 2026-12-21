@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-21T18:12:30.036931+00:00",
+  "updated": "2026-12-21T18:17:27.637828+00:00",
   "items": [
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T18:13:37+00:00",
+      "retrieved_at": "2026-12-21T18:17:20.996596+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "23950fb559e8f29cbffbf6ed"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "published": "2026-12-21T18:12:39+00:00",
+      "retrieved_at": "2026-12-21T18:17:21.136999+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "05041152d96d61154c556db1"
+    },
     {
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "595b1cb7a815b4b066bc9ed6"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "published": "2026-12-10T15:00:00+00:00",
-      "retrieved_at": "2026-12-10T15:20:27.749313+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "d2250e9cd18fa8e77f0e783c"
-    },
-    {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
-      "source": "TechCrunch AI",
-      "published": "2026-12-10T14:58:02+00:00",
-      "retrieved_at": "2026-12-10T19:00:19.086493+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "8845f4b2e96f19bf52ca78f3"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T18:12:22.633535+00:00",
+    "checked_at": "2026-12-21T18:17:20.314201+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
