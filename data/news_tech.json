@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T21:47:16.165811+00:00",
+  "updated": "2026-12-21T21:52:20.421705+00:00",
   "items": [
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+      "source": "Ars Technica AI",
+      "published": "2026-12-21T21:44:38+00:00",
+      "retrieved_at": "2026-12-21T21:52:15.057617+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6d9645054eb700e762029a15"
+    },
     {
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://deepmind.google/blog/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "feefa57fd30d8272d0d11bf4"
-    },
-    {
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "source": "Google AI",
-      "published": "2026-12-10T17:00:00+00:00",
-      "retrieved_at": "2026-12-10T17:05:22.024640+00:00",
-      "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "9c1f8adf6afdc245ece21622"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T21:47:12.123814+00:00",
+    "checked_at": "2026-12-21T21:52:13.808637+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
