@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T12:00:00.130441+00:00",
+  "updated": "2026-12-21T12:04:59.153357+00:00",
   "items": [
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+      "source": "Ars Technica AI",
+      "published": "2026-12-21T12:00:51+00:00",
+      "retrieved_at": "2026-12-21T12:04:54.779545+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f901a7a2b19f82601f28b222"
+    },
     {
       "title": "Why People Hate Data Centers This Time Around",
       "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "bd26e9a78ff9fb02f18ae739"
-    },
-    {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
-      "source": "TechCrunch AI",
-      "published": "2026-12-10T02:00:00+00:00",
-      "retrieved_at": "2026-12-10T02:02:53.800382+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "64ee670f01717d90a0b6c2c1"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-21T11:59:53.741205+00:00",
+    "checked_at": "2026-12-21T12:04:53.839495+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
