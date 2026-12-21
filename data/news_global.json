@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:06:45.349572+00:00",
+  "updated": "2026-12-21T14:16:51.493694+00:00",
   "items": [
     {
       "title": "Why are Iran's top universities slipping in the rankings?",
@@ -48,6 +48,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4a308ae0d78ba4c6e6881e78"
+    },
+    {
+      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "url": "https://bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "source": "BBC World",
+      "published": "2026-12-21T13:12:53+00:00",
+      "retrieved_at": "2026-12-21T14:16:48.166062+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "7320e0cfa3a140ef20dd2533"
     },
     {
       "title": "French FM enters Gaza, calls on Israel to lift blockade",
@@ -128,22 +144,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ff8331356ceae777122d01f9"
-    },
-    {
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "url": "https://bbc.co.uk/news/articles/cqp88nw0nxyyo",
-      "source": "BBC World",
-      "published": "2026-12-21T11:21:05+00:00",
-      "retrieved_at": "2026-12-21T11:40:01.644926+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7320e0cfa3a140ef20dd2533"
     },
     {
       "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
