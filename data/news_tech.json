@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:58:19.401171+00:00",
+  "updated": "2026-12-22T01:03:29.440388+00:00",
   "items": [
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -427,6 +427,23 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576950+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9113518330c3dd5bb3ba1d69"
+    },
+    {
       "title": "Why People Hate Data Centers This Time Around",
       "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
       "source": "Wired",
@@ -459,23 +476,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4a7094191271f2b2716c12aa"
-    },
-    {
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576950+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9113518330c3dd5bb3ba1d69"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T00:58:14.164764+00:00",
+    "checked_at": "2026-12-22T01:03:24.134404+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
