@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-22T14:56:34.166436+00:00",
+  "updated": "2026-12-22T15:01:43.407911+00:00",
   "items": [
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T15:00:00+00:00",
+      "retrieved_at": "2026-12-22T15:01:36.452179+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "defd053cd900276bec3f9845"
+    },
     {
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "0de8f6901b04ea90054ea3d7"
-    },
-    {
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
-      "source": "TechCrunch",
-      "published": "2026-12-10T21:09:57+00:00",
-      "retrieved_at": "2026-12-10T23:10:52.564600+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "f3590526e67b663218476b58"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T14:56:29.547141+00:00",
+    "checked_at": "2026-12-22T15:01:35.951971+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
