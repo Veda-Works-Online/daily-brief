@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:33:31.272172+00:00",
+  "updated": "2026-12-22T02:38:30.219101+00:00",
   "items": [
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -546,23 +546,6 @@
       "story_fingerprint": "6f9d778e9b7c90736aba918f"
     },
     {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "retrieved_at": "2026-12-21T21:02:23.007405+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "45868a02947a2cdb49b1d685"
-    },
-    {
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
@@ -578,6 +561,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "4d4ee97d204752d0dcd6775f"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "retrieved_at": "2026-12-21T21:02:23.007405+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "45868a02947a2cdb49b1d685"
     },
     {
       "title": "US Senate passes new chip export controls",
@@ -1141,23 +1141,6 @@
       "story_fingerprint": "8b98766c4d6213787b3aa900"
     },
     {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-18T17:26:29.323481+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "171ce4faa5e97c2e591fb3d4"
-    },
-    {
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
@@ -1207,6 +1190,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "327aed75cae0bb3574bec97e"
+    },
+    {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "retrieved_at": "2026-12-18T17:26:29.323481+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "171ce4faa5e97c2e591fb3d4"
     },
     {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T02:33:22.372064+00:00",
+    "checked_at": "2026-12-22T02:38:21.854666+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
