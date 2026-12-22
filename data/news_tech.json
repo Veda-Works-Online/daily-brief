@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:22:33.376132+00:00",
+  "updated": "2026-12-22T19:27:28.393301+00:00",
   "items": [
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -187,6 +187,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "388bee4067a7306f333c2020"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "published": "2026-12-22T12:00:00+00:00",
+      "retrieved_at": "2026-12-22T19:27:24.272225+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "fc090a99e69774591ca19273"
     },
     {
       "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
@@ -784,23 +801,6 @@
       "story_fingerprint": "6f9d778e9b7c90736aba918f"
     },
     {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "retrieved_at": "2026-12-21T21:02:23.007405+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "45868a02947a2cdb49b1d685"
-    },
-    {
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
@@ -816,6 +816,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "4d4ee97d204752d0dcd6775f"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "retrieved_at": "2026-12-21T21:02:23.007405+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "45868a02947a2cdb49b1d685"
     },
     {
       "title": "US Senate passes new chip export controls",
@@ -1379,6 +1396,23 @@
       "story_fingerprint": "8b98766c4d6213787b3aa900"
     },
     {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
+    },
+    {
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
@@ -1428,23 +1462,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "a98cd36fefc2565c4c32c525"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
     },
     {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1edf4a0ba4714d1adc6f2912"
-    },
-    {
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "url": "https://wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
-      "source": "Wired",
-      "published": "2026-12-11T00:00:13+00:00",
-      "retrieved_at": "2026-12-11T00:30:45.683537+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1c1999a8b56ac1fd83b1496e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T19:22:25.634895+00:00",
+    "checked_at": "2026-12-22T19:27:23.306217+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
