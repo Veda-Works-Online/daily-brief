@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:06:50.648835+00:00",
+  "updated": "2026-12-22T14:16:49.824606+00:00",
   "items": [
     {
       "title": "China and EU criticise US move to restrict AI chip exports",
@@ -16,6 +16,22 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "db86dda6b9104ff9fcb98521"
+    },
+    {
+      "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+      "url": "https://dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
+      "source": "DW",
+      "published": "2026-12-22T13:58:00+00:00",
+      "retrieved_at": "2026-12-22T14:16:45.499536+00:00",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-world",
+      "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "00bb6bbcd14fbc76b675c53d"
     },
     {
       "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ec2ffc44178b029628ff85e9"
-    },
-    {
-      "title": "US House votes to approve Chinese car ban, sends to Trump",
-      "url": "https://aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T19:16:08+00:00",
-      "retrieved_at": "2026-12-17T19:21:26.091265+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7cb39b4d2a002efd4e4b1179"
     }
   ],
   "unverified_history": [
