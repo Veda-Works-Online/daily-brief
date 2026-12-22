@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:03:32.187191+00:00",
+  "updated": "2026-12-22T03:08:31.028987+00:00",
   "items": [
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -427,6 +427,23 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4a7094191271f2b2716c12aa"
+    },
+    {
       "title": "Rich People Can’t Buy Elections Like They Used To",
       "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
       "source": "Wired",
@@ -459,23 +476,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "aa59f777405237f113ed205c"
-    },
-    {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576925+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4a7094191271f2b2716c12aa"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T03:03:26.938356+00:00",
+    "checked_at": "2026-12-22T03:08:25.715913+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
