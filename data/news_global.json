@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T17:21:45.183466+00:00",
+  "updated": "2026-12-22T17:26:49.321143+00:00",
   "items": [
+    {
+      "title": "Israeli attacks kill five Palestinians across Gaza",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T17:15:14+00:00",
+      "retrieved_at": "2026-12-22T17:26:45.018949+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "df7cafd3d6e8cb62d72275f4"
+    },
     {
       "title": "Houthis and Yemen government trade blame after strike kills 17",
       "url": "https://bbc.co.uk/news/articles/crz99pyd2xn3o",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9566f9024ca44cd802852279"
-    },
-    {
-      "title": "When Chinese Workers Receive Liquor as Pay",
-      "url": "https://thediplomat.com/2026/12/when-chinese-workers-receive-liquor-as-pay",
-      "source": "The Diplomat",
-      "published": "2026-12-17T21:06:00+00:00",
-      "retrieved_at": "2026-12-18T11:09:18.714996+00:00",
-      "feed_url": "https://thediplomat.com/feed/",
-      "summary": "Wage arrears are a significant problem in China. Some workers are receiving back pay in goods, not cash.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://thediplomat.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ef59975e24a80f484bb45cf8"
     }
   ],
   "unverified_history": [

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:21:37.612395+00:00",
+  "updated": "2026-12-22T17:26:41.842148+00:00",
   "items": [
     {
       "title": "Uber and WeRide expand self-driving vehicle partnership to London",
@@ -17,6 +17,23 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2c41ce0b9aaa9ad84cb75ae5"
+    },
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+      "source": "Ars Technica AI",
+      "published": "2026-12-22T17:20:26+00:00",
+      "retrieved_at": "2026-12-22T17:26:38.327699+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "bf3fddac4100ae2787d69bba"
     },
     {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "8227911cda48396001e5a7da"
-    },
-    {
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
-      "source": "TechCrunch",
-      "published": "2026-12-10T22:26:15+00:00",
-      "retrieved_at": "2026-12-10T22:30:44.249031+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "6a44f0ab0583a072ce47118f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T17:21:32.263653+00:00",
+    "checked_at": "2026-12-22T17:26:37.526366+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
