@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-22T11:30:37.081396+00:00",
+  "updated": "2026-12-22T11:35:34.351775+00:00",
   "items": [
+    {
+      "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+      "url": "https://wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers",
+      "source": "Wired",
+      "published": "2026-12-22T11:30:00+00:00",
+      "retrieved_at": "2026-12-22T11:35:30.667088+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "180fa6c55eb31c9bb185e6d2"
+    },
     {
       "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
       "url": "https://wired.com/review/pebble-time-2",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1f758aac114b1207a9dbc07b"
-    },
-    {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "published": "2026-12-10T19:15:09+00:00",
-      "retrieved_at": "2026-12-10T19:15:16.071915+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "9af7af9f726c2ceec066a079"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T11:30:30.221244+00:00",
+    "checked_at": "2026-12-22T11:35:29.501757+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
