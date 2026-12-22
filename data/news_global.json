@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-22T13:46:44.625860+00:00",
+  "updated": "2026-12-22T13:51:52.675736+00:00",
   "items": [
+    {
+      "title": "Israeli drone strike kills three in central Gaza",
+      "url": "https://aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T13:36:01+00:00",
+      "retrieved_at": "2026-12-22T13:51:48.573773+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "This is a breaking news story.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b25ecd098e463dd9e7766971"
+    },
+    {
+      "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+      "url": "https://aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T13:31:45+00:00",
+      "retrieved_at": "2026-12-22T13:51:48.573799+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "d4c561fddbaf4f885f57d199"
+    },
     {
       "title": "China warns the US over threats to Cuba. What can it do?",
       "url": "https://aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do",
@@ -3968,38 +4000,6 @@
       "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2ae473d3809659aa8eabe4f1"
-    },
-    {
-      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-      "url": "https://bbc.co.uk/news/videos/c5dj118z222eo",
-      "source": "BBC World",
-      "published": "2026-12-17T18:36:14+00:00",
-      "retrieved_at": "2026-12-17T18:50:17.298991+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "85be59ec6badb92b8d47246a"
-    },
-    {
-      "title": "Sara Duterte Impeached, Barred From Running in the Philippines’ 2028 Election",
-      "url": "https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election",
-      "source": "The Diplomat",
-      "published": "2026-12-17T18:35:00+00:00",
-      "retrieved_at": "2026-12-18T03:07:17.948538+00:00",
-      "feed_url": "https://thediplomat.com/feed/",
-      "summary": "The verdict eliminates the early top contender for the 2028 presidential race.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://thediplomat.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b99fed8ffab614dd8d970dc3"
     }
   ],
   "unverified_history": [
