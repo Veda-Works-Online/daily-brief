@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:23:31.914573+00:00",
+  "updated": "2026-12-22T01:28:34.023784+00:00",
   "items": [
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -427,6 +427,23 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576950+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9113518330c3dd5bb3ba1d69"
+    },
+    {
       "title": "Why People Hate Data Centers This Time Around",
       "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
       "source": "Wired",
@@ -459,23 +476,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4a7094191271f2b2716c12aa"
-    },
-    {
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576950+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9113518330c3dd5bb3ba1d69"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -546,23 +546,6 @@
       "story_fingerprint": "6f9d778e9b7c90736aba918f"
     },
     {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "retrieved_at": "2026-12-22T01:23:25.823720+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "4d4ee97d204752d0dcd6775f"
-    },
-    {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI",
@@ -578,6 +561,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "45868a02947a2cdb49b1d685"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "retrieved_at": "2026-12-22T01:23:25.823720+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "4d4ee97d204752d0dcd6775f"
     },
     {
       "title": "US Senate passes new chip export controls",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T01:23:24.697675+00:00",
+    "checked_at": "2026-12-22T01:28:25.232173+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
