@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:28:32.324578+00:00",
+  "updated": "2026-12-22T02:33:31.272172+00:00",
   "items": [
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -427,6 +427,23 @@
       "story_fingerprint": "f901a7a2b19f82601f28b222"
     },
     {
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
+      "source": "Wired",
+      "published": "2026-12-21T11:00:00+00:00",
+      "retrieved_at": "2026-12-21T11:05:01.576906+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "aa59f777405237f113ed205c"
+    },
+    {
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
       "source": "Wired",
@@ -459,23 +476,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9113518330c3dd5bb3ba1d69"
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
-      "source": "Wired",
-      "published": "2026-12-21T11:00:00+00:00",
-      "retrieved_at": "2026-12-21T11:05:01.576906+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "aa59f777405237f113ed205c"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T02:28:23.226075+00:00",
+    "checked_at": "2026-12-22T02:33:22.372064+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
