@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-22T17:26:41.842148+00:00",
+  "updated": "2026-12-22T17:31:37.706479+00:00",
   "items": [
+    {
+      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "url": "https://wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital",
+      "source": "Wired",
+      "published": "2026-12-22T17:27:10+00:00",
+      "retrieved_at": "2026-12-22T17:31:30.472160+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e6ab290e9fabda54e983bc37"
+    },
     {
       "title": "Uber and WeRide expand self-driving vehicle partnership to London",
       "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "b5343282c162c6f3cbe8b1da"
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "published": "2026-12-11T00:00:00+00:00",
-      "retrieved_at": "2026-12-11T17:39:46.803691+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "8227911cda48396001e5a7da"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T17:26:37.526366+00:00",
+    "checked_at": "2026-12-22T17:31:29.353735+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
