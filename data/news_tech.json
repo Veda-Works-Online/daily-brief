@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-22T18:01:46.956122+00:00",
+  "updated": "2026-12-22T18:06:38.668483+00:00",
   "items": [
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open Source Patch Report",
+      "url": "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+      "source": "Wired",
+      "published": "2026-12-22T18:00:43+00:00",
+      "retrieved_at": "2026-12-22T18:06:31.439436+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "bc1f7600b5621de73b9ca52d"
+    },
     {
       "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
       "url": "https://wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "51d76b61669bf52567dcea5f"
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face",
-      "published": "2026-12-11T00:00:00+00:00",
-      "retrieved_at": "2026-12-11T11:17:30.511976+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "b5343282c162c6f3cbe8b1da"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T18:01:38.703616+00:00",
+    "checked_at": "2026-12-22T18:06:30.413180+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
