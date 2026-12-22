@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-22T14:01:43.146744+00:00",
+  "updated": "2026-12-22T14:06:42.972528+00:00",
   "items": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source": "Google DeepMind",
+      "published": "2026-12-22T14:02:46+00:00",
+      "retrieved_at": "2026-12-22T14:06:37.521481+00:00",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://deepmind.google/blog/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "b68d3d982e7c08547d9d66a5"
+    },
     {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "42ec0c451e4a53113017d5b8"
-    },
-    {
-      "title": "Is Nvidia Too Big to Fail?",
-      "url": "https://wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail",
-      "source": "Wired",
-      "published": "2026-12-10T19:58:19+00:00",
-      "retrieved_at": "2026-12-10T20:05:15.500725+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cde07dedec2152adb2abec0f"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-22T14:01:35.602190+00:00",
+    "checked_at": "2026-12-22T14:06:36.614965+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T13:56:57.444142+00:00",
+  "updated": "2026-12-22T14:06:50.648835+00:00",
   "items": [
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "source": "BBC World",
+      "published": "2026-12-22T14:04:29+00:00",
+      "retrieved_at": "2026-12-22T14:06:46.367013+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "db86dda6b9104ff9fcb98521"
+    },
     {
       "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
       "url": "https://aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak",
@@ -368,22 +384,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f960530c1e5f0d70d10a680a"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "source": "BBC World",
-      "published": "2026-12-22T06:38:41+00:00",
-      "retrieved_at": "2026-12-22T06:39:31.619562+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "2ff217722b9cc9b2d4f6434c"
     },
     {
       "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
