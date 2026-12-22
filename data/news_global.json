@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T05:54:30.324581+00:00",
+  "updated": "2026-12-22T06:39:35.054353+00:00",
   "items": [
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "source": "BBC World",
+      "published": "2026-12-22T06:38:41+00:00",
+      "retrieved_at": "2026-12-22T06:39:31.619562+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "2ff217722b9cc9b2d4f6434c"
+    },
     {
       "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
       "url": "https://aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks",
@@ -208,22 +224,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9ae41ebc8c3e36532d7dba81"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "source": "BBC World",
-      "published": "2026-12-21T21:43:20+00:00",
-      "retrieved_at": "2026-12-21T22:17:19.018757+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "2ff217722b9cc9b2d4f6434c"
     },
     {
       "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
