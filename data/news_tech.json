@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-23T10:28:45.459531+00:00",
+  "updated": "2026-12-23T10:33:45.064869+00:00",
   "items": [
+    {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "url": "https://wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
+      "source": "Wired",
+      "published": "2026-12-23T10:30:00+00:00",
+      "retrieved_at": "2026-12-23T10:33:41.147655+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "5008363727986e2ffacd2d1d"
+    },
     {
       "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
       "url": "https://wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://deepmind.google/blog/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "5fc25a5db10640c8aee8265c"
-    },
-    {
-      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
-      "url": "https://wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe",
-      "source": "Wired",
-      "published": "2026-12-11T10:07:15+00:00",
-      "retrieved_at": "2026-12-11T10:07:27.571360+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "75e9cd182c8c3d4630cbee92"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-23T10:28:40.484110+00:00",
+    "checked_at": "2026-12-23T10:33:39.994298+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
