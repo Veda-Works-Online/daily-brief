@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:29:19.185185+00:00",
+  "updated": "2026-12-23T14:34:13.264435+00:00",
   "items": [
     {
       "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
@@ -16,6 +16,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e45e11d9b759299bc0ef82a2"
+    },
+    {
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "url": "https://bbc.co.uk/news/videos/cwlyylmzlme2o",
+      "source": "BBC World",
+      "published": "2026-12-23T14:08:12+00:00",
+      "retrieved_at": "2026-12-23T14:34:08.541966+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9e13306b3cfb64beeda5f249"
     },
     {
       "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "dfc3ced127a5fe8f30456951"
-    },
-    {
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "url": "https://aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T15:33:47+00:00",
-      "retrieved_at": "2026-12-18T15:36:36.558179+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "56b9e1a074707854f4ae0213"
     }
   ],
   "unverified_history": [
