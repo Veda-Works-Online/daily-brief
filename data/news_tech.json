@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-23T11:43:53.528379+00:00",
+  "updated": "2026-12-23T11:48:53.896494+00:00",
   "items": [
+    {
+      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+      "url": "https://wired.com/story/stratospheric-airships-might-finally-be-ready",
+      "source": "Wired",
+      "published": "2026-12-23T11:45:00+00:00",
+      "retrieved_at": "2026-12-23T11:48:49.008236+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8686bdeec1394761135401c0"
+    },
     {
       "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
       "url": "https://wired.com/story/best-unlimited-phone-plans",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6429ea9ebb561e5f4c509446"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "source": "TechCrunch AI",
-      "published": "2026-12-11T16:05:06+00:00",
-      "retrieved_at": "2026-12-11T16:08:52.256093+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cd03678e924d47ac5411f646"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-23T11:43:47.412031+00:00",
+    "checked_at": "2026-12-23T11:48:47.884753+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
