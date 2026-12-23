@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-23T22:16:09.758331+00:00",
+  "updated": "2026-12-23T22:21:08.921016+00:00",
   "items": [
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T22:19:38+00:00",
+      "retrieved_at": "2026-12-23T22:21:05.545839+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "35e0d7f86fae1d8bef69b3d1"
+    },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6b11f11d2a6a25ac69d13a87"
-    },
-    {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "url": "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
-      "source": "Wired",
-      "published": "2026-12-12T10:30:00+00:00",
-      "retrieved_at": "2026-12-12T10:36:45.520030+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "aed34a402a8e6661a9f5e4fd"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-23T22:16:03.779695+00:00",
+    "checked_at": "2026-12-23T22:21:05.060501+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
