@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:04:43.927728+00:00",
+  "updated": "2026-12-23T17:09:35.685618+00:00",
   "items": [
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -136,6 +136,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cde5964d6e6cefceb68fd4e2"
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T00:00:00+00:00",
+      "retrieved_at": "2026-12-23T17:09:33.380689+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "8c7cb8f54ea38d577454e11f"
     },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -971,23 +988,6 @@
       "story_fingerprint": "6f9d778e9b7c90736aba918f"
     },
     {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "retrieved_at": "2026-12-22T01:23:25.823720+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "4d4ee97d204752d0dcd6775f"
-    },
-    {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI",
@@ -1003,6 +1003,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "45868a02947a2cdb49b1d685"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "retrieved_at": "2026-12-22T01:23:25.823720+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "4d4ee97d204752d0dcd6775f"
     },
     {
       "title": "US Senate passes new chip export controls",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "134ae1e401d413c629c0c47f"
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "published": "2026-12-11T19:00:00+00:00",
-      "retrieved_at": "2026-12-11T19:59:54.499440+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "8ff2fb22f3241eb698bfa0f8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-23T17:04:36.821520+00:00",
+    "checked_at": "2026-12-23T17:09:32.604947+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
