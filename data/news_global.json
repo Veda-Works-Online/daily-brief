@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:37:43.773521+00:00",
+  "updated": "2026-12-23T00:48:39.667991+00:00",
   "items": [
     {
       "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
@@ -32,6 +32,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "716c9319d445c353f2122a64"
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://bbc.co.uk/news/articles/ck5yy3p0py7qo",
+      "source": "BBC World",
+      "published": "2026-12-22T23:41:27+00:00",
+      "retrieved_at": "2026-12-23T00:48:36.417826+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9ce86d0dcdd0e7cea8759b6c"
     },
     {
       "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
@@ -288,22 +304,6 @@
       "evidence_url": "https://warontherocks.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "741d1cf77171f8579d80d316"
-    },
-    {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "url": "https://bbc.co.uk/news/articles/ck5yy3p0py7qo",
-      "source": "BBC World",
-      "published": "2026-12-22T18:59:35+00:00",
-      "retrieved_at": "2026-12-22T19:02:35.515487+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "423d4f5b172368626374c702"
     },
     {
       "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
