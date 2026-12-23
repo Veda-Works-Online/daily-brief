@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-23T10:58:46.590363+00:00",
+  "updated": "2026-12-23T11:03:50.268347+00:00",
   "items": [
+    {
+      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "url": "https://wired.com/story/expired-tired-wired-clockwork-orange-internet",
+      "source": "Wired",
+      "published": "2026-12-23T11:00:00+00:00",
+      "retrieved_at": "2026-12-23T11:03:43.291499+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "5b0c44a85d4418accf62c1b5"
+    },
     {
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "url": "https://wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4379ff80dded223cbcaab217"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "source": "Google DeepMind",
-      "published": "2026-12-11T14:59:34+00:00",
-      "retrieved_at": "2026-12-11T15:03:49.784140+00:00",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://deepmind.google/blog/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "5fc25a5db10640c8aee8265c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-23T10:58:41.612151+00:00",
+    "checked_at": "2026-12-23T11:03:42.180447+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
