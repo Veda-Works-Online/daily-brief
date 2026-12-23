@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-23T13:28:56.468409+00:00",
+  "updated": "2026-12-23T13:39:00.895678+00:00",
   "items": [
+    {
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://bbc.co.uk/news/articles/cqgkk722013zo",
+      "source": "BBC World",
+      "published": "2026-12-23T13:37:26+00:00",
+      "retrieved_at": "2026-12-23T13:38:56.200995+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "7ab06b0060edf90dac0b8754"
+    },
+    {
+      "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T13:27:48+00:00",
+      "retrieved_at": "2026-12-23T13:38:56.279629+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "7ed3bcce49642fa0807cb209"
+    },
     {
       "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
       "url": "https://aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria",
@@ -128,22 +160,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "643bff4e4295ce191ffbf79f"
-    },
-    {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "url": "https://bbc.co.uk/news/articles/cqgkk722013zo",
-      "source": "BBC World",
-      "published": "2026-12-23T10:15:38+00:00",
-      "retrieved_at": "2026-12-23T10:18:39.261778+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d965d81873fec6afa21d0196"
     },
     {
       "title": "Are the US and Israel shifting strategy in the war on Iran?",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://thediplomat.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f257d661cc10984e0d2ae80d"
-    },
-    {
-      "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-      "url": "https://dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
-      "source": "DW",
-      "published": "2026-12-18T14:51:00+00:00",
-      "retrieved_at": "2026-12-18T15:26:30.364467+00:00",
-      "feed_url": "https://rss.dw.com/rdf/rss-en-world",
-      "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "168a5a02bd26b9f0c212fed2"
     }
   ],
   "unverified_history": [
