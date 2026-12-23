@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-23T10:00:50.583815+00:00",
+  "updated": "2026-12-23T10:08:36.516284+00:00",
   "items": [
+    {
+      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+      "url": "https://wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off",
+      "source": "Wired",
+      "published": "2026-12-23T10:00:00+00:00",
+      "retrieved_at": "2026-12-23T10:08:32.537340+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "cde5964d6e6cefceb68fd4e2"
+    },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "75e9cd182c8c3d4630cbee92"
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "source": "TechCrunch AI",
-      "published": "2026-12-11T07:41:20+00:00",
-      "retrieved_at": "2026-12-11T07:42:21.003193+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "253f14abd509312d41c315dc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-23T10:00:43.713046+00:00",
+    "checked_at": "2026-12-23T10:08:31.347763+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
