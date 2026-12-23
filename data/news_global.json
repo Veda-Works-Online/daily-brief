@@ -1,14 +1,46 @@
 {
-  "updated": "2026-12-23T10:43:57.880291+00:00",
+  "updated": "2026-12-23T10:58:54.769674+00:00",
   "items": [
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://bbc.co.uk/news/articles/ck5yy3p0py7qo",
+      "source": "BBC World",
+      "published": "2026-12-23T10:54:54+00:00",
+      "retrieved_at": "2026-12-23T10:58:49.966804+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9ce86d0dcdd0e7cea8759b6c"
+    },
+    {
+      "title": "Israeli attacks kill at least four people in Gaza",
+      "url": "https://aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T10:39:05+00:00",
+      "retrieved_at": "2026-12-23T10:58:50.067474+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "c0a11993685268a8d630732c"
+    },
     {
       "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
       "url": "https://aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon",
       "source": "Al Jazeera",
       "published": "2026-12-23T10:26:58+00:00",
-      "retrieved_at": "2026-12-23T10:43:53.249060+00:00",
+      "retrieved_at": "2026-12-23T10:58:50.067515+00:00",
       "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "The airport has become a second hub for international flights from Lebanon.",
+      "summary": "The airport becomes a second hub for international flights from Lebanon.",
       "category": "global",
       "relevance": "global",
       "verification_status": "SOURCE_CONFIRMED",
@@ -304,22 +336,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d2b46f23d456a1bc13f09030"
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://bbc.co.uk/news/articles/ck5yy3p0py7qo",
-      "source": "BBC World",
-      "published": "2026-12-22T23:41:27+00:00",
-      "retrieved_at": "2026-12-23T00:48:36.417826+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9ce86d0dcdd0e7cea8759b6c"
     },
     {
       "title": "Inside Trump's $25m deal to buy American Red Cross building",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://thediplomat.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f44974cd36ac7f3c49ea727a"
-    },
-    {
-      "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-      "url": "https://aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T13:54:52+00:00",
-      "retrieved_at": "2026-12-18T14:20:35.792282+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "c3a0a203e3cf56bb543c3537"
     }
   ],
   "unverified_history": [
