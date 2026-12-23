@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-23T18:09:39.168108+00:00",
+  "updated": "2026-12-23T18:14:32.831997+00:00",
   "items": [
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "source": "TechCrunch",
+      "published": "2026-12-23T18:12:10+00:00",
+      "retrieved_at": "2026-12-23T18:14:30.765564+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "685e7b3c9216128dcaef3a1a"
+    },
     {
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6ef13e3574835ab28de24a39"
-    },
-    {
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles",
-      "source": "Ars Technica",
-      "published": "2026-12-11T21:21:37+00:00",
-      "retrieved_at": "2026-12-11T21:25:25.152026+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a078ae26bd37af798ed76acc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-23T18:09:36.119511+00:00",
+    "checked_at": "2026-12-23T18:14:29.649534+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
