@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:24:45.848631+00:00",
+  "updated": "2026-12-23T05:39:49.339083+00:00",
   "items": [
     {
       "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
@@ -18,6 +18,22 @@
       "story_fingerprint": "ddcc503ee9b2362e39cd5032"
     },
     {
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "url": "https://bbc.co.uk/news/articles/cqgkk722013zo",
+      "source": "BBC World",
+      "published": "2026-12-23T03:54:52+00:00",
+      "retrieved_at": "2026-12-23T05:39:45.816005+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "570c04e849131fca0b4a5743"
+    },
+    {
       "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
       "url": "https://aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
       "source": "Al Jazeera",
@@ -32,6 +48,22 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3ef6fc8a9944cd086cf73956"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+      "source": "BBC World",
+      "published": "2026-12-23T02:16:02+00:00",
+      "retrieved_at": "2026-12-23T05:39:45.815993+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "314ca5cfb5d6a97cdbaae561"
     },
     {
       "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
@@ -144,6 +176,22 @@
       "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9ce86d0dcdd0e7cea8759b6c"
+    },
+    {
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "url": "https://bbc.co.uk/news/videos/cmd66qw0wdjdo",
+      "source": "BBC World",
+      "published": "2026-12-22T23:17:10+00:00",
+      "retrieved_at": "2026-12-23T05:39:45.816045+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8bf7bed8d5c20b1449a65bc1"
     },
     {
       "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
@@ -3952,54 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "231e922505a5fbf21f5e2579"
-    },
-    {
-      "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-      "url": "https://aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T11:35:05+00:00",
-      "retrieved_at": "2026-12-18T11:50:25.698827+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "US presidential vetoes have been overridden only 112 times, often amid dramatic political clashes in Congress.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "49c2db8c1ee2b6c013404a3d"
-    },
-    {
-      "title": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold",
-      "url": "https://aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T11:31:50+00:00",
-      "retrieved_at": "2026-12-18T14:50:33.319750+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "PM Ali al-Zaidi has cracked down on Iran-backed group in a bid to assert Iraqi government control.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cd6b5598872128d6de9e3305"
-    },
-    {
-      "title": "1-month-old baby dies from extreme cold in Gaza",
-      "url": "https://aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T11:14:11+00:00",
-      "retrieved_at": "2026-12-18T11:45:27.806704+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ac4a4141e23b3c1a8e6c47e7"
     }
   ],
   "unverified_history": [
