@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-24T15:59:27.587094+00:00",
+  "updated": "2026-12-24T16:04:29.746879+00:00",
   "items": [
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T16:01:28+00:00",
+      "retrieved_at": "2026-12-24T16:04:26.440019+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "fcbdc5403ef3f45cfc74f8c2"
+    },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "356d2300024da48083ddb7f4"
-    },
-    {
-      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "url": "https://wired.com/review/rocco-essential-fridge",
-      "source": "Wired",
-      "published": "2026-12-13T12:04:00+00:00",
-      "retrieved_at": "2026-12-13T12:11:13.859455+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "45cc9ac0b1bf1af3854615fc"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-24T15:59:23.639763+00:00",
+    "checked_at": "2026-12-24T16:04:25.914105+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
