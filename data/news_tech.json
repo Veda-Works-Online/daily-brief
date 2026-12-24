@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:02:14.230805+00:00",
+  "updated": "2026-12-24T02:07:11.837810+00:00",
   "items": [
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -221,6 +221,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cde5964d6e6cefceb68fd4e2"
+    },
+    {
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "published": "2026-12-23T00:00:00+00:00",
+      "retrieved_at": "2026-12-24T02:07:08.457417+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "fc88d43a925d8b1d254668fd"
     },
     {
       "title": "Animating worlds",
@@ -1073,23 +1090,6 @@
       "story_fingerprint": "6f9d778e9b7c90736aba918f"
     },
     {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "retrieved_at": "2026-12-21T21:02:23.007405+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "45868a02947a2cdb49b1d685"
-    },
-    {
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
@@ -1105,6 +1105,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "4d4ee97d204752d0dcd6775f"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "retrieved_at": "2026-12-21T21:02:23.007405+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "45868a02947a2cdb49b1d685"
     },
     {
       "title": "US Senate passes new chip export controls",
@@ -1668,13 +1685,13 @@
       "story_fingerprint": "8b98766c4d6213787b3aa900"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
+      "retrieved_at": "2026-12-18T23:51:23.634776+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1682,7 +1699,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
+      "story_fingerprint": "a98cd36fefc2565c4c32c525"
     },
     {
       "title": "Market beyond your means",
@@ -1719,13 +1736,13 @@
       "story_fingerprint": "327aed75cae0bb3574bec97e"
     },
     {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-18T23:51:23.634776+00:00",
+      "retrieved_at": "2026-12-18T22:51:24.115775+00:00",
       "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "isAI": true,
       "category": "tech",
       "relevance": "AI",
@@ -1733,7 +1750,7 @@
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
-      "story_fingerprint": "a98cd36fefc2565c4c32c525"
+      "story_fingerprint": "ca58a7a4bf4cffd9548a0ec8"
     },
     {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -2977,23 +2994,6 @@
       "story_fingerprint": "0903a9b30302b73917497346"
     },
     {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI",
-      "published": "2026-12-16T00:00:00+00:00",
-      "retrieved_at": "2026-12-16T17:05:49.978761+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "2046d18e33d40a7e58797d05"
-    },
-    {
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face",
@@ -3009,6 +3009,23 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "183c1a1eb64df51d394e5a16"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "published": "2026-12-16T00:00:00+00:00",
+      "retrieved_at": "2026-12-16T17:05:49.978761+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "2046d18e33d40a7e58797d05"
     },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "52ec9a4da1b09f248bbd212a"
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "url": "https://wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
-      "source": "Wired",
-      "published": "2026-12-12T13:00:00+00:00",
-      "retrieved_at": "2026-12-12T13:07:27.120822+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "6b11f11d2a6a25ac69d13a87"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-24T02:02:06.262192+00:00",
+    "checked_at": "2026-12-24T02:07:07.530372+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
