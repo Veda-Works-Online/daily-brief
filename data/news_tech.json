@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-24T10:58:08.052047+00:00",
+  "updated": "2026-12-24T11:03:14.762806+00:00",
   "items": [
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://wired.com/story/expired-tired-wired-ai-memes-fake-content",
+      "source": "Wired",
+      "published": "2026-12-24T11:00:00+00:00",
+      "retrieved_at": "2026-12-24T11:03:12.834741+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "22db32e5a491fd9a22f24ed8"
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://wired.com/story/expired-tired-wired-ai-religion",
+      "source": "Wired",
+      "published": "2026-12-24T11:00:00+00:00",
+      "retrieved_at": "2026-12-24T11:03:12.834752+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "80122db476ac5e6281bb147a"
+    },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "02ceeb620119fcdc6da3e346"
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-      "source": "TechCrunch AI",
-      "published": "2026-12-12T18:00:00+00:00",
-      "retrieved_at": "2026-12-12T18:03:32.362042+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "637a43cbd9391a2be37d0aa8"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "source": "TechCrunch AI",
-      "published": "2026-12-12T17:27:55+00:00",
-      "retrieved_at": "2026-12-12T17:28:27.956963+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "52ec9a4da1b09f248bbd212a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-24T10:58:05.035555+00:00",
+    "checked_at": "2026-12-24T11:03:12.052280+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
