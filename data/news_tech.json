@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-24T14:59:35.407924+00:00",
+  "updated": "2026-12-24T15:04:31.638252+00:00",
   "items": [
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "source": "TechCrunch",
+      "published": "2026-12-24T15:00:00+00:00",
+      "retrieved_at": "2026-12-24T15:04:28.793440+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "948da3154dc4ac881eddf97f"
+    },
     {
       "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
       "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "45cc9ac0b1bf1af3854615fc"
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "url": "https://wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
-      "source": "Wired",
-      "published": "2026-12-13T11:30:00+00:00",
-      "retrieved_at": "2026-12-13T11:36:05.277434+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "de4c5bea143d86e7690db755"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-24T14:59:31.562896+00:00",
+    "checked_at": "2026-12-24T15:04:27.858401+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
