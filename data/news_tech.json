@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:07:11.837810+00:00",
+  "updated": "2026-12-24T02:12:12.161434+00:00",
   "items": [
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -223,23 +223,6 @@
       "story_fingerprint": "cde5964d6e6cefceb68fd4e2"
     },
     {
-      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI",
-      "published": "2026-12-23T00:00:00+00:00",
-      "retrieved_at": "2026-12-24T02:07:08.457417+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "fc88d43a925d8b1d254668fd"
-    },
-    {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "source": "OpenAI",
@@ -255,6 +238,23 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "8c7cb8f54ea38d577454e11f"
+    },
+    {
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "published": "2026-12-23T00:00:00+00:00",
+      "retrieved_at": "2026-12-24T02:07:08.457417+00:00",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://openai.com/news/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "fc88d43a925d8b1d254668fd"
     },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-24T02:07:07.530372+00:00",
+    "checked_at": "2026-12-24T02:12:07.935493+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
