@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-25T23:20:59.549581+00:00",
+  "updated": "2026-12-25T23:25:50.783298+00:00",
   "items": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source": "TechCrunch AI",
+      "published": "2026-12-25T23:25:29+00:00",
+      "retrieved_at": "2026-12-25T23:25:47.544462+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "ed3709a9a060286d91a0015b"
+    },
     {
       "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
       "url": "https://wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "59902a4dab4e48a61e03db72"
-    },
-    {
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "source": "TechCrunch AI",
-      "published": "2026-12-13T19:33:17+00:00",
-      "retrieved_at": "2026-12-13T19:38:26.123393+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "59bc44eba3ec351a5d961075"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-25T23:20:54.666214+00:00",
+    "checked_at": "2026-12-25T23:25:47.062216+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
