@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-25T10:27:58.645149+00:00",
+  "updated": "2026-12-25T10:33:02.247563+00:00",
   "items": [
+    {
+      "title": "Everything to Look for When Buying a New Laptop Right Now",
+      "url": "https://wired.com/story/how-to-buy-the-right-laptop-for-you",
+      "source": "Wired",
+      "published": "2026-12-25T10:30:00+00:00",
+      "retrieved_at": "2026-12-25T10:32:58.459715+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b80871210a5a52e191895024"
+    },
     {
       "title": "This Is What a Quantum Guitar Sounds Like",
       "url": "https://wired.com/story/this-is-what-a-quantum-guitar-sounds-like",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cf78cf657575725666dbfc8a"
-    },
-    {
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off",
-      "source": "TechCrunch",
-      "published": "2026-12-13T17:05:00+00:00",
-      "retrieved_at": "2026-12-13T17:07:02.222516+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "3ccf1484958b7ef67be85c7c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-25T10:27:51.530137+00:00",
+    "checked_at": "2026-12-25T10:32:57.183775+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
