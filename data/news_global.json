@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-25T06:26:55.111120+00:00",
+  "updated": "2026-12-25T06:56:54.617361+00:00",
   "items": [
+    {
+      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "url": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T06:47:54+00:00",
+      "retrieved_at": "2026-12-25T06:56:51.214552+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "29a7bcdb1edc11f09836e351"
+    },
     {
       "title": "A Ukrainian soldier prays for peace on Christmas",
       "url": "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e9455aedb71c399c1e656520"
-    },
-    {
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "url": "https://aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T13:05:44+00:00",
-      "retrieved_at": "2026-12-20T13:35:58.472402+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "98444f3f871a72a962f9de68"
     }
   ],
   "unverified_history": [
