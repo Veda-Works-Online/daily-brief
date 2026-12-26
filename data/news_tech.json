@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-26T10:03:03.147186+00:00",
+  "updated": "2026-12-26T10:07:52.639741+00:00",
   "items": [
+    {
+      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+      "url": "https://wired.com/story/att-vs-tmobile",
+      "source": "Wired",
+      "published": "2026-12-26T10:00:00+00:00",
+      "retrieved_at": "2026-12-26T10:07:49.993588+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "fd9c8a06b7a2c63ce6ec0a4e"
+    },
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "source": "Wired",
+      "published": "2026-12-26T10:00:00+00:00",
+      "retrieved_at": "2026-12-26T10:07:49.993613+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "18c097a47653a371c231bf9a"
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "e38f2444300d814e7e5d93d0"
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T00:59:39.217794+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "15180ad038c44a3009c4cde0"
-    },
-    {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-      "source": "TechCrunch AI",
-      "published": "2026-12-13T21:51:05+00:00",
-      "retrieved_at": "2026-12-13T22:23:21.554144+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "59902a4dab4e48a61e03db72"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-26T10:02:57.262897+00:00",
+    "checked_at": "2026-12-26T10:07:48.935866+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
