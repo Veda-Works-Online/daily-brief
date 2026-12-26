@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-26T18:24:50.418741+00:00",
+  "updated": "2026-12-26T18:29:52.744952+00:00",
   "items": [
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source": "TechCrunch AI",
+      "published": "2026-12-26T18:25:12+00:00",
+      "retrieved_at": "2026-12-26T18:29:45.853102+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "b0d0ffcb030de0bb78dc7b42"
+    },
     {
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
       "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d616a15dd9174bdb3c64f5a1"
-    },
-    {
-      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-      "url": "https://wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump",
-      "source": "Wired",
-      "published": "2026-12-14T11:00:00+00:00",
-      "retrieved_at": "2026-12-14T11:25:21.495591+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ba5a1f3feb2296c2c5d8d2e7"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-26T18:24:46.619177+00:00",
+    "checked_at": "2026-12-26T18:29:45.359615+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
