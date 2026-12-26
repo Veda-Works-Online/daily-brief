@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-26T21:29:49.643870+00:00",
+  "updated": "2026-12-26T21:34:52.374944+00:00",
   "items": [
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch AI",
+      "published": "2026-12-26T21:30:32+00:00",
+      "retrieved_at": "2026-12-26T21:34:46.962818+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "075b08bc6eb95b0a36263e17"
+    },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ab9c3727b68b1c31ac7fafff"
-    },
-    {
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "url": "https://wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you",
-      "source": "Wired",
-      "published": "2026-12-14T11:30:00+00:00",
-      "retrieved_at": "2026-12-14T11:40:25.147394+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d616a15dd9174bdb3c64f5a1"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-26T21:29:45.828519+00:00",
+    "checked_at": "2026-12-26T21:34:46.461516+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
