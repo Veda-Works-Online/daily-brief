@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-26T10:32:56.945314+00:00",
+  "updated": "2026-12-26T10:37:52.748859+00:00",
   "items": [
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "source": "Wired",
+      "published": "2026-12-26T10:30:00+00:00",
+      "retrieved_at": "2026-12-26T10:37:49.051951+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8576cf8f80ea2ebdf326cdd6"
+    },
     {
       "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
       "url": "https://wired.com/story/att-vs-tmobile",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "871685fd18750e507bc6b169"
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "retrieved_at": "2026-12-14T18:19:18.272275+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e38f2444300d814e7e5d93d0"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-26T10:32:50.967855+00:00",
+    "checked_at": "2026-12-26T10:37:48.016002+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
