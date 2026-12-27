@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-27T10:27:37.482433+00:00",
+  "updated": "2026-12-27T10:32:36.319305+00:00",
   "items": [
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "source": "Wired",
+      "published": "2026-12-27T10:30:00+00:00",
+      "retrieved_at": "2026-12-27T10:32:32.719232+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "616b7feb4274e5489cd715db"
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "4e6217d5ca3027140b56751e"
-    },
-    {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "url": "https://wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store",
-      "source": "Wired",
-      "published": "2026-12-14T12:00:00+00:00",
-      "retrieved_at": "2026-12-14T12:05:28.361735+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ab9c3727b68b1c31ac7fafff"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-27T10:27:33.093831+00:00",
+    "checked_at": "2026-12-27T10:32:31.872026+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
