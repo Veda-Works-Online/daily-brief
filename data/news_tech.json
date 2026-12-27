@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-27T14:48:56.531388+00:00",
+  "updated": "2026-12-27T14:54:02.849970+00:00",
   "items": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source": "Google DeepMind",
+      "published": "2026-12-27T14:50:31+00:00",
+      "retrieved_at": "2026-12-27T14:53:59.366986+00:00",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://deepmind.google/blog/rss.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "9ae858fb592acf553aacfd68"
+    },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
       "url": "https://wired.com/story/expired-tired-wired-ai-home-manufacturing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4df5fd9ac10cc018ecb0c029"
-    },
-    {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "source": "Ars Technica AI",
-      "published": "2026-12-14T12:00:59+00:00",
-      "retrieved_at": "2026-12-14T12:05:28.274360+00:00",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://arstechnica.com/ai/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "da5c1f18dc55a442e13eb8ad"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-27T14:48:51.718366+00:00",
+    "checked_at": "2026-12-27T14:53:57.848554+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
