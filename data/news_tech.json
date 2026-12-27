@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-27T14:58:55.482819+00:00",
+  "updated": "2026-12-27T15:04:00.003220+00:00",
   "items": [
+    {
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+      "source": "TechCrunch",
+      "published": "2026-12-27T15:00:00+00:00",
+      "retrieved_at": "2026-12-27T15:03:56.527713+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8b1c14b48529c1af17658797"
+    },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "4bd8cabb476e35256bc4360d"
-    },
-    {
-      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
-      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library",
-      "source": "TechCrunch",
-      "published": "2026-12-14T16:21:38+00:00",
-      "retrieved_at": "2026-12-14T17:29:36.999476+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "4df5fd9ac10cc018ecb0c029"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-27T14:58:50.423971+00:00",
+    "checked_at": "2026-12-27T15:03:55.265134+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
