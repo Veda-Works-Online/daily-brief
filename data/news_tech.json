@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-27T16:59:01.833513+00:00",
+  "updated": "2026-12-27T17:04:01.822648+00:00",
   "items": [
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "source": "TechCrunch",
+      "published": "2026-12-27T17:00:00+00:00",
+      "retrieved_at": "2026-12-27T17:03:58.188216+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "2ec774688d72a9d3b6ef20bd"
+    },
     {
       "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
       "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ddd88f886e6740c0be23a6b3"
-    },
-    {
-      "title": "Vay is bringing its remotely driven cars to robotaxi country",
-      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country",
-      "source": "TechCrunch",
-      "published": "2026-12-14T16:42:43+00:00",
-      "retrieved_at": "2026-12-14T16:44:30.400146+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "6cdda5c1d8ea89d4a6acf029"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-27T16:58:57.145686+00:00",
+    "checked_at": "2026-12-27T17:03:56.855444+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
