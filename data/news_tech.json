@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-27T11:02:39.009657+00:00",
+  "updated": "2026-12-27T11:07:42.860853+00:00",
   "items": [
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://wired.com/story/expired-tired-wired-ai-home-manufacturing",
+      "source": "Wired",
+      "published": "2026-12-27T11:00:00+00:00",
+      "retrieved_at": "2026-12-27T11:07:39.209288+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6699f85a61b4c6dcae862274"
+    },
     {
       "title": "It’s Official. I’m a Widget Guy Now",
       "url": "https://wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "da5c1f18dc55a442e13eb8ad"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI",
-      "published": "2026-12-14T12:00:00+00:00",
-      "retrieved_at": "2026-12-14T23:14:39.213061+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "4e6217d5ca3027140b56751e"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-27T11:02:33.458924+00:00",
+    "checked_at": "2026-12-27T11:07:38.394088+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
