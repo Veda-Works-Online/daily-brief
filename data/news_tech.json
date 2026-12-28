@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-28T19:04:06.963599+00:00",
+  "updated": "2026-12-28T19:08:54.145332+00:00",
   "items": [
+    {
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+      "source": "TechCrunch",
+      "published": "2026-12-28T19:08:14+00:00",
+      "retrieved_at": "2026-12-28T19:08:50.088200+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8d760db46715d61ea75fe49f"
+    },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "6856e83b2ca3629b0899ae97"
-    },
-    {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "source": "Hugging Face",
-      "published": "2026-12-14T21:49:44+00:00",
-      "retrieved_at": "2026-12-14T21:54:41.179341+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "19168c05fca0623d0af0333a"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-28T19:03:56.879084+00:00",
+    "checked_at": "2026-12-28T19:08:48.982209+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
