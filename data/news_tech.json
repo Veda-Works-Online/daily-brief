@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-28T12:03:05.487599+00:00",
+  "updated": "2026-12-28T12:08:02.041016+00:00",
   "items": [
+    {
+      "title": "The 6 Best Laptops for Battery Life",
+      "url": "https://wired.com/story/best-laptops-for-battery-life",
+      "source": "Wired",
+      "published": "2026-12-28T12:00:00+00:00",
+      "retrieved_at": "2026-12-28T12:07:58.231717+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0dcb1d7d678dde721bed62d0"
+    },
     {
       "title": "Math Drama Is Officially the Sexiest Drama",
       "url": "https://wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "2fd0669bfac6eeed2fb4e5b7"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T19:32:28+00:00",
-      "retrieved_at": "2026-12-14T19:33:57.831994+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "82c50d2ecc05f9cb2acfa956"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-28T12:02:58.325818+00:00",
+    "checked_at": "2026-12-28T12:07:57.035396+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
