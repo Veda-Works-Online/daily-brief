@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-28T11:03:03.904618+00:00",
+  "updated": "2026-12-28T11:08:05.595846+00:00",
   "items": [
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "url": "https://wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
+      "source": "Wired",
+      "published": "2026-12-28T11:00:00+00:00",
+      "retrieved_at": "2026-12-28T11:08:00.777213+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f63e5a9d1b5e99448332ec66"
+    },
+    {
+      "title": "Carbon Removal’s New Hero? Big Oil",
+      "url": "https://wired.com/story/expired-tired-wired-carbon-removal-big-oil",
+      "source": "Wired",
+      "published": "2026-12-28T11:00:00+00:00",
+      "retrieved_at": "2026-12-28T11:08:00.777241+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "32258aaea624335702837291"
+    },
     {
       "title": "The Best Cheap Phone Plans for Calling on a Budget",
       "url": "https://wired.com/story/best-cheap-phone-plans",
@@ -4216,40 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "82c50d2ecc05f9cb2acfa956"
-    },
-    {
-      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
-      "source": "TechCrunch",
-      "published": "2026-12-14T19:20:57+00:00",
-      "retrieved_at": "2026-12-14T19:24:06.408223+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "63e67939118645436858c700"
-    },
-    {
-      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise",
-      "source": "TechCrunch",
-      "published": "2026-12-14T19:13:47+00:00",
-      "retrieved_at": "2026-12-14T19:13:55.854086+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "ea41902fd4fcc852888b9990"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-28T11:02:58.720950+00:00",
+    "checked_at": "2026-12-28T11:07:59.502347+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
