@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-28T10:16:41.671583+00:00",
+  "updated": "2026-12-28T10:21:40.400334+00:00",
   "items": [
+    {
+      "title": "The Best Cheap Phone Plans for Calling on a Budget",
+      "url": "https://wired.com/story/best-cheap-phone-plans",
+      "source": "Wired",
+      "published": "2026-12-28T10:15:00+00:00",
+      "retrieved_at": "2026-12-28T10:21:38.565395+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "34de80236abb1bef98fc311d"
+    },
     {
       "title": "The Most Dangerous People on the Internet in 2026",
       "url": "https://wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ea41902fd4fcc852888b9990"
-    },
-    {
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "published": "2026-12-14T18:00:00+00:00",
-      "retrieved_at": "2026-12-14T19:24:06.360114+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "0b9a3dc63143820b06e20ca2"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-28T10:16:36.645320+00:00",
+    "checked_at": "2026-12-28T10:21:36.147059+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
