@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:44:58.076325+00:00",
+  "updated": "2026-12-28T20:50:07.810456+00:00",
   "items": [
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -187,6 +187,23 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "dcf44b3e529fce62e281f293"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "source": "TechCrunch AI",
+      "published": "2026-12-28T08:55:00+00:00",
+      "retrieved_at": "2026-12-28T20:50:03.527714+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0d2b5ce2ef4fcbfc584bdcbf"
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "d227d5a3f12eccf86fc653aa"
-    },
-    {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face",
-      "published": "2026-12-15T00:00:00+00:00",
-      "retrieved_at": "2026-12-15T15:57:20.497523+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "74de41a1aefe2b373bd01a55"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-28T20:44:53.707694+00:00",
+    "checked_at": "2026-12-28T20:50:02.788227+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
