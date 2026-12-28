@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-28T13:03:06.579600+00:00",
+  "updated": "2026-12-28T13:08:05.445386+00:00",
   "items": [
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "source": "Ars Technica AI",
+      "published": "2026-12-28T13:00:38+00:00",
+      "retrieved_at": "2026-12-28T13:07:59.690246+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "5a01e8a4e6076ee3f38931d2"
+    },
     {
       "title": "The 6 Best Laptops for Battery Life",
       "url": "https://wired.com/story/best-laptops-for-battery-life",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "aed4fa9749847ef019fced08"
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T19:38:11+00:00",
-      "retrieved_at": "2026-12-14T20:23:58.948123+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "2fd0669bfac6eeed2fb4e5b7"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-28T13:03:01.353541+00:00",
+    "checked_at": "2026-12-28T13:07:58.672061+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
