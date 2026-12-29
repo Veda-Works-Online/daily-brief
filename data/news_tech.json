@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T11:31:59.442168+00:00",
+  "updated": "2026-12-29T11:38:19.904373+00:00",
   "items": [
+    {
+      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+      "url": "https://wired.com/story/chromebooks-vs-windows-laptops",
+      "source": "Wired",
+      "published": "2026-12-29T11:30:00+00:00",
+      "retrieved_at": "2026-12-29T11:38:16.574288+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "54c8e96de42297d87b5f60f0"
+    },
     {
       "title": "Get Ready for AI in Your Brain",
       "url": "https://wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://deepmind.google/blog/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "ada54234d46cbb35c876ddf8"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "published": "2026-12-15T08:00:00+00:00",
-      "retrieved_at": "2026-12-15T17:27:40.561653+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "3863a95a0373b3a8a2030af9"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-29T11:31:55.847501+00:00",
+    "checked_at": "2026-12-29T11:38:06.258577+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
