@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T11:02:08.113087+00:00",
+  "updated": "2026-12-29T11:07:00.059675+00:00",
   "items": [
+    {
+      "title": "Get Ready for AI in Your Brain",
+      "url": "https://wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+      "source": "Wired",
+      "published": "2026-12-29T11:00:00+00:00",
+      "retrieved_at": "2026-12-29T11:06:57.522478+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4959e487ccfe2857bd766e78"
+    },
     {
       "title": "AT&T Review: Reliable Service, No Frills",
       "url": "https://wired.com/review/att-wireless",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "3863a95a0373b3a8a2030af9"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "published": "2026-12-15T06:00:00+00:00",
-      "retrieved_at": "2026-12-15T14:32:02.255225+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "7ff9e54cd8122381b61c7739"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-29T11:02:04.242405+00:00",
+    "checked_at": "2026-12-29T11:06:56.435796+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
