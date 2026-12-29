@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T11:58:15.385180+00:00",
+  "updated": "2026-12-29T12:03:12.392040+00:00",
   "items": [
+    {
+      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+      "url": "https://wired.com/story/dell-xps-13-vs-surface-laptop",
+      "source": "Wired",
+      "published": "2026-12-29T12:00:00+00:00",
+      "retrieved_at": "2026-12-29T12:03:08.062527+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "799c93a4477d27ea0ad66151"
+    },
     {
       "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
       "url": "https://wired.com/story/chromebooks-vs-windows-laptops",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "08204b4378bdbc8d5fef11ed"
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "source": "Google DeepMind",
-      "published": "2026-12-15T09:55:26+00:00",
-      "retrieved_at": "2026-12-15T21:52:30.503923+00:00",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://deepmind.google/blog/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "ada54234d46cbb35c876ddf8"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-29T11:58:07.063108+00:00",
+    "checked_at": "2026-12-29T12:03:06.773735+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
