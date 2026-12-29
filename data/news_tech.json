@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T10:01:58.060973+00:00",
+  "updated": "2026-12-29T10:06:50.843233+00:00",
   "items": [
+    {
+      "title": "The Worst Hacks of 2026",
+      "url": "https://wired.com/story/the-worst-hacks-of-2026",
+      "source": "Wired",
+      "published": "2026-12-29T10:00:00+00:00",
+      "retrieved_at": "2026-12-29T10:06:48.243537+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "10b3b6505508f5225db8ef73"
+    },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "58aea83dd474d86bb98c22ed"
-    },
-    {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-      "source": "TechCrunch AI",
-      "published": "2026-12-15T00:46:47+00:00",
-      "retrieved_at": "2026-12-15T06:25:11.441269+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b9368cedfc6b66b096746e76"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-29T10:01:53.441907+00:00",
+    "checked_at": "2026-12-29T10:06:47.149870+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
