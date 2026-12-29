@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T15:58:26.231784+00:00",
+  "updated": "2026-12-29T16:03:29.707102+00:00",
   "items": [
+    {
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
+      "source": "TechCrunch",
+      "published": "2026-12-29T16:00:00+00:00",
+      "retrieved_at": "2026-12-29T16:03:20.391514+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "3412a0dfac3e744f04ca567b"
+    },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "84ee2ef1e27339bf13175c06"
-    },
-    {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
-      "source": "TechCrunch",
-      "published": "2026-12-15T12:00:00+00:00",
-      "retrieved_at": "2026-12-15T12:01:59.810956+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cfd5b3bd2cc4b5b9ad765506"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-29T15:58:17.883999+00:00",
+    "checked_at": "2026-12-29T16:03:19.250112+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
