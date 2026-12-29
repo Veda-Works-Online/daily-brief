@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T16:03:29.707102+00:00",
+  "updated": "2026-12-29T16:08:21.299105+00:00",
   "items": [
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T16:05:00+00:00",
+      "retrieved_at": "2026-12-29T16:08:14.827691+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "60cc6f24ac71b11b287662df"
+    },
     {
       "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
       "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "85e910d7392d0a7de1cced32"
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
-      "source": "TechCrunch AI",
-      "published": "2026-12-15T12:24:20+00:00",
-      "retrieved_at": "2026-12-15T18:27:28.995916+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "84ee2ef1e27339bf13175c06"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-29T16:03:19.250112+00:00",
+    "checked_at": "2026-12-29T16:08:14.352120+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
