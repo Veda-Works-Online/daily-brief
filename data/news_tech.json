@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30T10:32:02.612949+00:00",
+  "updated": "2026-12-30T10:37:07.860660+00:00",
   "items": [
+    {
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "url": "https://wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use",
+      "source": "Wired",
+      "published": "2026-12-30T10:30:00+00:00",
+      "retrieved_at": "2026-12-30T10:37:00.484353+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "1ac6f6885f55e0084d05e721"
+    },
     {
       "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
       "url": "https://wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "7761c7427ac8f36ebf06c68b"
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face",
-      "published": "2026-12-15T15:47:52+00:00",
-      "retrieved_at": "2026-12-15T15:52:22.295702+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "4becfb5ac6d09d38921eb0c6"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-30T10:31:54.233880+00:00",
+    "checked_at": "2026-12-30T10:36:59.428629+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
