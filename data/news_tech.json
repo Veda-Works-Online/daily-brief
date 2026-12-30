@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30T11:02:05.314209+00:00",
+  "updated": "2026-12-30T11:06:57.669136+00:00",
   "items": [
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://wired.com/story/expired-tired-wired-ai-agents-privacy",
+      "source": "Wired",
+      "published": "2026-12-30T11:00:00+00:00",
+      "retrieved_at": "2026-12-30T11:06:54.248050+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8ad397efb4873ecbfbcb2b08"
+    },
     {
       "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
       "url": "https://wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "3fd07b93f5ff796b0411a72e"
-    },
-    {
-      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
-      "source": "TechCrunch",
-      "published": "2026-12-15T16:07:47+00:00",
-      "retrieved_at": "2026-12-15T17:17:48.072545+00:00",
-      "feed_url": "https://techcrunch.com/feed/",
-      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7761c7427ac8f36ebf06c68b"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-30T11:02:00.889737+00:00",
+    "checked_at": "2026-12-30T11:06:53.254653+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
