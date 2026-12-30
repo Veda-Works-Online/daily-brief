@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30T10:02:08.117282+00:00",
+  "updated": "2026-12-30T10:07:00.310167+00:00",
   "items": [
+    {
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "url": "https://wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying",
+      "source": "Wired",
+      "published": "2026-12-30T10:00:00+00:00",
+      "retrieved_at": "2026-12-30T10:06:52.885795+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "de1fbdcd1771ce3ac596bd49"
+    },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "4becfb5ac6d09d38921eb0c6"
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
-      "published": "2026-12-15T15:13:08+00:00",
-      "retrieved_at": "2026-12-15T15:17:05.417011+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "2b6b96c5bf9f07997140f5fe"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-30T10:02:01.556701+00:00",
+    "checked_at": "2026-12-30T10:06:51.908234+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
