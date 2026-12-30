@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30T15:22:59.926581+00:00",
+  "updated": "2026-12-30T15:28:04.470248+00:00",
   "items": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T15:27:00+00:00",
+      "retrieved_at": "2026-12-30T15:28:00.320293+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "5fcf5bfe73e7f6e31d87d46f"
+    },
     {
       "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
       "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "f4421bd97213443470c89203"
-    },
-    {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "retrieved_at": "2026-12-15T18:22:24.904533+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "e2dbdc8931a62ee0cc05d413"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-30T15:22:55.384827+00:00",
+    "checked_at": "2026-12-30T15:28:00.018086+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
