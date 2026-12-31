@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T18:28:19.360379+00:00",
+  "updated": "2026-12-31T18:33:24.229817+00:00",
   "items": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "source": "TechCrunch AI",
+      "published": "2026-12-31T18:30:00+00:00",
+      "retrieved_at": "2026-12-31T18:33:17.555679+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "8316e142267b1aef5e8a32ea"
+    },
     {
       "title": "The next wave of fusion power startups promise to do it cheaper and faster",
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "9e72a93c96f23e4be11d70b1"
-    },
-    {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
-      "source": "TechCrunch AI",
-      "published": "2026-12-15T20:28:45+00:00",
-      "retrieved_at": "2026-12-15T20:32:32.655583+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a6a25deff1f0f9d3a5c3e63c"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-31T18:28:15.456655+00:00",
+    "checked_at": "2026-12-31T18:33:17.238643+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
