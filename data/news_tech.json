@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:03:50.022152+00:00",
+  "updated": "2026-12-31T19:08:46.008345+00:00",
   "items": [
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -255,6 +255,23 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cf5b595c0b758be08eac87f1"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "published": "2026-12-30T00:00:00+00:00",
+      "retrieved_at": "2026-12-31T19:08:43.647774+00:00",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://huggingface.co/blog/feed.xml",
+      "source_type": "PRIMARY",
+      "story_fingerprint": "8af27285f71df146bd67d3d1"
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "c8514e2b815f2070c01d364b"
-    },
-    {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "source": "TechCrunch AI",
-      "published": "2026-12-15T20:49:47+00:00",
-      "retrieved_at": "2026-12-16T01:58:12.258127+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "9e72a93c96f23e4be11d70b1"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-31T19:03:46.226241+00:00",
+    "checked_at": "2026-12-31T19:08:43.211844+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
