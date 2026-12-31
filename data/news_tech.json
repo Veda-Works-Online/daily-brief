@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T10:32:23.885751+00:00",
+  "updated": "2026-12-31T10:37:24.855823+00:00",
   "items": [
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://wired.com/story/nurse-advice-about-ai-medical-scribes",
+      "source": "Wired",
+      "published": "2026-12-31T10:30:00+00:00",
+      "retrieved_at": "2026-12-31T10:37:21.455197+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "911ee4aa036e32903fd32593"
+    },
     {
       "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
       "url": "https://wired.com/gallery/best-mobile-phone-carrier",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "59d8ff91dadebaa217eda688"
-    },
-    {
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
-      "source": "Ars Technica",
-      "published": "2026-12-15T18:00:31+00:00",
-      "retrieved_at": "2026-12-15T18:02:36.513705+00:00",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "069397d3d10212816c82b656"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-31T10:32:17.391512+00:00",
+    "checked_at": "2026-12-31T10:37:20.363814+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
