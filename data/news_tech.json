@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T12:02:27.246715+00:00",
+  "updated": "2026-12-31T12:07:25.395169+00:00",
   "items": [
+    {
+      "title": "6 App Settings I Changed for a Better New Year",
+      "url": "https://wired.com/story/6-app-settings-i-changed-for-a-better-new-year",
+      "source": "Wired",
+      "published": "2026-12-31T12:00:00+00:00",
+      "retrieved_at": "2026-12-31T12:07:19.049306+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "adc6b9b00129dbf0ca11f052"
+    },
     {
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
       "url": "https://wired.com/story/expired-tired-wired-2026-news-quiz",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "90f8dda40e622ca33a86606e"
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "source": "Google DeepMind",
-      "published": "2026-12-15T18:01:30+00:00",
-      "retrieved_at": "2026-12-15T18:02:36.171826+00:00",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://deepmind.google/blog/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "0e87fd609389dea35d901e17"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-31T12:02:18.700582+00:00",
+    "checked_at": "2026-12-31T12:07:17.824874+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
