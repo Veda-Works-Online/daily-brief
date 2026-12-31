@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T10:02:12.346200+00:00",
+  "updated": "2026-12-31T10:07:10.576572+00:00",
   "items": [
+    {
+      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
+      "url": "https://wired.com/gallery/best-mobile-phone-carrier",
+      "source": "Wired",
+      "published": "2026-12-31T10:01:00+00:00",
+      "retrieved_at": "2026-12-31T10:07:04.299681+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "82b3355ad1288796eebd7933"
+    },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_type": "PUBLISHER",
       "story_fingerprint": "069397d3d10212816c82b656"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "retrieved_at": "2026-12-15T18:22:24.904558+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "f4421bd97213443470c89203"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2026-12-31T10:02:06.916947+00:00",
+    "checked_at": "2026-12-31T10:07:03.165868+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
