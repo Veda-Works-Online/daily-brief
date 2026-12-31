@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T03:51:02.486216+00:00",
+  "updated": "2026-12-31T04:10:52.248405+00:00",
   "items": [
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+      "source": "BBC World",
+      "published": "2026-12-31T04:03:45+00:00",
+      "retrieved_at": "2026-12-31T04:10:49.782573+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "e95cc742a03807fd7627b205"
+    },
     {
       "title": "Israeli president condemns racist attacks against Arab minority",
       "url": "https://aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "e96dd57ab9df6a0ae1461701"
-    },
-    {
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T20:18:38+00:00",
-      "retrieved_at": "2026-12-25T20:29:51.392451+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "fc2c59d12ef2e758ad874cb2"
     }
   ],
   "unverified_history": [
