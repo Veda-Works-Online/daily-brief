@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T19:08:21.511555+00:00",
+  "updated": "2027-01-01T19:13:16.916102+00:00",
   "items": [
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+      "source": "Ars Technica",
+      "published": "2027-01-01T19:01:50+00:00",
+      "retrieved_at": "2027-01-01T19:13:10.908524+00:00",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9bd11ee2585110eeb442fe54"
+    },
     {
       "title": "How to regain control of your feed if you’re sticking with social media",
       "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b8f68e97d3fec5600402bf38"
-    },
-    {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
-      "source": "TechCrunch AI",
-      "published": "2026-12-16T03:42:00+00:00",
-      "retrieved_at": "2026-12-16T19:16:41.709410+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The Muse app will be available only on iOS in India at launch.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "deaed6ab20acafb57f05b580"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2027-01-01T19:08:17.464506+00:00",
+    "checked_at": "2027-01-01T19:13:09.571405+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
