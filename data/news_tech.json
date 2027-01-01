@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T10:32:34.502797+00:00",
+  "updated": "2027-01-01T10:37:32.963844+00:00",
   "items": [
+    {
+      "title": "The 17 Best EVs Coming in 2027",
+      "url": "https://wired.com/story/best-evs-coming-in-2027",
+      "source": "Wired",
+      "published": "2027-01-01T10:30:00+00:00",
+      "retrieved_at": "2027-01-01T10:37:29.390804+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "99ddc1b0b426f4d694cef4c7"
+    },
     {
       "title": "The government squeezes in one more startup stake before 2027",
       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "2046d18e33d40a7e58797d05"
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-      "source": "TechCrunch AI",
-      "published": "2026-12-15T23:48:41+00:00",
-      "retrieved_at": "2026-12-15T23:53:23.446857+00:00",
-      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "a325593b340ff3ea897fa2e1"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2027-01-01T10:32:27.362003+00:00",
+    "checked_at": "2027-01-01T10:37:28.347272+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
