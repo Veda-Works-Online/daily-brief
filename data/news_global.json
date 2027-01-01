@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T11:07:40.711810+00:00",
+  "updated": "2027-01-01T11:12:38.981552+00:00",
   "items": [
+    {
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+      "source": "BBC World",
+      "published": "2027-01-01T11:03:29+00:00",
+      "retrieved_at": "2027-01-01T11:12:35.426870+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "cf4fd771e78118730c8e1c03"
+    },
     {
       "title": "Ukraine reports six civilians killed during new year truce with Russia",
       "url": "https://aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "1221ac1269cbb4398a6350d5"
-    },
-    {
-      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-      "url": "https://aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T15:00:43+00:00",
-      "retrieved_at": "2026-12-27T15:23:59.063743+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "7dffb80c0506fe7f9c352780"
     }
   ],
   "unverified_history": [
