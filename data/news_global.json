@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T15:33:20.948432+00:00",
+  "updated": "2027-01-01T15:43:25.740182+00:00",
   "items": [
+    {
+      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+      "source": "BBC World",
+      "published": "2027-01-01T15:39:51+00:00",
+      "retrieved_at": "2027-01-01T15:43:19.977885+00:00",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "9b9a2cd68fa2a9e0e10ce6a6"
+    },
     {
       "title": "Tens of thousands rally in Istanbul in support of Palestine",
       "url": "https://aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
@@ -192,22 +208,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "20684de8596b9dfd3df212a5"
-    },
-    {
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-      "source": "BBC World",
-      "published": "2027-01-01T11:03:29+00:00",
-      "retrieved_at": "2027-01-01T11:12:35.426870+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "cf4fd771e78118730c8e1c03"
     },
     {
       "title": "Ukraine reports six civilians killed during new year truce with Russia",
