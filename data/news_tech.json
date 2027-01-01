@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T16:58:13.210514+00:00",
+  "updated": "2027-01-01T17:03:16.351404+00:00",
   "items": [
+    {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+      "source": "TechCrunch",
+      "published": "2027-01-01T17:00:00+00:00",
+      "retrieved_at": "2027-01-01T17:03:11.929348+00:00",
+      "feed_url": "https://techcrunch.com/feed/",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6a288f49e26af687e04640a7"
+    },
     {
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://openai.com/news/rss.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "0903a9b30302b73917497346"
-    },
-    {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face",
-      "published": "2026-12-16T00:00:00+00:00",
-      "retrieved_at": "2026-12-16T15:40:52.940964+00:00",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://huggingface.co/blog/feed.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "183c1a1eb64df51d394e5a16"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2027-01-01T16:58:08.748370+00:00",
+    "checked_at": "2027-01-01T17:03:10.668631+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
