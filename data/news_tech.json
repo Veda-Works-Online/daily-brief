@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T12:01:42.568733+00:00",
+  "updated": "2027-01-01T12:06:36.468568+00:00",
   "items": [
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "source": "Ars Technica AI",
+      "published": "2027-01-01T12:00:59+00:00",
+      "retrieved_at": "2027-01-01T12:06:30.192530+00:00",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://arstechnica.com/ai/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "0dd386eda1c259c31912c1bc"
+    },
     {
       "title": "The 17 Best EVs Coming in 2027",
       "url": "https://wired.com/story/best-evs-coming-in-2027",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://huggingface.co/blog/feed.xml",
       "source_type": "PRIMARY",
       "story_fingerprint": "183c1a1eb64df51d394e5a16"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI",
-      "published": "2026-12-16T00:00:00+00:00",
-      "retrieved_at": "2026-12-16T17:05:49.978761+00:00",
-      "feed_url": "https://openai.com/news/rss.xml",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://openai.com/news/rss.xml",
-      "source_type": "PRIMARY",
-      "story_fingerprint": "2046d18e33d40a7e58797d05"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2027-01-01T12:01:35.388745+00:00",
+    "checked_at": "2027-01-01T12:06:29.220656+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
