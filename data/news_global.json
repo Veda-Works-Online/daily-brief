@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-02T00:44:19.022173+00:00",
+  "updated": "2027-01-02T01:00:27.780845+00:00",
   "items": [
+    {
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "url": "https://aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T00:24:43+00:00",
+      "retrieved_at": "2027-01-02T01:00:24.099298+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "21f980c4c84a43d10979d115"
+    },
     {
       "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
       "url": "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
@@ -3984,22 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "485085cf76fb939e75ec1f6f"
-    },
-    {
-      "title": "Israeli air strike interrupts live report in eastern Lebanon",
-      "url": "https://aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T07:12:14+00:00",
-      "retrieved_at": "2026-12-28T07:26:48.253485+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "1bbb60bdad7cd18e416c260b"
     }
   ],
   "unverified_history": [
