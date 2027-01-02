@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-02T18:52:46.566691+00:00",
+  "updated": "2027-01-02T18:57:46.130306+00:00",
   "items": [
+    {
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence",
+      "source": "TechCrunch AI",
+      "published": "2027-01-02T18:53:25+00:00",
+      "retrieved_at": "2027-01-02T18:57:40.255368+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Asha Sharma is still bullish on AI.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "825ac1d98cb5eaed631419e4"
+    },
     {
       "title": "A bad week for Anthropic and privacy",
       "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://arstechnica.com/ai/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "cff8cd6b2e6cd35a710e0636"
-    },
-    {
-      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
-      "url": "https://wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space",
-      "source": "Wired",
-      "published": "2026-12-16T11:30:00+00:00",
-      "retrieved_at": "2026-12-16T11:34:44.285866+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "889d8a8f2cfba0409026a7ca"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2027-01-02T18:52:43.475564+00:00",
+    "checked_at": "2027-01-02T18:57:39.820625+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
