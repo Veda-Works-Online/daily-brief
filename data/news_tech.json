@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-02T10:31:09.658962+00:00",
+  "updated": "2027-01-02T10:36:05.739039+00:00",
   "items": [
+    {
+      "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+      "url": "https://wired.com/story/best-laptops",
+      "source": "Wired",
+      "published": "2027-01-02T10:30:00+00:00",
+      "retrieved_at": "2027-01-02T10:36:03.237051+00:00",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "summary": "I’ve tested laptops for more than a decade, and here’s my advice for finding the right laptop for you.",
+      "isAI": false,
+      "category": "tech",
+      "relevance": "tech",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.wired.com/feed/rss",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "24577392bf9600c62933dd2a"
+    },
     {
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
       "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "d56e2776a219d8342c32ea7d"
-    },
-    {
-      "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
-      "url": "https://wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy",
-      "source": "Wired",
-      "published": "2026-12-16T10:30:00+00:00",
-      "retrieved_at": "2026-12-16T17:50:54.091505+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.",
-      "isAI": false,
-      "category": "tech",
-      "relevance": "tech",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "b8f68e97d3fec5600402bf38"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2027-01-02T10:31:02.506755+00:00",
+    "checked_at": "2027-01-02T10:36:02.203664+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
