@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-02T05:40:14.205517+00:00",
+  "updated": "2027-01-02T06:01:13.281825+00:00",
   "items": [
+    {
+      "title": "Why did Trump attack Iran now?",
+      "url": "https://aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T05:47:36+00:00",
+      "retrieved_at": "2027-01-02T06:01:09.808540+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "6b3a56dda18e51ef2d1793cf"
+    },
     {
       "title": "US and Israel attack Iran again: What we know so far",
       "url": "https://aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
@@ -608,6 +624,22 @@
       "evidence_url": "https://warontherocks.com/feed/",
       "source_type": "PUBLISHER",
       "story_fingerprint": "f08d1242886c4c17e94d2ece"
+    },
+    {
+      "title": "US raises tariffs on Canadian vehicles, auto parts",
+      "url": "https://dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
+      "source": "DW",
+      "published": "2027-01-01T08:37:00+00:00",
+      "retrieved_at": "2027-01-02T06:01:09.716628+00:00",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-world",
+      "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "14974bb1bc0a76666c60a879"
     },
     {
       "title": "Israeli attacks in Gaza kill 15, including two children",
@@ -3968,38 +4000,6 @@
       "evidence_url": "https://rss.dw.com/rdf/rss-en-world",
       "source_type": "PUBLISHER",
       "story_fingerprint": "b860bd10a1197a54a12294cf"
-    },
-    {
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "url": "https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T09:06:26+00:00",
-      "retrieved_at": "2026-12-28T09:36:52.521205+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "48b7f329f251a7720dcd9418"
-    },
-    {
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://bbc.co.uk/news/articles/ckz66p2x3lzeo",
-      "source": "BBC World",
-      "published": "2026-12-28T08:56:46+00:00",
-      "retrieved_at": "2026-12-28T09:11:47.596023+00:00",
-      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "394e0b4e06f95a9c39d3b734"
     }
   ],
   "unverified_history": [
