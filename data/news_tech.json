@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-02T18:07:42.158539+00:00",
+  "updated": "2027-01-02T18:12:43.207566+00:00",
   "items": [
+    {
+      "title": "A bad week for Anthropic and privacy",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy",
+      "source": "TechCrunch AI",
+      "published": "2027-01-02T18:12:30+00:00",
+      "retrieved_at": "2027-01-02T18:12:38.478249+00:00",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Oops.",
+      "isAI": true,
+      "category": "tech",
+      "relevance": "AI",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "cfc061008f46da92b56898fb"
+    },
     {
       "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
       "url": "https://wired.com/story/best-laptops",
@@ -4233,23 +4250,6 @@
       "evidence_url": "https://www.wired.com/feed/rss",
       "source_type": "PUBLISHER",
       "story_fingerprint": "889d8a8f2cfba0409026a7ca"
-    },
-    {
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "url": "https://wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie",
-      "source": "Wired",
-      "published": "2026-12-16T11:00:00+00:00",
-      "retrieved_at": "2026-12-16T16:00:59.799775+00:00",
-      "feed_url": "https://www.wired.com/feed/rss",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-      "isAI": true,
-      "category": "tech",
-      "relevance": "AI",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.wired.com/feed/rss",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "d56e2776a219d8342c32ea7d"
     }
   ],
   "unverified_history": [
@@ -6437,7 +6437,7 @@
         "source_status": "CURRENT"
       }
     ],
-    "checked_at": "2027-01-02T18:07:38.805549+00:00",
+    "checked_at": "2027-01-02T18:12:37.943761+00:00",
     "status": "CURRENT",
     "errors": [],
     "publishers": [
