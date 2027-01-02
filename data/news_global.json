@@ -1,6 +1,38 @@
 {
-  "updated": "2027-01-02T01:30:20.536149+00:00",
+  "updated": "2027-01-02T02:05:17.471575+00:00",
   "items": [
+    {
+      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "url": "https://aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T01:30:16+00:00",
+      "retrieved_at": "2027-01-02T02:05:13.722974+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "4d26b8af8fbb2b58940d84d9"
+    },
+    {
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "url": "https://aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T01:29:08+00:00",
+      "retrieved_at": "2027-01-02T02:05:13.722991+00:00",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "category": "global",
+      "relevance": "global",
+      "verification_status": "SOURCE_CONFIRMED",
+      "verification_method": "Publisher feed headline and attributed summary",
+      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_type": "PUBLISHER",
+      "story_fingerprint": "f53279f918d20e3aa49bac41"
+    },
     {
       "title": "Explosions reported in Tel Aviv and Jerusalem",
       "url": "https://aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem",
@@ -18,20 +50,20 @@
       "story_fingerprint": "21f980c4c84a43d10979d115"
     },
     {
-      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
       "url": "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
       "source": "Al Jazeera",
       "published": "2027-01-02T00:00:00+00:00",
-      "retrieved_at": "2027-01-02T00:24:19.948176+00:00",
+      "retrieved_at": "2027-01-02T02:05:13.723033+00:00",
       "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
       "category": "global",
       "relevance": "global",
       "verification_status": "SOURCE_CONFIRMED",
       "verification_method": "Publisher feed headline and attributed summary",
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
-      "story_fingerprint": "16f8698c9bafd5a06fe4dc58"
+      "story_fingerprint": "a85004e43f15b90dd1d5c99a"
     },
     {
       "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -3968,38 +4000,6 @@
       "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_type": "PUBLISHER",
       "story_fingerprint": "ad369c65140a51a920dfeaca"
-    },
-    {
-      "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
-      "url": "https://aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T07:15:58+00:00",
-      "retrieved_at": "2026-12-28T12:08:05.088963+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "0ba1aaeafb589f2b80e7a12f"
-    },
-    {
-      "title": "US launches strike against Cuba, Trump says",
-      "url": "https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T07:14:26+00:00",
-      "retrieved_at": "2026-12-28T12:38:08.507687+00:00",
-      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "summary": "Cuban President Miguel Diaz-Canel says assault wounds one person as gov't says 'aggression violates international law'.",
-      "category": "global",
-      "relevance": "global",
-      "verification_status": "SOURCE_CONFIRMED",
-      "verification_method": "Publisher feed headline and attributed summary",
-      "evidence_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_type": "PUBLISHER",
-      "story_fingerprint": "485085cf76fb939e75ec1f6f"
     }
   ],
   "unverified_history": [
